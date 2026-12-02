@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <title>Download Lumendelve — Founder's Access (macOS)</title>
+  <meta
+    name="description"
+    content="Unlock and download the Lumendelve macOS Launcher for Founder's Access."
+  />
+  <meta name="theme-color" content="#0c0a09" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+  />
+  <link rel="stylesheet" href="../styles.css?v=20261130" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="Lumendelve home">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="../favicon.svg" alt="" width="32" height="32" />
+        </span>
+        <span class="brand-text">LUMENDELVE</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="../#classes">Classes</a>
+        <a class="nav-link" href="../#world">World</a>
+        <a class="nav-link" href="../#features">Features</a>
+        <a class="nav-link" href="../wiki/">Codex</a>
+        <a class="nav-cta" href="./" aria-current="page">Download</a>
+      </nav>
+
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-controls="mobile-drawer"
+        aria-expanded="false"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16" />
+          <path d="M4 12h16" />
+          <path d="M4 17h16" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" data-drawer-close></div>
+    <nav class="mobile-drawer-panel" aria-label="Mobile navigation">
+      <a class="mobile-nav-link" href="../#classes" data-drawer-close>Classes</a>
+      <a class="mobile-nav-link" href="../#world" data-drawer-close>World</a>
+      <a class="mobile-nav-link" href="../#features" data-drawer-close>Features</a>
+      <a class="mobile-nav-link" href="../wiki/">Codex</a>
+      <a class="btn btn-primary mobile-nav-cta" href="./" aria-current="page" data-drawer-close>Download for macOS</a>
+    </nav>
+  </div>
+
+  <main id="main-content" class="downloads-hero">
+    <div class="container">
+      <header class="downloads-header">
+        <div class="downloads-crest">
+          <img src="../assets/emblem.png" alt="Lumendelve crystal lantern emblem" width="72" height="72" />
+        </div>
+        <span class="section-eyebrow">Founder's Access • macOS</span>
+        <h1 class="section-title">Lumendelve Launcher</h1>
+        <p class="section-lead">
+          Access the macOS Founder's Access installer to keep your game client updated and enter the
+          strongholds of Lumendelve.
+        </p>
+      </header>
+
+      <div id="download-stage" class="downloads-stage" aria-live="polite">
+        <section class="surface-card gate-card" aria-labelledby="gate-heading">
+          <div class="gate-card-head">
+            <span class="gate-lock-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
+              <span>Founder's Gate</span>
+            </span>
+            <h2 id="gate-heading">Enter Founder Access Code</h2>
+            <p class="gate-card-sub">
+              Founder's Access builds are currently restricted. Enter your access code below to
+              unlock the macOS Launcher download.
+            </p>
+          </div>
+
+          <form id="founder-gate-form" class="gate-form" novalidate>
+            <label class="gate-label" for="founder-code-input">Founder Access Code</label>
+            <div class="gate-input-row">
+              <input
+                id="founder-code-input"
+                class="gate-input"
+                name="accessCode"
+                type="text"
+                placeholder="Enter access code"
+                autocomplete="off"
+                autocapitalize="none"
+                spellcheck="false"
+                required
+              />
+              <button class="btn btn-primary" type="submit">Unlock Download</button>
+            </div>
+            <p id="founder-gate-error" class="gate-error" role="alert" hidden></p>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="../" aria-label="Lumendelve home">
+        <img src="../favicon.svg" alt="" width="24" height="24" aria-hidden="true" />
+        <span class="footer-title">LUMENDELVE</span>
+      </a>
+
+      <div class="footer-links">
+        <a class="footer-link" href="./" aria-current="page">Downloads</a>
+        <a class="footer-link" href="../wiki/">Codex Wiki</a>
+      </div>
+
+      <p class="copyright">© 2026 Lumendelve</p>
+    </div>
+  </footer>
+
+  <script src="../app.js?v=20261130" defer></script>
+  <script src="downloads.js?v=20261130" defer></script>
+</body>
+</html>

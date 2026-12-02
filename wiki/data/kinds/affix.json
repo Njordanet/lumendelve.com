@@ -1,6 +1,113 @@
 [
   {
     "kind": "affix",
+    "id": "affix_attack_speed",
+    "name": "of Quickstrikes",
+    "wiki": {
+      "wikiDescription": "Increases Auto-Attack Speed up to the 60% cap (physical weapons only).",
+      "lore": "Honed balance weights quicken the recovery of every strike.",
+      "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
+      "tags": [
+        "affix",
+        "attackSpeedPct",
+        "lv_1_20",
+        "lv_21_100",
+        "stat_role"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "affixId": "affix_attack_speed",
+      "name": "of Quickstrikes",
+      "statKey": "attackSpeedPct",
+      "allowedSlots": [
+        "main_hand",
+        "gloves",
+        "ring_1",
+        "ring_2"
+      ],
+      "weight": 70,
+      "tiers": [
+        {
+          "tier": 1,
+          "minItemLevel": 1,
+          "maxItemLevel": 4,
+          "minRoll": 0.01,
+          "maxRoll": 0.02
+        },
+        {
+          "tier": 2,
+          "minItemLevel": 5,
+          "maxItemLevel": 8,
+          "minRoll": 0.015,
+          "maxRoll": 0.025
+        },
+        {
+          "tier": 3,
+          "minItemLevel": 9,
+          "maxItemLevel": 12,
+          "minRoll": 0.02,
+          "maxRoll": 0.035
+        },
+        {
+          "tier": 4,
+          "minItemLevel": 13,
+          "maxItemLevel": 16,
+          "minRoll": 0.025,
+          "maxRoll": 0.04
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 17,
+          "maxItemLevel": 20,
+          "minRoll": 0.03,
+          "maxRoll": 0.05
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 21,
+          "maxItemLevel": 40,
+          "minRoll": 0.035,
+          "maxRoll": 0.06
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 41,
+          "maxItemLevel": 60,
+          "minRoll": 0.045,
+          "maxRoll": 0.075
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 61,
+          "maxItemLevel": 80,
+          "minRoll": 0.05,
+          "maxRoll": 0.085
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 81,
+          "maxItemLevel": 100,
+          "minRoll": 0.06,
+          "maxRoll": 0.1
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Increases Auto-Attack Speed up to the 60% cap (physical weapons only).",
+        "lore": "Honed balance weights quicken the recovery of every strike.",
+        "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
+        "tags": [
+          "affix",
+          "attackSpeedPct",
+          "stat_role",
+          "lv_1_20",
+          "lv_21_100"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "affix",
     "id": "affix_bonus_casts",
     "name": "of Deep Reservoir",
     "wiki": {
@@ -91,6 +198,114 @@
   },
   {
     "kind": "affix",
+    "id": "affix_cast_speed",
+    "name": "of Flow",
+    "wiki": {
+      "wikiDescription": "Increases Skill Cast Speed up to the 50% cap.",
+      "lore": "Resonant runes align spell gestures into an unbroken current.",
+      "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
+      "tags": [
+        "affix",
+        "castSpeedPct",
+        "lv_1_20",
+        "lv_21_100",
+        "stat_role"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "affixId": "affix_cast_speed",
+      "name": "of Flow",
+      "statKey": "castSpeedPct",
+      "allowedSlots": [
+        "main_hand",
+        "gloves",
+        "neck",
+        "ring_1",
+        "ring_2"
+      ],
+      "weight": 70,
+      "tiers": [
+        {
+          "tier": 1,
+          "minItemLevel": 1,
+          "maxItemLevel": 4,
+          "minRoll": 0.01,
+          "maxRoll": 0.02
+        },
+        {
+          "tier": 2,
+          "minItemLevel": 5,
+          "maxItemLevel": 8,
+          "minRoll": 0.015,
+          "maxRoll": 0.025
+        },
+        {
+          "tier": 3,
+          "minItemLevel": 9,
+          "maxItemLevel": 12,
+          "minRoll": 0.02,
+          "maxRoll": 0.035
+        },
+        {
+          "tier": 4,
+          "minItemLevel": 13,
+          "maxItemLevel": 16,
+          "minRoll": 0.025,
+          "maxRoll": 0.04
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 17,
+          "maxItemLevel": 20,
+          "minRoll": 0.03,
+          "maxRoll": 0.05
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 21,
+          "maxItemLevel": 40,
+          "minRoll": 0.035,
+          "maxRoll": 0.06
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 41,
+          "maxItemLevel": 60,
+          "minRoll": 0.045,
+          "maxRoll": 0.075
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 61,
+          "maxItemLevel": 80,
+          "minRoll": 0.05,
+          "maxRoll": 0.085
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 81,
+          "maxItemLevel": 100,
+          "minRoll": 0.06,
+          "maxRoll": 0.1
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Increases Skill Cast Speed up to the 50% cap.",
+        "lore": "Resonant runes align spell gestures into an unbroken current.",
+        "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
+        "tags": [
+          "affix",
+          "castSpeedPct",
+          "stat_role",
+          "lv_1_20",
+          "lv_21_100"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "affix",
     "id": "affix_crit",
     "name": "of Keen Edge",
     "wiki": {
@@ -122,64 +337,64 @@
           "tier": 1,
           "minItemLevel": 1,
           "maxItemLevel": 4,
-          "minRoll": 0.01,
-          "maxRoll": 0.02
+          "minRoll": 0.005,
+          "maxRoll": 0.01
         },
         {
           "tier": 2,
           "minItemLevel": 5,
           "maxItemLevel": 8,
-          "minRoll": 0.02,
-          "maxRoll": 0.03
+          "minRoll": 0.01,
+          "maxRoll": 0.015
         },
         {
           "tier": 3,
           "minItemLevel": 9,
           "maxItemLevel": 12,
-          "minRoll": 0.03,
-          "maxRoll": 0.04
+          "minRoll": 0.015,
+          "maxRoll": 0.02
         },
         {
           "tier": 4,
           "minItemLevel": 13,
           "maxItemLevel": 16,
-          "minRoll": 0.04,
-          "maxRoll": 0.06
+          "minRoll": 0.02,
+          "maxRoll": 0.025
         },
         {
           "tier": 5,
           "minItemLevel": 17,
           "maxItemLevel": 20,
-          "minRoll": 0.05,
-          "maxRoll": 0.07
+          "minRoll": 0.02,
+          "maxRoll": 0.03
         },
         {
           "tier": 5,
           "minItemLevel": 21,
           "maxItemLevel": 40,
-          "minRoll": 0.06,
-          "maxRoll": 0.08
+          "minRoll": 0.025,
+          "maxRoll": 0.035
         },
         {
           "tier": 5,
           "minItemLevel": 41,
           "maxItemLevel": 60,
-          "minRoll": 0.07,
-          "maxRoll": 0.1
+          "minRoll": 0.03,
+          "maxRoll": 0.04
         },
         {
           "tier": 5,
           "minItemLevel": 61,
           "maxItemLevel": 80,
-          "minRoll": 0.08,
-          "maxRoll": 0.12
+          "minRoll": 0.03,
+          "maxRoll": 0.045
         },
         {
           "tier": 5,
           "minItemLevel": 81,
           "maxItemLevel": 100,
-          "minRoll": 0.1,
-          "maxRoll": 0.14
+          "minRoll": 0.035,
+          "maxRoll": 0.05
         }
       ],
       "wiki": {
@@ -274,22 +489,22 @@
           "tier": 5,
           "minItemLevel": 41,
           "maxItemLevel": 60,
-          "minRoll": 18,
-          "maxRoll": 26
+          "minRoll": 15,
+          "maxRoll": 21
         },
         {
           "tier": 5,
           "minItemLevel": 61,
           "maxItemLevel": 80,
-          "minRoll": 26,
-          "maxRoll": 36
+          "minRoll": 20,
+          "maxRoll": 28
         },
         {
           "tier": 5,
           "minItemLevel": 81,
           "maxItemLevel": 100,
-          "minRoll": 36,
-          "maxRoll": 50
+          "minRoll": 26,
+          "maxRoll": 36
         }
       ],
       "wiki": {
@@ -824,22 +1039,22 @@
           "tier": 5,
           "minItemLevel": 41,
           "maxItemLevel": 60,
-          "minRoll": 18,
-          "maxRoll": 26
+          "minRoll": 15,
+          "maxRoll": 21
         },
         {
           "tier": 5,
           "minItemLevel": 61,
           "maxItemLevel": 80,
-          "minRoll": 26,
-          "maxRoll": 36
+          "minRoll": 20,
+          "maxRoll": 28
         },
         {
           "tier": 5,
           "minItemLevel": 81,
           "maxItemLevel": 100,
-          "minRoll": 36,
-          "maxRoll": 50
+          "minRoll": 26,
+          "maxRoll": 36
         }
       ],
       "wiki": {
@@ -849,6 +1064,111 @@
         "tags": [
           "affix",
           "int",
+          "stat_role",
+          "lv_1_20",
+          "lv_21_100"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "affix",
+    "id": "affix_move_speed",
+    "name": "of Stride",
+    "wiki": {
+      "wikiDescription": "Increases Move Speed up to the 40% cap.",
+      "lore": "Wind-charmed rivets lighten every stride.",
+      "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
+      "tags": [
+        "affix",
+        "lv_1_20",
+        "lv_21_100",
+        "moveSpeedPct",
+        "stat_role"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "affixId": "affix_move_speed",
+      "name": "of Stride",
+      "statKey": "moveSpeedPct",
+      "allowedSlots": [
+        "boots",
+        "back"
+      ],
+      "weight": 75,
+      "tiers": [
+        {
+          "tier": 1,
+          "minItemLevel": 1,
+          "maxItemLevel": 4,
+          "minRoll": 0.02,
+          "maxRoll": 0.03
+        },
+        {
+          "tier": 2,
+          "minItemLevel": 5,
+          "maxItemLevel": 8,
+          "minRoll": 0.025,
+          "maxRoll": 0.04
+        },
+        {
+          "tier": 3,
+          "minItemLevel": 9,
+          "maxItemLevel": 12,
+          "minRoll": 0.03,
+          "maxRoll": 0.05
+        },
+        {
+          "tier": 4,
+          "minItemLevel": 13,
+          "maxItemLevel": 16,
+          "minRoll": 0.04,
+          "maxRoll": 0.06
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 17,
+          "maxItemLevel": 20,
+          "minRoll": 0.045,
+          "maxRoll": 0.07
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 21,
+          "maxItemLevel": 40,
+          "minRoll": 0.05,
+          "maxRoll": 0.085
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 41,
+          "maxItemLevel": 60,
+          "minRoll": 0.06,
+          "maxRoll": 0.1
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 61,
+          "maxItemLevel": 80,
+          "minRoll": 0.07,
+          "maxRoll": 0.12
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 81,
+          "maxItemLevel": 100,
+          "minRoll": 0.08,
+          "maxRoll": 0.14
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Increases Move Speed up to the 40% cap.",
+        "lore": "Wind-charmed rivets lighten every stride.",
+        "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
+        "tags": [
+          "affix",
+          "moveSpeedPct",
           "stat_role",
           "lv_1_20",
           "lv_21_100"
@@ -959,113 +1279,6 @@
         "tags": [
           "affix",
           "physDef",
-          "stat_role",
-          "lv_1_20",
-          "lv_21_100"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "affix",
-    "id": "affix_speed",
-    "name": "of Alacrity",
-    "wiki": {
-      "wikiDescription": "Increases Speed, accelerating Speed Bar turn frequency.",
-      "lore": "Wind-charmed rivets lighten every stride.",
-      "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
-      "tags": [
-        "affix",
-        "lv_1_20",
-        "lv_21_100",
-        "speed",
-        "stat_role"
-      ]
-    },
-    "resolvedLinks": [],
-    "data": {
-      "affixId": "affix_speed",
-      "name": "of Alacrity",
-      "statKey": "speed",
-      "allowedSlots": [
-        "boots",
-        "back",
-        "gloves",
-        "main_hand"
-      ],
-      "weight": 75,
-      "tiers": [
-        {
-          "tier": 1,
-          "minItemLevel": 1,
-          "maxItemLevel": 4,
-          "minRoll": 2,
-          "maxRoll": 4
-        },
-        {
-          "tier": 2,
-          "minItemLevel": 5,
-          "maxItemLevel": 8,
-          "minRoll": 4,
-          "maxRoll": 7
-        },
-        {
-          "tier": 3,
-          "minItemLevel": 9,
-          "maxItemLevel": 12,
-          "minRoll": 6,
-          "maxRoll": 10
-        },
-        {
-          "tier": 4,
-          "minItemLevel": 13,
-          "maxItemLevel": 16,
-          "minRoll": 9,
-          "maxRoll": 13
-        },
-        {
-          "tier": 5,
-          "minItemLevel": 17,
-          "maxItemLevel": 20,
-          "minRoll": 12,
-          "maxRoll": 16
-        },
-        {
-          "tier": 5,
-          "minItemLevel": 21,
-          "maxItemLevel": 40,
-          "minRoll": 16,
-          "maxRoll": 22
-        },
-        {
-          "tier": 5,
-          "minItemLevel": 41,
-          "maxItemLevel": 60,
-          "minRoll": 22,
-          "maxRoll": 30
-        },
-        {
-          "tier": 5,
-          "minItemLevel": 61,
-          "maxItemLevel": 80,
-          "minRoll": 30,
-          "maxRoll": 40
-        },
-        {
-          "tier": 5,
-          "minItemLevel": 81,
-          "maxItemLevel": 100,
-          "minRoll": 40,
-          "maxRoll": 52
-        }
-      ],
-      "wiki": {
-        "wikiDescription": "Increases Speed, accelerating Speed Bar turn frequency.",
-        "lore": "Wind-charmed rivets lighten every stride.",
-        "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
-        "tags": [
-          "affix",
-          "speed",
           "stat_role",
           "lv_1_20",
           "lv_21_100"
@@ -1264,22 +1477,22 @@
           "tier": 5,
           "minItemLevel": 41,
           "maxItemLevel": 60,
-          "minRoll": 18,
-          "maxRoll": 26
+          "minRoll": 15,
+          "maxRoll": 21
         },
         {
           "tier": 5,
           "minItemLevel": 61,
           "maxItemLevel": 80,
-          "minRoll": 26,
-          "maxRoll": 36
+          "minRoll": 20,
+          "maxRoll": 28
         },
         {
           "tier": 5,
           "minItemLevel": 81,
           "maxItemLevel": 100,
-          "minRoll": 36,
-          "maxRoll": 50
+          "minRoll": 26,
+          "maxRoll": 36
         }
       ],
       "wiki": {

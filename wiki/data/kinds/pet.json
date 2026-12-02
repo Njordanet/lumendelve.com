@@ -1,0 +1,226 @@
+[
+  {
+    "kind": "pet",
+    "id": "bird",
+    "name": "Eagle-Owl",
+    "wiki": {
+      "wikiDescription": "Eagle-Owl pick-up pet unlocked via A Loyal Stride (Lv 25) or the Pet Sanctuary.",
+      "lore": "Raised on Sunhaven spires, these swift flyers soar above mud and rubble to snatch loot.",
+      "acquisitionSource": "Lv 25 Quest \"A Loyal Stride\" or Pet Sanctuary unlock.",
+      "tags": [
+        "bird",
+        "eagle_owl",
+        "pet",
+        "pickup_pet",
+        "sunhaven"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "quest_lv25_loyal_stride",
+        "kind": "quest",
+        "name": "A Loyal Stride"
+      }
+    ],
+    "data": {
+      "id": "bird",
+      "displayName": "Eagle-Owl",
+      "cityId": "sunhaven",
+      "defaultPrimaryHex": "#6E5442",
+      "defaultAccentHex": "#F0DEC2",
+      "hoverHeightM": 0.55,
+      "hasWingFlap": true,
+      "loreBlurb": "Hovering Sunhaven raptor with broad wings and sharp sight for every drop on the battlefield.",
+      "wiki": {
+        "wikiDescription": "Eagle-Owl pick-up pet unlocked via A Loyal Stride (Lv 25) or the Pet Sanctuary.",
+        "lore": "Raised on Sunhaven spires, these swift flyers soar above mud and rubble to snatch loot.",
+        "acquisitionSource": "Lv 25 Quest \"A Loyal Stride\" or Pet Sanctuary unlock.",
+        "tags": [
+          "pet",
+          "pickup_pet",
+          "bird",
+          "eagle_owl",
+          "sunhaven"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "pet",
+    "id": "cat",
+    "name": "Maine Coon",
+    "wiki": {
+      "wikiDescription": "Maine Coon pick-up pet unlocked via A Loyal Stride (Lv 25) or the Pet Sanctuary.",
+      "lore": "Prized by Vesperwood scouts for its tufted ears, bushy plume tail, and swift loot retrieval.",
+      "acquisitionSource": "Lv 25 Quest \"A Loyal Stride\" or Pet Sanctuary unlock.",
+      "tags": [
+        "cat",
+        "pet",
+        "pickup_pet",
+        "vesperwood"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "quest_lv25_loyal_stride",
+        "kind": "quest",
+        "name": "A Loyal Stride"
+      }
+    ],
+    "data": {
+      "id": "cat",
+      "displayName": "Maine Coon",
+      "cityId": "vesperwood",
+      "defaultPrimaryHex": "#6E7C96",
+      "defaultAccentHex": "#F4EFE6",
+      "hoverHeightM": 0,
+      "hasWingFlap": false,
+      "loreBlurb": "Shaggy Vesperwood lynx-coat cat with keen eyes for glinting salvage in deep brush.",
+      "wiki": {
+        "wikiDescription": "Maine Coon pick-up pet unlocked via A Loyal Stride (Lv 25) or the Pet Sanctuary.",
+        "lore": "Prized by Vesperwood scouts for its tufted ears, bushy plume tail, and swift loot retrieval.",
+        "acquisitionSource": "Lv 25 Quest \"A Loyal Stride\" or Pet Sanctuary unlock.",
+        "tags": [
+          "pet",
+          "pickup_pet",
+          "cat",
+          "vesperwood"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "pet",
+    "id": "dog",
+    "name": "Hound Pup",
+    "wiki": {
+      "wikiDescription": "Hound Pup pick-up pet unlocked via A Loyal Stride (Lv 25) or the Pet Sanctuary.",
+      "lore": "Trained in Bastion Square kennels, these loyal pups retrieve field and rift drops within 15 meters.",
+      "acquisitionSource": "Lv 25 Quest \"A Loyal Stride\" or Pet Sanctuary unlock.",
+      "tags": [
+        "dog",
+        "pet",
+        "pickup_pet",
+        "steel_watch"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "quest_lv25_loyal_stride",
+        "kind": "quest",
+        "name": "A Loyal Stride"
+      }
+    ],
+    "data": {
+      "id": "dog",
+      "displayName": "Hound Pup",
+      "cityId": "steel_watch",
+      "defaultPrimaryHex": "#C67834",
+      "defaultAccentHex": "#F2E2C4",
+      "hoverHeightM": 0,
+      "hasWingFlap": false,
+      "loreBlurb": "Sturdy Steel Watch hound bred to fetch fallen coin and salvage without flinching.",
+      "wiki": {
+        "wikiDescription": "Hound Pup pick-up pet unlocked via A Loyal Stride (Lv 25) or the Pet Sanctuary.",
+        "lore": "Trained in Bastion Square kennels, these loyal pups retrieve field and rift drops within 15 meters.",
+        "acquisitionSource": "Lv 25 Quest \"A Loyal Stride\" or Pet Sanctuary unlock.",
+        "tags": [
+          "pet",
+          "pickup_pet",
+          "dog",
+          "steel_watch"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "pet",
+    "id": "lizard",
+    "name": "Drake Lizard",
+    "wiki": {
+      "wikiDescription": "Drake Lizard pick-up pet unlocked via A Loyal Stride (Lv 25) or the Pet Sanctuary.",
+      "lore": "Agile Solstice-trained lizards dash across uneven rift stone to scoop scattered treasure.",
+      "acquisitionSource": "Lv 25 Quest \"A Loyal Stride\" or Pet Sanctuary unlock.",
+      "tags": [
+        "lizard",
+        "pet",
+        "pickup_pet",
+        "solstice"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "quest_lv25_loyal_stride",
+        "kind": "quest",
+        "name": "A Loyal Stride"
+      }
+    ],
+    "data": {
+      "id": "lizard",
+      "displayName": "Drake Lizard",
+      "cityId": "solstice",
+      "defaultPrimaryHex": "#2FA874",
+      "defaultAccentHex": "#EBB95E",
+      "hoverHeightM": 0,
+      "hasWingFlap": false,
+      "loreBlurb": "Alert crested drake-skink from Solstice menageries that darts cleanly between drops.",
+      "wiki": {
+        "wikiDescription": "Drake Lizard pick-up pet unlocked via A Loyal Stride (Lv 25) or the Pet Sanctuary.",
+        "lore": "Agile Solstice-trained lizards dash across uneven rift stone to scoop scattered treasure.",
+        "acquisitionSource": "Lv 25 Quest \"A Loyal Stride\" or Pet Sanctuary unlock.",
+        "tags": [
+          "pet",
+          "pickup_pet",
+          "lizard",
+          "solstice"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "pet",
+    "id": "puff_ball",
+    "name": "Woolly Sheep",
+    "wiki": {
+      "wikiDescription": "Woolly Sheep pick-up pet unlocked via A Loyal Stride (Lv 25) or the Pet Sanctuary.",
+      "lore": "Pampered in Runewick laboratories, their buoyant fleece makes every salvage run effortless.",
+      "acquisitionSource": "Lv 25 Quest \"A Loyal Stride\" or Pet Sanctuary unlock.",
+      "tags": [
+        "pet",
+        "pickup_pet",
+        "puff_ball",
+        "runewick",
+        "sheep"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "quest_lv25_loyal_stride",
+        "kind": "quest",
+        "name": "A Loyal Stride"
+      }
+    ],
+    "data": {
+      "id": "puff_ball",
+      "displayName": "Woolly Sheep",
+      "cityId": "runewick",
+      "defaultPrimaryHex": "#F3EEE6",
+      "defaultAccentHex": "#B89E92",
+      "hoverHeightM": 0,
+      "hasWingFlap": false,
+      "loreBlurb": "Cloud-soft Runewick fleece companion whose static wool draws in stray coins and gear.",
+      "wiki": {
+        "wikiDescription": "Woolly Sheep pick-up pet unlocked via A Loyal Stride (Lv 25) or the Pet Sanctuary.",
+        "lore": "Pampered in Runewick laboratories, their buoyant fleece makes every salvage run effortless.",
+        "acquisitionSource": "Lv 25 Quest \"A Loyal Stride\" or Pet Sanctuary unlock.",
+        "tags": [
+          "pet",
+          "pickup_pet",
+          "puff_ball",
+          "sheep",
+          "runewick"
+        ]
+      }
+    }
+  }
+]

@@ -249,6 +249,48 @@
   },
   {
     "kind": "achievement",
+    "id": "ach_delve_under_par",
+    "name": "Swift Delver",
+    "wiki": {
+      "wikiDescription": "Defeat a Rift Delve boss under the expedition par time for its tier.",
+      "lore": "Those who move cleanly between lantern rooms deny the rift time to mend its seals.",
+      "acquisitionSource": "Complete any Rift Delve before its tier par clock expires.",
+      "tags": [
+        "achievement",
+        "delve",
+        "exploration",
+        "par",
+        "records"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "achievementId": "ach_delve_under_par",
+      "name": "Swift Delver",
+      "category": "exploration",
+      "targetCount": 1,
+      "points": 20,
+      "titleReward": {
+        "titleId": "title_swift_delver",
+        "displayTitle": "Swift Delver",
+        "grantsCombatStats": false
+      },
+      "wiki": {
+        "wikiDescription": "Defeat a Rift Delve boss under the expedition par time for its tier.",
+        "lore": "Those who move cleanly between lantern rooms deny the rift time to mend its seals.",
+        "acquisitionSource": "Complete any Rift Delve before its tier par clock expires.",
+        "tags": [
+          "achievement",
+          "exploration",
+          "records",
+          "par",
+          "delve"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "achievement",
     "id": "ach_elite_hunter_10",
     "name": "Affix Breaker",
     "wiki": {
@@ -418,6 +460,42 @@
           "exploration",
           "exploration",
           "delve"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "achievement",
+    "id": "ach_first_perfect_parry",
+    "name": "First Perfect Parry",
+    "wiki": {
+      "wikiDescription": "Raise Guard during an enemy windup to land your first Perfect Parry.",
+      "lore": "An angled buckler does more than turn a claw aside—it buys a clean breath in the chaos.",
+      "acquisitionSource": "Guard right as an enemy attack windup connects.",
+      "tags": [
+        "achievement",
+        "combat",
+        "guard",
+        "parry"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "achievementId": "ach_first_perfect_parry",
+      "name": "First Perfect Parry",
+      "category": "combat",
+      "targetCount": 1,
+      "points": 10,
+      "wiki": {
+        "wikiDescription": "Raise Guard during an enemy windup to land your first Perfect Parry.",
+        "lore": "An angled buckler does more than turn a claw aside—it buys a clean breath in the chaos.",
+        "acquisitionSource": "Guard right as an enemy attack windup connects.",
+        "tags": [
+          "achievement",
+          "combat",
+          "combat",
+          "parry",
+          "guard"
         ]
       }
     }
@@ -898,6 +976,43 @@
   },
   {
     "kind": "achievement",
+    "id": "ach_personal_best_setter",
+    "name": "Clockbreaker",
+    "wiki": {
+      "wikiDescription": "Set a personal best clear time in any Delve, Boss encounter, or Field Event.",
+      "lore": "Warden chroniclers chalk the fastest route times beside every gate frame for rivals to chase.",
+      "acquisitionSource": "Clear a timed delve, boss fight, or field event faster than your prior mark.",
+      "tags": [
+        "achievement",
+        "delve",
+        "exploration",
+        "records",
+        "speed"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "achievementId": "ach_personal_best_setter",
+      "name": "Clockbreaker",
+      "category": "exploration",
+      "targetCount": 1,
+      "points": 15,
+      "wiki": {
+        "wikiDescription": "Set a personal best clear time in any Delve, Boss encounter, or Field Event.",
+        "lore": "Warden chroniclers chalk the fastest route times beside every gate frame for rivals to chase.",
+        "acquisitionSource": "Clear a timed delve, boss fight, or field event faster than your prior mark.",
+        "tags": [
+          "achievement",
+          "exploration",
+          "records",
+          "speed",
+          "delve"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "achievement",
     "id": "ach_reroll_1",
     "name": "Second Edge",
     "wiki": {
@@ -1291,6 +1406,48 @@
           "combat",
           "combat",
           "tier_5"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "achievement",
+    "id": "ach_tutorial_graduate",
+    "name": "Lantern Initiate",
+    "wiki": {
+      "wikiDescription": "Complete or graduate the Lanternwood field orientation.",
+      "lore": "Even seasoned delvers still trace the chalk arrows outside Ironwood Gate before crossing deeper rifts.",
+      "acquisitionSource": "Starter city and Ironwood Outskirts field orientation.",
+      "tags": [
+        "achievement",
+        "exploration",
+        "ironwood",
+        "onboarding",
+        "tutorial"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "achievementId": "ach_tutorial_graduate",
+      "name": "Lantern Initiate",
+      "category": "exploration",
+      "targetCount": 1,
+      "points": 10,
+      "titleReward": {
+        "titleId": "title_lantern_initiate",
+        "displayTitle": "Lantern Initiate",
+        "grantsCombatStats": false
+      },
+      "wiki": {
+        "wikiDescription": "Complete or graduate the Lanternwood field orientation.",
+        "lore": "Even seasoned delvers still trace the chalk arrows outside Ironwood Gate before crossing deeper rifts.",
+        "acquisitionSource": "Starter city and Ironwood Outskirts field orientation.",
+        "tags": [
+          "achievement",
+          "exploration",
+          "onboarding",
+          "tutorial",
+          "ironwood"
         ]
       }
     }

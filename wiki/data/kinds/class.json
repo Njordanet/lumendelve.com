@@ -26,7 +26,6 @@
         "astralyst"
       ],
       "baseHp": 115,
-      "baseSpeed": 95,
       "physAtk": 80,
       "physDef": 90,
       "elemAtk": 75,
@@ -75,7 +74,6 @@
         "mindweaver"
       ],
       "baseHp": 100,
-      "baseSpeed": 100,
       "physAtk": 60,
       "physDef": 75,
       "elemAtk": 120,
@@ -124,7 +122,6 @@
         "wayfinder"
       ],
       "baseHp": 105,
-      "baseSpeed": 125,
       "physAtk": 115,
       "physDef": 80,
       "elemAtk": 85,
@@ -173,7 +170,6 @@
         "reaver"
       ],
       "baseHp": 140,
-      "baseSpeed": 85,
       "physAtk": 110,
       "physDef": 115,
       "elemAtk": 60,

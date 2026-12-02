@@ -4,12 +4,12 @@
     "id": "loot",
     "name": "Rift Loot & Drop Tables",
     "wiki": {
-      "wikiDescription": "Deterministic Rift drop rates, scarcity-tuned Glyph variants, Realm Boss accessories, Lv 20 Mythic pieces, and diminishing-return Tier scaling.",
-      "lore": "The Rifts hoard memory and metal alike; only the patient see an Epic glyph glint inside an iron chest.",
+      "wikiDescription": "Deterministic Rift drop rates for gear, Realm Boss accessories, Lv 90+ Sovereign Ultimate weapons, Upgrade Materials, and diminishing-return Tier scaling.",
+      "lore": "The Rifts hoard forgotten iron and luminous relics; delvers claim stronger steel and upgrade materials with each deeper tier.",
       "acquisitionSource": "Rift Combat, Treasure Chests, Elites, and Realm Bosses across Areas 1-3.",
       "tags": [
         "drop_tables",
-        "glyph_variants",
+        "gear",
         "loot",
         "lv_1_20",
         "mechanics"
@@ -20,14 +20,14 @@
       "id": "loot",
       "name": "Rift Loot & Drop Tables",
       "wiki": {
-        "wikiDescription": "Deterministic Rift drop rates, scarcity-tuned Glyph variants, Realm Boss accessories, Lv 20 Mythic pieces, and diminishing-return Tier scaling.",
-        "lore": "The Rifts hoard memory and metal alike; only the patient see an Epic glyph glint inside an iron chest.",
+        "wikiDescription": "Deterministic Rift drop rates for gear, Realm Boss accessories, Lv 90+ Sovereign Ultimate weapons, Upgrade Materials, and diminishing-return Tier scaling.",
+        "lore": "The Rifts hoard forgotten iron and luminous relics; delvers claim stronger steel and upgrade materials with each deeper tier.",
         "acquisitionSource": "Rift Combat, Treasure Chests, Elites, and Realm Bosses across Areas 1-3.",
         "tags": [
           "mechanics",
           "loot",
           "drop_tables",
-          "glyph_variants",
+          "gear",
           "lv_1_20"
         ]
       },
@@ -46,7 +46,7 @@
             1
           ],
           "glyphChance": 0.006,
-          "gearChance": 0.25,
+          "gearChance": 0.125,
           "gearRarityWeights": {
             "common": 82,
             "uncommon": 17.1,
@@ -82,27 +82,27 @@
         },
         "elite": {
           "goldRange": [
-            15,
-            25
+            30,
+            50
           ],
           "dustRange": [
-            10,
-            20
+            20,
+            40
           ],
           "materialRange": [
-            2,
-            3
+            4,
+            6
           ],
-          "glyphChance": 0.06,
-          "gearChance": 0.8,
+          "glyphChance": 0.12,
+          "gearChance": 1,
           "gearRarityWeights": {
-            "common": 67.7,
-            "uncommon": 29,
-            "rare": 2.894,
-            "epic": 0.406,
+            "common": 50,
+            "uncommon": 32,
+            "rare": 15,
+            "epic": 3,
             "mythic": 0
           },
-          "sealedCacheChance": 0.05
+          "sealedCacheChance": 0.1
         },
         "realm_boss": {
           "goldRange": [

@@ -5,7 +5,48 @@
   let prefersReducedMotion = reducedMotionQuery.matches;
 
   /* ------------------------------------------------------------------------
-     1. Subtle Ambient Lumen Glow + Canvas Particle Embers
+     1. Mobile Navigation Drawer
+     ------------------------------------------------------------------------ */
+  const navToggle = document.getElementById('nav-toggle');
+  const mobileDrawer = document.getElementById('mobile-drawer');
+
+  function setDrawerOpen(open) {
+    if (!navToggle || !mobileDrawer) return;
+    mobileDrawer.classList.toggle('is-open', open);
+    mobileDrawer.setAttribute('aria-hidden', String(!open));
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+
+  if (navToggle && mobileDrawer) {
+    navToggle.addEventListener('click', function () {
+      const isOpen = mobileDrawer.classList.contains('is-open');
+      setDrawerOpen(!isOpen);
+    });
+
+    mobileDrawer.querySelectorAll('[data-drawer-close]').forEach(function (el) {
+      el.addEventListener('click', function () {
+        setDrawerOpen(false);
+      });
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && mobileDrawer.classList.contains('is-open')) {
+        setDrawerOpen(false);
+        navToggle.focus();
+      }
+    });
+
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 768 && mobileDrawer.classList.contains('is-open')) {
+        setDrawerOpen(false);
+      }
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     2. Hero Ambient Glow & Lumen Embers Canvas
      ------------------------------------------------------------------------ */
   const hero = document.querySelector('.hero');
   const canvas = document.getElementById('lumen-embers');
@@ -32,10 +73,10 @@
     if (!ctx) return;
 
     const palette = [
-      { color: '251, 191, 36', weight: 0.56 }, // warm lumen gold
-      { color: '245, 158, 11', weight: 0.24 }, // deep amber
-      { color: '45, 212, 191', weight: 0.12 }, // arcane teal
-      { color: '167, 139, 250', weight: 0.08 }, // arcane violet
+      { color: '251, 191, 36', weight: 0.52 },
+      { color: '245, 158, 11', weight: 0.22 },
+      { color: '56, 189, 248', weight: 0.16 },
+      { color: '45, 212, 191', weight: 0.1 },
     ];
 
     let width = 0;
@@ -55,7 +96,6 @@
     }
 
     function createParticle(spawnAtBottom) {
-      const radius = 1.1 + Math.random() * 2.1;
       return {
         x: Math.random() * width,
         y: spawnAtBottom ? height + Math.random() * 40 : Math.random() * height,
@@ -64,10 +104,26 @@
         swayAmp: 6 + Math.random() * 14,
         swayFreq: 0.4 + Math.random() * 0.9,
         phase: Math.random() * Math.PI * 2,
-        radius: radius,
-        alpha: 0.28 + Math.random() * 0.52,
+        radius: 1.1 + Math.random() * 2.0,
+        alpha: 0.28 + Math.random() * 0.48,
         rgb: pickColor(),
       };
+    }
+
+    function drawStaticFrame() {
+      ctx.clearRect(0, 0, width, height);
+      for (let i = 0; i < particles.length; i += 1) {
+        const p = particles[i];
+        const glowRadius = p.radius * 3.4;
+        const grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, glowRadius);
+        grad.addColorStop(0, 'rgba(' + p.rgb + ', ' + p.alpha.toFixed(3) + ')');
+        grad.addColorStop(0.45, 'rgba(' + p.rgb + ', ' + (p.alpha * 0.35).toFixed(3) + ')');
+        grad.addColorStop(1, 'rgba(' + p.rgb + ', 0)');
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, glowRadius, 0, Math.PI * 2);
+        ctx.fill();
+      }
     }
 
     function resize() {
@@ -79,28 +135,12 @@
       canvas.height = Math.floor(height * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-      const targetCount = width < 640 ? 22 : width < 1024 ? 34 : 44;
+      const targetCount = width < 640 ? 20 : width < 1024 ? 30 : 40;
       particles = [];
       for (let i = 0; i < targetCount; i += 1) {
         particles.push(createParticle(false));
       }
       drawStaticFrame();
-    }
-
-    function drawStaticFrame() {
-      ctx.clearRect(0, 0, width, height);
-      for (let i = 0; i < particles.length; i += 1) {
-        const p = particles[i];
-        const glowRadius = p.radius * 3.4;
-        const grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, glowRadius);
-        grad.addColorStop(0, 'rgba(' + p.rgb + ', ' + p.alpha.toFixed(3) + ')');
-        grad.addColorStop(0.45, 'rgba(' + p.rgb + ', ' + (p.alpha * 0.36).toFixed(3) + ')');
-        grad.addColorStop(1, 'rgba(' + p.rgb + ', 0)');
-        ctx.fillStyle = grad;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, glowRadius, 0, Math.PI * 2);
-        ctx.fill();
-      }
     }
 
     function tick(now) {
@@ -129,7 +169,7 @@
         const glowRadius = p.radius * 3.4;
         const grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, glowRadius);
         grad.addColorStop(0, 'rgba(' + p.rgb + ', ' + currentAlpha.toFixed(3) + ')');
-        grad.addColorStop(0.45, 'rgba(' + p.rgb + ', ' + (currentAlpha * 0.36).toFixed(3) + ')');
+        grad.addColorStop(0.45, 'rgba(' + p.rgb + ', ' + (currentAlpha * 0.35).toFixed(3) + ')');
         grad.addColorStop(1, 'rgba(' + p.rgb + ', 0)');
 
         ctx.fillStyle = grad;
@@ -164,115 +204,242 @@
       else start();
     });
 
-    const onMotionChange = function (event) {
-      prefersReducedMotion = event.matches;
-      if (prefersReducedMotion) stop();
-      else start();
-    };
     if (typeof reducedMotionQuery.addEventListener === 'function') {
-      reducedMotionQuery.addEventListener('change', onMotionChange);
+      reducedMotionQuery.addEventListener('change', function (event) {
+        prefersReducedMotion = event.matches;
+        if (prefersReducedMotion) stop();
+        else start();
+      });
     }
   }
 
   initEmberCanvas();
 
   /* ------------------------------------------------------------------------
-     2. World Atlas: Realm Filter + City -> Biome Spotlight
+     3. Interactive Class Selector (#classes)
      ------------------------------------------------------------------------ */
-  const filterButtons = Array.from(document.querySelectorAll('[data-realm-filter]'));
-  const cityButtons = Array.from(document.querySelectorAll('.city-row[data-city]'));
-  const biomeCards = Array.from(document.querySelectorAll('.biome-card[data-city]'));
+  const CLASSES_DATA = {
+    squire: {
+      name: 'Squire',
+      role: 'Frontline Melee',
+      stronghold: 'Steel Watch',
+      accent: 'var(--sky-400)',
+      spotlightX: '15.5%',
+      spotlightRgb: '56, 189, 248',
+      desc:
+        'Stalwart vanguard forged beneath the Ironspire smelters. Squires anchor every expedition with heavy armor, disciplined guard stances, and sweeping cleaves that break enemy lines.',
+      specs: [
+        {
+          name: 'Aegis',
+          focus: 'Shield & Barrier',
+          desc: 'Command radiant wards, intercept lethal strikes, and hold the line while your squad turns the tide.',
+        },
+        {
+          name: 'Reaver',
+          focus: 'Heavy Cleave',
+          desc: 'Channel raw iron fury into crushing overhead arcs that shatter armor and stagger elite guardians.',
+        },
+      ],
+    },
+    scout: {
+      name: 'Scout',
+      role: 'Agility Skirmisher',
+      stronghold: 'Vesperwood',
+      accent: 'var(--teal-400)',
+      spotlightX: '39.5%',
+      spotlightRgb: '45, 212, 191',
+      desc:
+        'Swift canopy skirmisher riding Vesperwood gales to weave through danger, accelerate combat tempo, and pierce marked targets with razor-sharp precision.',
+      specs: [
+        {
+          name: 'Zephyr',
+          focus: 'Gale Tempo',
+          desc: 'Ride whistling updrafts to chain rapid slashes, outpace enemy counters, and strike before foes recover.',
+        },
+        {
+          name: 'Wayfinder',
+          focus: 'Precision Volley',
+          desc: 'Draw enchanted longbows from afar, marking priority threats and unleashing piercing arrow storms.',
+        },
+      ],
+    },
+    arcanist: {
+      name: 'Arcanist',
+      role: 'Magic & Psychic Caster',
+      stronghold: 'Runewick',
+      accent: 'var(--violet-400)',
+      spotlightX: '62%',
+      spotlightRgb: '167, 139, 250',
+      desc:
+        'Scholar of Runewick crystalline spires refracting Fire, Ice, and psionic pressure to fracture elemental barriers and dictate the flow of battle.',
+      specs: [
+        {
+          name: 'Prismancer',
+          focus: 'Fire & Ice',
+          desc: 'Blend searing ember cascades with glacial shards to trigger devastating elemental fractures.',
+        },
+        {
+          name: 'Mindweaver',
+          focus: 'Psionic Control',
+          desc: 'Bend rift pressure to silence enemy casts, delay elite threats, and control crowded chambers.',
+        },
+      ],
+    },
+    acolyte: {
+      name: 'Acolyte',
+      role: 'Light & Support',
+      stronghold: 'Sunhaven',
+      accent: 'var(--amber-400)',
+      spotlightX: '84.5%',
+      spotlightRgb: '251, 191, 36',
+      desc:
+        'Devoted conduit of Sunhaven dawn-choirs weaving radiant healing surges, cleansing wards, and tidal light strikes that keep parties standing in deep rifts.',
+      specs: [
+        {
+          name: 'Luminar',
+          focus: 'Cleansing Choir',
+          desc: 'Restore battered allies with resonant light hymns while purging curses and reinforcing party defenses.',
+        },
+        {
+          name: 'Astralyst',
+          focus: 'Radiant Hybrid',
+          desc: 'Balance restorative dawnlight with searing astral beams that punish shadow-born horrors.',
+        },
+      ],
+    },
+  };
 
-  let activeFilter = 'all';
-  let selectedCity = 'steel_watch';
+  const classTabs = Array.from(document.querySelectorAll('.class-tab[data-class]'));
+  const classHotspots = Array.from(document.querySelectorAll('.lineup-hotspot[data-class]'));
+  const lineupStage = document.getElementById('lineup-stage');
+  const classDossier = document.getElementById('class-dossier');
+  const dossierRole = document.getElementById('dossier-role');
+  const dossierStronghold = document.getElementById('dossier-stronghold');
+  const dossierName = document.getElementById('dossier-name');
+  const dossierDesc = document.getElementById('dossier-desc');
+  const spec1Name = document.getElementById('spec-1-name');
+  const spec1Focus = document.getElementById('spec-1-focus');
+  const spec1Desc = document.getElementById('spec-1-desc');
+  const spec2Name = document.getElementById('spec-2-name');
+  const spec2Focus = document.getElementById('spec-2-focus');
+  const spec2Desc = document.getElementById('spec-2-desc');
 
-  function renderWorldAtlas() {
-    filterButtons.forEach(function (btn) {
-      const isActive = btn.dataset.realmFilter === activeFilter;
-      btn.classList.toggle('is-active', isActive);
-      btn.setAttribute('aria-pressed', String(isActive));
+  function selectClass(classKey) {
+    const data = CLASSES_DATA[classKey];
+    if (!data || !classDossier) return;
+
+    classTabs.forEach(function (tab) {
+      const active = tab.dataset.class === classKey;
+      tab.classList.toggle('is-active', active);
+      tab.setAttribute('aria-selected', String(active));
     });
 
-    cityButtons.forEach(function (btn) {
-      const tier = btn.dataset.tier;
-      const matchesFilter = activeFilter === 'all' || tier === activeFilter;
-      const isSelected = btn.dataset.city === selectedCity;
-      btn.classList.toggle('is-selected', isSelected);
-      btn.classList.toggle('is-dimmed', !matchesFilter);
-      btn.setAttribute('aria-pressed', String(isSelected));
+    classHotspots.forEach(function (spot) {
+      spot.classList.toggle('is-active', spot.dataset.class === classKey);
     });
 
-    biomeCards.forEach(function (card) {
-      const tier = card.dataset.tier;
-      const matchesFilter = activeFilter === 'all' || tier === activeFilter;
-      const matchesCity = card.dataset.city === selectedCity;
-      card.classList.toggle('is-highlighted', matchesCity && matchesFilter);
-      card.classList.toggle('is-dimmed', !matchesFilter);
-    });
+    if (lineupStage) {
+      lineupStage.style.setProperty('--spotlight-x', data.spotlightX);
+      lineupStage.style.setProperty('--spotlight-rgb', data.spotlightRgb);
+    }
+
+    classDossier.style.setProperty('--dossier-accent', data.accent);
+    classDossier.setAttribute('aria-labelledby', 'tab-' + classKey);
+
+    if (dossierRole) dossierRole.textContent = data.role;
+    if (dossierStronghold) dossierStronghold.textContent = 'Stronghold: ' + data.stronghold;
+    if (dossierName) dossierName.textContent = data.name;
+    if (dossierDesc) dossierDesc.textContent = data.desc;
+
+    if (spec1Name) spec1Name.textContent = data.specs[0].name;
+    if (spec1Focus) spec1Focus.textContent = data.specs[0].focus;
+    if (spec1Desc) spec1Desc.textContent = data.specs[0].desc;
+
+    if (spec2Name) spec2Name.textContent = data.specs[1].name;
+    if (spec2Focus) spec2Focus.textContent = data.specs[1].focus;
+    if (spec2Desc) spec2Desc.textContent = data.specs[1].desc;
   }
 
-  filterButtons.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      activeFilter = btn.dataset.realmFilter || 'all';
-      if (activeFilter === 'solstice') {
-        selectedCity = 'solstice';
-      } else if (activeFilter === 'starter' && selectedCity === 'solstice') {
-        selectedCity = 'steel_watch';
+  classTabs.forEach(function (tab, index) {
+    tab.addEventListener('click', function () {
+      selectClass(tab.dataset.class);
+    });
+
+    tab.addEventListener('keydown', function (event) {
+      if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
+      event.preventDefault();
+      const nextIndex =
+        event.key === 'ArrowRight'
+          ? (index + 1) % classTabs.length
+          : (index - 1 + classTabs.length) % classTabs.length;
+      const nextTab = classTabs[nextIndex];
+      if (nextTab) {
+        nextTab.focus();
+        selectClass(nextTab.dataset.class);
       }
-      renderWorldAtlas();
     });
   });
 
-  cityButtons.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      selectedCity = btn.dataset.city || 'steel_watch';
-      if (activeFilter !== 'all' && btn.dataset.tier !== activeFilter) {
-        activeFilter = 'all';
-      }
-      renderWorldAtlas();
+  classHotspots.forEach(function (spot) {
+    spot.addEventListener('click', function () {
+      selectClass(spot.dataset.class);
     });
   });
 
   /* ------------------------------------------------------------------------
-     3. Elemental Affinity Matrix Inspector
+     4. World & Realms Map Sync (#world)
      ------------------------------------------------------------------------ */
-  const AFFINITY_DATA = {
-    fire:     { label: 'Fire',     color: '#f97316', strong: '1.5× vs Ice, Wind',        weak: '0.75× vs Fire, Water' },
-    water:    { label: 'Water',    color: '#38bdf8', strong: '1.5× vs Fire, Earth',      weak: '0.75× vs Water, Ice' },
-    ice:      { label: 'Ice',      color: '#a5f3fc', strong: '1.5× vs Earth, Wind',      weak: '0.75× vs Fire, Ice' },
-    earth:    { label: 'Earth',    color: '#fbbf24', strong: '1.5× vs Fire',             weak: '0.75× vs Water, Earth, Wind' },
-    wind:     { label: 'Wind',     color: '#34d399', strong: '1.5× vs Water, Earth',     weak: '0.75× vs Ice, Wind' },
-    light:    { label: 'Light',    color: '#fde047', strong: '1.25× vs Dark',            weak: '0.75× vs Light' },
-    dark:     { label: 'Dark',     color: '#c084fc', strong: '1.25× vs Light',           weak: '0.75× vs Dark' },
-    physical: { label: 'Physical', color: '#cbd5e1', strong: '1.0× Neutral vs Most',     weak: '0.75× vs Earth' },
+  const REALMS_DATA = {
+    steel_watch: {
+      eyebrow: 'Starter Stronghold • Squire',
+      title: 'Steel Watch',
+      sub: 'Gateway to Ironspire Vaults (Lv 1–5)',
+    },
+    vesperwood: {
+      eyebrow: 'Starter Stronghold • Scout',
+      title: 'Vesperwood',
+      sub: 'Gateway to Galehollow Canopy (Lv 1–5)',
+    },
+    runewick: {
+      eyebrow: 'Starter Stronghold • Arcanist',
+      title: 'Runewick',
+      sub: 'Gateway to Prism Vaults (Lv 1–5)',
+    },
+    sunhaven: {
+      eyebrow: 'Starter Stronghold • Acolyte',
+      title: 'Sunhaven',
+      sub: 'Gateway to Dawnlit Sanctum (Lv 1–5)',
+    },
+    solstice: {
+      eyebrow: 'Grand Convergence Nexus',
+      title: 'Solstice',
+      sub: 'Sunken Causeway, Emberroot Hollows & Shattered Lumenworks (Lv 6–100)',
+    },
   };
 
-  const affinityButtons = Array.from(document.querySelectorAll('.affinity-btn[data-element]'));
-  const affName = document.getElementById('aff-name');
-  const affStrong = document.getElementById('aff-strong');
-  const affWeak = document.getElementById('aff-weak');
+  const realmCards = Array.from(document.querySelectorAll('.realm-card[data-realm]'));
+  const mapEyebrow = document.getElementById('map-caption-eyebrow');
+  const mapTitle = document.getElementById('map-caption-title');
+  const mapSub = document.getElementById('map-caption-sub');
 
-  function selectAffinity(elementKey) {
-    const info = AFFINITY_DATA[elementKey];
-    if (!info || !affName || !affStrong || !affWeak) return;
+  function selectRealm(realmKey) {
+    const info = REALMS_DATA[realmKey];
+    if (!info) return;
 
-    affinityButtons.forEach(function (btn) {
-      const active = btn.dataset.element === elementKey;
-      btn.classList.toggle('is-active', active);
-      btn.setAttribute('aria-pressed', String(active));
+    realmCards.forEach(function (card) {
+      const selected = card.dataset.realm === realmKey;
+      card.classList.toggle('is-selected', selected);
+      card.setAttribute('aria-pressed', String(selected));
     });
 
-    affName.textContent = info.label;
-    affName.style.color = info.color;
-    affStrong.textContent = info.strong;
-    affWeak.textContent = info.weak;
+    if (mapEyebrow) mapEyebrow.textContent = info.eyebrow;
+    if (mapTitle) mapTitle.textContent = info.title;
+    if (mapSub) mapSub.textContent = info.sub;
   }
 
-  affinityButtons.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      selectAffinity(btn.dataset.element);
+  realmCards.forEach(function (card) {
+    card.addEventListener('click', function () {
+      selectRealm(card.dataset.realm);
     });
   });
-
-  renderWorldAtlas();
 })();
