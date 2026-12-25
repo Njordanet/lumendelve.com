@@ -1,14 +1,42 @@
 {
-  "generatedAt": "2026-12-25T15:17:30.393Z",
-  "latestVersion": "0.105.0",
+  "generatedAt": "2026-12-25T18:06:44.715Z",
+  "latestVersion": "0.105.1",
   "latestDate": "2026-12-25",
-  "totalReleases": 203,
+  "totalReleases": 204,
   "counts": {
     "major": 0,
     "minor": 105,
-    "patch": 98
+    "patch": 99
   },
   "releases": [
+    {
+      "version": "0.105.1",
+      "build": null,
+      "date": "2026-12-25",
+      "sections": [
+        {
+          "heading": "Fixed",
+          "items": [
+            {
+              "lead": "Gathering Nodes Showing as Inactive",
+              "text": "Fixed an issue where arriving in a field zone could leave outdated or inactive gathering nodes on screen and on the minimap, causing \"That gathering node is not active.\" errors. Nodes now match the live zone immediately, failed attempts resync cleanly, and Bond Lv 7+ pets ignore inactive nodes."
+            },
+            {
+              "lead": "Smooth Hill & Mountain Climbing",
+              "text": "Fixed glitching, stalling, and skipping uphill on steep slopes. Climbing speed and ground contact now stay smooth and matched across hills and crests without hopping or pose flicker."
+            },
+            {
+              "lead": "City Arrival Banner Placement",
+              "text": "Moved the arrival banner to the center of the screen above the HUD so it is no longer covered by the chat window or on-screen buttons, while staying click-through."
+            }
+          ]
+        }
+      ],
+      "type": "patch",
+      "id": "v0.105.1",
+      "itemCount": 3,
+      "headline": "Gathering Nodes Showing as Inactive"
+    },
     {
       "version": "0.105.0",
       "build": 194,
