@@ -206,6 +206,370 @@
   },
   {
     "kind": "zone",
+    "id": "field_astral_quarry",
+    "name": "Astral Quarry",
+    "wiki": {
+      "wikiDescription": "Astral Quarry (Open Field Zone, Lv 100-110, Stepped amethyst excavation terraces humming with exposed arcane crystal seams theme).",
+      "lore": "Channeled open-field hunting grounds of Astral Quarry, patrolled by roaming packs, gather nodes, and rare world encounters.",
+      "acquisitionSource": "Accessible via bordering hub city portals and world wayshrines.",
+      "tags": [
+        "Stepped amethyst excavation terraces humming with exposed arcane crystal seams",
+        "astral_quarry",
+        "field_zone"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "zoneId": "field_astral_quarry",
+      "name": "Astral Quarry",
+      "biome": "Stepped amethyst excavation terraces humming with exposed arcane crystal seams",
+      "levelMin": 100,
+      "levelMax": 110,
+      "mobIds": [],
+      "eliteIds": [],
+      "bossId": "",
+      "channelSoftCap": 12,
+      "channelHardCap": 16
+    }
+  },
+  {
+    "kind": "zone",
+    "id": "field_crossroads_basin",
+    "name": "Crossroads Basin",
+    "wiki": {
+      "wikiDescription": "Crossroads Basin (Open Field Zone, Lv 11-20, Broad cobbled caravan valley beneath Solstice's outer aqueducts where every realm road meets theme).",
+      "lore": "Channeled open-field hunting grounds of Crossroads Basin, patrolled by roaming packs, gather nodes, and rare world encounters.",
+      "acquisitionSource": "Accessible via bordering hub city portals and world wayshrines.",
+      "tags": [
+        "Broad cobbled caravan valley beneath Solstice's outer aqueducts where every realm road meets",
+        "crossroads_basin",
+        "field_zone"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "zoneId": "field_crossroads_basin",
+      "name": "Crossroads Basin",
+      "biome": "Broad cobbled caravan valley beneath Solstice's outer aqueducts where every realm road meets",
+      "levelMin": 11,
+      "levelMax": 20,
+      "mobIds": [],
+      "eliteIds": [],
+      "bossId": "",
+      "channelSoftCap": 12,
+      "channelHardCap": 16
+    }
+  },
+  {
+    "kind": "zone",
+    "id": "field_emberroot_thicket",
+    "name": "Emberroot Thicket",
+    "wiki": {
+      "wikiDescription": "Emberroot Thicket (Open Field Zone, Lv 31-40, Volcanic redwood forest whose glowing amber roots warm blackened basalt clearings theme).",
+      "lore": "Channeled open-field hunting grounds of Emberroot Thicket, patrolled by roaming packs, gather nodes, and rare world encounters.",
+      "acquisitionSource": "Accessible via bordering hub city portals and world wayshrines.",
+      "tags": [
+        "Volcanic redwood forest whose glowing amber roots warm blackened basalt clearings",
+        "emberroot_thicket",
+        "field_zone"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "zoneId": "field_emberroot_thicket",
+      "name": "Emberroot Thicket",
+      "biome": "Volcanic redwood forest whose glowing amber roots warm blackened basalt clearings",
+      "levelMin": 31,
+      "levelMax": 40,
+      "mobIds": [],
+      "eliteIds": [],
+      "bossId": "",
+      "channelSoftCap": 12,
+      "channelHardCap": 16
+    }
+  },
+  {
+    "kind": "zone",
+    "id": "field_frostveil_tundra",
+    "name": "Frostveil Tundra",
+    "wiki": {
+      "wikiDescription": "Frostveil Tundra (Open Field Zone, Lv 61-70, Frozen permafrost expanse fractured by sapphire ice fissures and frost-rimed ruins theme).",
+      "lore": "Channeled open-field hunting grounds of Frostveil Tundra, patrolled by roaming packs, gather nodes, and rare world encounters.",
+      "acquisitionSource": "Accessible via bordering hub city portals and world wayshrines.",
+      "tags": [
+        "Frozen permafrost expanse fractured by sapphire ice fissures and frost-rimed ruins",
+        "field_zone",
+        "frostveil_tundra"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "zoneId": "field_frostveil_tundra",
+      "name": "Frostveil Tundra",
+      "biome": "Frozen permafrost expanse fractured by sapphire ice fissures and frost-rimed ruins",
+      "levelMin": 61,
+      "levelMax": 70,
+      "mobIds": [],
+      "eliteIds": [],
+      "bossId": "",
+      "channelSoftCap": 12,
+      "channelHardCap": 16
+    }
+  },
+  {
+    "kind": "zone",
+    "id": "field_gilded_saltflats",
+    "name": "Gilded Saltflats",
+    "wiki": {
+      "wikiDescription": "Gilded Saltflats (Open Field Zone, Lv 51-60, Blinding white-gold salt plains studded with amber crystal outcrops and brine pools theme).",
+      "lore": "Channeled open-field hunting grounds of Gilded Saltflats, patrolled by roaming packs, gather nodes, and rare world encounters.",
+      "acquisitionSource": "Accessible via bordering hub city portals and world wayshrines.",
+      "tags": [
+        "Blinding white-gold salt plains studded with amber crystal outcrops and brine pools",
+        "field_zone",
+        "gilded_saltflats"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "zoneId": "field_gilded_saltflats",
+      "name": "Gilded Saltflats",
+      "biome": "Blinding white-gold salt plains studded with amber crystal outcrops and brine pools",
+      "levelMin": 51,
+      "levelMax": 60,
+      "mobIds": [],
+      "eliteIds": [],
+      "bossId": "",
+      "channelSoftCap": 12,
+      "channelHardCap": 16
+    }
+  },
+  {
+    "kind": "zone",
+    "id": "field_ironwood_outskirts",
+    "name": "Ironwood Outskirts",
+    "wiki": {
+      "wikiDescription": "Ironwood Outskirts (Open Field Zone, Lv 1-10, Fortified ironwood pine borderlands scarred by quarry carts and watchtower palisades theme).",
+      "lore": "Channeled open-field hunting grounds of Ironwood Outskirts, patrolled by roaming packs, gather nodes, and rare world encounters.",
+      "acquisitionSource": "Accessible via bordering hub city portals and world wayshrines.",
+      "tags": [
+        "Fortified ironwood pine borderlands scarred by quarry carts and watchtower palisades",
+        "field_zone",
+        "ironwood_outskirts"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "zoneId": "field_ironwood_outskirts",
+      "name": "Ironwood Outskirts",
+      "biome": "Fortified ironwood pine borderlands scarred by quarry carts and watchtower palisades",
+      "levelMin": 1,
+      "levelMax": 10,
+      "mobIds": [],
+      "eliteIds": [],
+      "bossId": "",
+      "channelSoftCap": 12,
+      "channelHardCap": 16
+    }
+  },
+  {
+    "kind": "zone",
+    "id": "field_shattered_azria",
+    "name": "Shattered Zaria",
+    "wiki": {
+      "wikiDescription": "Shattered Zaria (Open Field Zone, Lv 91-100, Apex sky-archipelago of suspended crystal islands linked by wide ancient stone sky-bridges over open void theme).",
+      "lore": "Channeled open-field hunting grounds of Shattered Zaria, patrolled by roaming packs, gather nodes, and rare world encounters.",
+      "acquisitionSource": "Accessible via bordering hub city portals and world wayshrines.",
+      "tags": [
+        "Apex sky-archipelago of suspended crystal islands linked by wide ancient stone sky-bridges over open void",
+        "field_zone",
+        "shattered_azria"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "zoneId": "field_shattered_azria",
+      "name": "Shattered Zaria",
+      "biome": "Apex sky-archipelago of suspended crystal islands linked by wide ancient stone sky-bridges over open void",
+      "levelMin": 91,
+      "levelMax": 100,
+      "mobIds": [],
+      "eliteIds": [],
+      "bossId": "",
+      "channelSoftCap": 12,
+      "channelHardCap": 16
+    }
+  },
+  {
+    "kind": "zone",
+    "id": "field_starfall_spire",
+    "name": "Starfall Spire",
+    "wiki": {
+      "wikiDescription": "Starfall Spire (Open Field Zone, Lv 81-90, High-altitude astral crater ringed by fallen star-shards and shattered celestial observatories theme).",
+      "lore": "Channeled open-field hunting grounds of Starfall Spire, patrolled by roaming packs, gather nodes, and rare world encounters.",
+      "acquisitionSource": "Accessible via bordering hub city portals and world wayshrines.",
+      "tags": [
+        "High-altitude astral crater ringed by fallen star-shards and shattered celestial observatories",
+        "field_zone",
+        "starfall_spire"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "zoneId": "field_starfall_spire",
+      "name": "Starfall Spire",
+      "biome": "High-altitude astral crater ringed by fallen star-shards and shattered celestial observatories",
+      "levelMin": 81,
+      "levelMax": 90,
+      "mobIds": [],
+      "eliteIds": [],
+      "bossId": "",
+      "channelSoftCap": 12,
+      "channelHardCap": 16
+    }
+  },
+  {
+    "kind": "zone",
+    "id": "field_sunbleached_dunes",
+    "name": "Sunbleached Dunes",
+    "wiki": {
+      "wikiDescription": "Sunbleached Dunes (Open Field Zone, Lv 100-110, Golden sandstone flats dotted with sunken temple ruins and palm-ringed oasis pools theme).",
+      "lore": "Channeled open-field hunting grounds of Sunbleached Dunes, patrolled by roaming packs, gather nodes, and rare world encounters.",
+      "acquisitionSource": "Accessible via bordering hub city portals and world wayshrines.",
+      "tags": [
+        "Golden sandstone flats dotted with sunken temple ruins and palm-ringed oasis pools",
+        "field_zone",
+        "sunbleached_dunes"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "zoneId": "field_sunbleached_dunes",
+      "name": "Sunbleached Dunes",
+      "biome": "Golden sandstone flats dotted with sunken temple ruins and palm-ringed oasis pools",
+      "levelMin": 100,
+      "levelMax": 110,
+      "mobIds": [],
+      "eliteIds": [],
+      "bossId": "",
+      "channelSoftCap": 12,
+      "channelHardCap": 16
+    }
+  },
+  {
+    "kind": "zone",
+    "id": "field_sunken_marshlands",
+    "name": "Sunken Marshlands",
+    "wiki": {
+      "wikiDescription": "Sunken Marshlands (Open Field Zone, Lv 21-30, Misty flooded reedlands bridged by mossy stonework and half-submerged watchtowers theme).",
+      "lore": "Channeled open-field hunting grounds of Sunken Marshlands, patrolled by roaming packs, gather nodes, and rare world encounters.",
+      "acquisitionSource": "Accessible via bordering hub city portals and world wayshrines.",
+      "tags": [
+        "Misty flooded reedlands bridged by mossy stonework and half-submerged watchtowers",
+        "field_zone",
+        "sunken_marshlands"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "zoneId": "field_sunken_marshlands",
+      "name": "Sunken Marshlands",
+      "biome": "Misty flooded reedlands bridged by mossy stonework and half-submerged watchtowers",
+      "levelMin": 21,
+      "levelMax": 30,
+      "mobIds": [],
+      "eliteIds": [],
+      "bossId": "",
+      "channelSoftCap": 12,
+      "channelHardCap": 16
+    }
+  },
+  {
+    "kind": "zone",
+    "id": "field_umbral_riftwood",
+    "name": "Umbral Riftwood",
+    "wiki": {
+      "wikiDescription": "Umbral Riftwood (Open Field Zone, Lv 71-80, Dusk-shrouded petrified forest pierced by rift-crystal clusters and shadowy sinkholes theme).",
+      "lore": "Channeled open-field hunting grounds of Umbral Riftwood, patrolled by roaming packs, gather nodes, and rare world encounters.",
+      "acquisitionSource": "Accessible via bordering hub city portals and world wayshrines.",
+      "tags": [
+        "Dusk-shrouded petrified forest pierced by rift-crystal clusters and shadowy sinkholes",
+        "field_zone",
+        "umbral_riftwood"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "zoneId": "field_umbral_riftwood",
+      "name": "Umbral Riftwood",
+      "biome": "Dusk-shrouded petrified forest pierced by rift-crystal clusters and shadowy sinkholes",
+      "levelMin": 71,
+      "levelMax": 80,
+      "mobIds": [],
+      "eliteIds": [],
+      "bossId": "",
+      "channelSoftCap": 12,
+      "channelHardCap": 16
+    }
+  },
+  {
+    "kind": "zone",
+    "id": "field_whispering_boughs",
+    "name": "Whispering Boughs",
+    "wiki": {
+      "wikiDescription": "Whispering Boughs (Open Field Zone, Lv 100-110, Emerald twilight forest threaded with bioluminescent moss streams and ancient druidic arches theme).",
+      "lore": "Channeled open-field hunting grounds of Whispering Boughs, patrolled by roaming packs, gather nodes, and rare world encounters.",
+      "acquisitionSource": "Accessible via bordering hub city portals and world wayshrines.",
+      "tags": [
+        "Emerald twilight forest threaded with bioluminescent moss streams and ancient druidic arches",
+        "field_zone",
+        "whispering_boughs"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "zoneId": "field_whispering_boughs",
+      "name": "Whispering Boughs",
+      "biome": "Emerald twilight forest threaded with bioluminescent moss streams and ancient druidic arches",
+      "levelMin": 100,
+      "levelMax": 110,
+      "mobIds": [],
+      "eliteIds": [],
+      "bossId": "",
+      "channelSoftCap": 12,
+      "channelHardCap": 16
+    }
+  },
+  {
+    "kind": "zone",
+    "id": "field_windcarved_steppe",
+    "name": "Windcarved Steppe",
+    "wiki": {
+      "wikiDescription": "Windcarved Steppe (Open Field Zone, Lv 41-50, Highland bronze-grass plateau sculpted by gale winds into natural stone arches and rings theme).",
+      "lore": "Channeled open-field hunting grounds of Windcarved Steppe, patrolled by roaming packs, gather nodes, and rare world encounters.",
+      "acquisitionSource": "Accessible via bordering hub city portals and world wayshrines.",
+      "tags": [
+        "Highland bronze-grass plateau sculpted by gale winds into natural stone arches and rings",
+        "field_zone",
+        "windcarved_steppe"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "zoneId": "field_windcarved_steppe",
+      "name": "Windcarved Steppe",
+      "biome": "Highland bronze-grass plateau sculpted by gale winds into natural stone arches and rings",
+      "levelMin": 41,
+      "levelMax": 50,
+      "mobIds": [],
+      "eliteIds": [],
+      "bossId": "",
+      "channelSoftCap": 12,
+      "channelHardCap": 16
+    }
+  },
+  {
+    "kind": "zone",
     "id": "galehollow_canopy",
     "name": "The Galehollow Canopy",
     "wiki": {

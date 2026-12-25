@@ -39066,6 +39066,2627 @@
   },
   {
     "kind": "enemy",
+    "id": "nm_astral_quarry",
+    "name": "The Prism Colossus (Apex Ley-Vein Titan)",
+    "wiki": {
+      "wikiDescription": "The Prism Colossus, Apex Ley-Vein Titan: rare open-field Notorious Monster in astral quarry (1-3 hour respawn).",
+      "lore": "A towering apex threat stalking astral quarry, carrying a signature card and rare aura dye chance.",
+      "acquisitionSource": "Spawns rarely in open-field zone astral quarry.",
+      "tags": [
+        "astral_quarry",
+        "notorious_monster",
+        "open_field"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "meteorite_golem",
+        "kind": "enemy",
+        "name": "Meteorite Golem"
+      }
+    ],
+    "data": {
+      "id": "nm_astral_quarry",
+      "name": "The Prism Colossus",
+      "level": 84,
+      "rank": "Normal",
+      "hp": 30996,
+      "experiencePercent": 15,
+      "city": "solstice",
+      "biome": "shattered_lumenworks",
+      "starterRiftName": "Starfall Spire Rift",
+      "tier": "boss",
+      "role": "standard",
+      "primaryElement": "fire",
+      "baseHp": 30996,
+      "atkMin": 1576,
+      "atkMax": 1778,
+      "archetype": "colossus",
+      "speciesId": "meteorite_golem",
+      "modelId": "meteorite_golem",
+      "rigFamily": "colossus",
+      "visualHeightM": 2.42,
+      "visualRadiusM": 0.88,
+      "signatureMechanic": "Apex Ley-Vein Titan — spawns every 1–3 hours in astral quarry.",
+      "stats": {
+        "maxHp": 30996,
+        "physAtk": 1677,
+        "physDef": 875,
+        "elemAtk": 1510,
+        "elemDef": 826,
+        "specAtk": 1593,
+        "specDef": 826,
+        "critChance": 0.04,
+        "critMultiplier": 1.5,
+        "dodgeChance": 0.03,
+        "dodgeCap": 0.4,
+        "accuracy": 0.95
+      },
+      "moves": [
+        {
+          "skillId": "ember_bolt",
+          "name": "Ember Bolt",
+          "levelReq": 1,
+          "rarity": "common",
+          "classLock": "arcanist",
+          "slotType": "move",
+          "category": "magic",
+          "element": "fire",
+          "basePower": 55,
+          "cooldownSec": 6.8,
+          "castTimeMs": 250,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Reliable Fire filler bolt built for steady elemental pressure",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Ember Bolt: Reliable Fire filler bolt built for steady elemental pressure",
+            "lore": "A bright cinder flicked from a novice staff-head; quick to cast and stubborn to extinguish.",
+            "acquisitionSource": "Unlocks automatically at Lv 1 (Arcanist Skill)",
+            "tags": [
+              "lv_1_20",
+              "starter_skill",
+              "arcanist",
+              "move",
+              "fire",
+              "magic"
+            ]
+          },
+          "weaponLock": [
+            "staff"
+          ],
+          "vfxKind": "staff_ember_bolt",
+          "animClip": "Wep_staff_ElemBolt"
+        },
+        {
+          "skillId": "flame_ward",
+          "name": "Flame Ward",
+          "levelReq": 42,
+          "rarity": "common",
+          "classLock": "arcanist",
+          "slotType": "move",
+          "category": "magic",
+          "element": "fire",
+          "basePower": 46,
+          "castTimeMs": 350,
+          "isAoe": true,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Fire blast searing all foes in the target zone",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Flame Ward: Fire blast searing all foes in the target zone",
+            "lore": "Sweeps an expanding ring of furnace flame across surrounding packs; guild scribes still argue over the label.",
+            "acquisitionSource": "Monster ability (not learnable by heroes)",
+            "tags": [
+              "monster_move",
+              "move",
+              "fire",
+              "magic",
+              "aoe"
+            ]
+          },
+          "weaponLock": [
+            "staff"
+          ],
+          "vfxKind": "staff_fire_nova",
+          "animClip": "Wep_staff_ElemNova"
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Meteorite Golem (Lv 84, Normal, 30996 HP) — fire colossus of Starfall Spire Rift.",
+        "lore": "Molten star-iron titan coalesced inside smoking crater impacts.",
+        "acquisitionSource": "Starfall Spire Rift & field camps (Lv 84, Normal).",
+        "tags": [
+          "canonical_roster",
+          "normal",
+          "shattered_lumenworks",
+          "starfall_spire",
+          "colossus",
+          "fire",
+          "lv_84"
+        ]
+      }
+    },
+    "weaknesses": [
+      {
+        "element": "physical",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "fire",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      },
+      {
+        "element": "water",
+        "primaryMultiplier": 1.5,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      },
+      {
+        "element": "ice",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      },
+      {
+        "element": "earth",
+        "primaryMultiplier": 1.5,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      },
+      {
+        "element": "wind",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "light",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "dark",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      }
+    ]
+  },
+  {
+    "kind": "enemy",
+    "id": "nm_crossroads_basin",
+    "name": "The Rogue Bannerwarden (Sovereign of Five Roads)",
+    "wiki": {
+      "wikiDescription": "The Rogue Bannerwarden, Sovereign of Five Roads: rare open-field Notorious Monster in crossroads basin (1-3 hour respawn).",
+      "lore": "A towering apex threat stalking crossroads basin, carrying a signature card and rare aura dye chance.",
+      "acquisitionSource": "Spawns rarely in open-field zone crossroads basin.",
+      "tags": [
+        "crossroads_basin",
+        "notorious_monster",
+        "open_field"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "flux_sentinel",
+        "kind": "enemy",
+        "name": "Flux Sentinel"
+      }
+    ],
+    "data": {
+      "id": "nm_crossroads_basin",
+      "name": "The Rogue Bannerwarden",
+      "level": 19,
+      "rank": "Normal",
+      "hp": 2390,
+      "experiencePercent": 15,
+      "city": "solstice",
+      "biome": "shattered_lumenworks",
+      "starterRiftName": "Shattered Lumenworks",
+      "tier": "boss",
+      "role": "standard",
+      "primaryElement": "physical",
+      "baseHp": 2390,
+      "atkMin": 314,
+      "atkMax": 354,
+      "archetype": "brute",
+      "speciesId": "flux_sentinel",
+      "modelId": "flux_sentinel",
+      "rigFamily": "biped",
+      "visualHeightM": 1.94,
+      "visualRadiusM": 0.58,
+      "signatureMechanic": "Sovereign of Five Roads — spawns every 1–3 hours in crossroads basin.",
+      "stats": {
+        "maxHp": 2390,
+        "physAtk": 334,
+        "physDef": 153,
+        "elemAtk": 284,
+        "elemDef": 145,
+        "specAtk": 302,
+        "specDef": 145,
+        "critChance": 0.04,
+        "critMultiplier": 1.5,
+        "dodgeChance": 0.03,
+        "dodgeCap": 0.4,
+        "accuracy": 0.95
+      },
+      "moves": [
+        {
+          "skillId": "heavy_slash",
+          "name": "Heavy Slash",
+          "levelReq": 1,
+          "rarity": "common",
+          "classLock": "squire",
+          "slotType": "move",
+          "category": "physical",
+          "element": "physical",
+          "basePower": 58,
+          "cooldownSec": 7,
+          "castTimeMs": 250,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Reliable single-target steel strike",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Heavy Slash: Reliable single-target steel strike",
+            "lore": "An unhurried steel draw drilled into Steel Watch recruits until every cut bites clean.",
+            "acquisitionSource": "Unlocks automatically at Lv 1 (Squire Skill)",
+            "tags": [
+              "lv_1_20",
+              "starter_skill",
+              "squire",
+              "move",
+              "physical"
+            ]
+          },
+          "weaponLock": [
+            "squire_1h",
+            "sword_2h",
+            "dual_1h"
+          ],
+          "vfxKind": "sword_cleave",
+          "animClip": "Wep_sword_1h_Cleave"
+        },
+        {
+          "skillId": "quick_cut",
+          "name": "Quick Cut",
+          "levelReq": 1,
+          "rarity": "common",
+          "classLock": "scout",
+          "slotType": "move",
+          "category": "physical",
+          "element": "physical",
+          "basePower": 55,
+          "cooldownSec": 2.5,
+          "castTimeMs": 200,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Snappy single-target fan slash with +10% Crit Chance",
+          "effects": [
+            {
+              "kind": "crit_bonus",
+              "amount": 0.1
+            }
+          ],
+          "wiki": {
+            "wikiDescription": "Quick Cut: Snappy single-target fan slash with +10% Crit Chance",
+            "lore": "A flickering wrist-snap taught to young scouts to test a monster’s guard before committing.",
+            "acquisitionSource": "Unlocks automatically at Lv 1 (Scout Skill)",
+            "tags": [
+              "lv_1_20",
+              "starter_skill",
+              "scout",
+              "move",
+              "physical"
+            ]
+          },
+          "weaponLock": [
+            "razor_fans"
+          ],
+          "vfxKind": "fan_lunge",
+          "animClip": "Wep_razor_fans_Lunge"
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Flux Sentinel (Lv 19, Normal, 2390 HP) — physical brute of Shattered Lumenworks.",
+        "lore": "Heavy clockwork automaton patrolling shattered catwalks above the core.",
+        "acquisitionSource": "Shattered Lumenworks & field camps (Lv 19, Normal).",
+        "tags": [
+          "canonical_roster",
+          "normal",
+          "shattered_lumenworks",
+          "crossroads_basin",
+          "brute",
+          "physical",
+          "lv_19"
+        ]
+      }
+    },
+    "weaknesses": [
+      {
+        "element": "physical",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "fire",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "water",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "ice",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "earth",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "wind",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "light",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "dark",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      }
+    ]
+  },
+  {
+    "kind": "enemy",
+    "id": "nm_emberroot_thicket",
+    "name": "Cindermaw (Furnace-Hide Juggernaut)",
+    "wiki": {
+      "wikiDescription": "Cindermaw, Furnace-Hide Juggernaut: rare open-field Notorious Monster in emberroot thicket (1-3 hour respawn).",
+      "lore": "A towering apex threat stalking emberroot thicket, carrying a signature card and rare aura dye chance.",
+      "acquisitionSource": "Spawns rarely in open-field zone emberroot thicket.",
+      "tags": [
+        "emberroot_thicket",
+        "notorious_monster",
+        "open_field"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "scorchhide_rhino",
+        "kind": "enemy",
+        "name": "Scorchhide Rhino"
+      }
+    ],
+    "data": {
+      "id": "nm_emberroot_thicket",
+      "name": "Cindermaw",
+      "level": 32,
+      "rank": "Normal",
+      "hp": 5060,
+      "experiencePercent": 15,
+      "city": "solstice",
+      "biome": "emberroot_hollows",
+      "starterRiftName": "Emberroot Thicket Rift",
+      "tier": "boss",
+      "role": "standard",
+      "primaryElement": "physical",
+      "baseHp": 5060,
+      "atkMin": 513,
+      "atkMax": 579,
+      "archetype": "brute",
+      "speciesId": "scorchhide_rhino",
+      "modelId": "scorchhide_rhino",
+      "rigFamily": "quadruped",
+      "visualHeightM": 1.44,
+      "visualRadiusM": 0.68,
+      "signatureMechanic": "Furnace-Hide Juggernaut — spawns every 1–3 hours in emberroot thicket.",
+      "stats": {
+        "maxHp": 5060,
+        "physAtk": 546,
+        "physDef": 243,
+        "elemAtk": 464,
+        "elemDef": 231,
+        "specAtk": 493,
+        "specDef": 231,
+        "critChance": 0.04,
+        "critMultiplier": 1.5,
+        "dodgeChance": 0.03,
+        "dodgeCap": 0.4,
+        "accuracy": 0.95
+      },
+      "moves": [
+        {
+          "skillId": "heavy_slash",
+          "name": "Heavy Slash",
+          "levelReq": 1,
+          "rarity": "common",
+          "classLock": "squire",
+          "slotType": "move",
+          "category": "physical",
+          "element": "physical",
+          "basePower": 58,
+          "cooldownSec": 7,
+          "castTimeMs": 250,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Reliable single-target steel strike",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Heavy Slash: Reliable single-target steel strike",
+            "lore": "An unhurried steel draw drilled into Steel Watch recruits until every cut bites clean.",
+            "acquisitionSource": "Unlocks automatically at Lv 1 (Squire Skill)",
+            "tags": [
+              "lv_1_20",
+              "starter_skill",
+              "squire",
+              "move",
+              "physical"
+            ]
+          },
+          "weaponLock": [
+            "squire_1h",
+            "sword_2h",
+            "dual_1h"
+          ],
+          "vfxKind": "sword_cleave",
+          "animClip": "Wep_sword_1h_Cleave"
+        },
+        {
+          "skillId": "quick_cut",
+          "name": "Quick Cut",
+          "levelReq": 1,
+          "rarity": "common",
+          "classLock": "scout",
+          "slotType": "move",
+          "category": "physical",
+          "element": "physical",
+          "basePower": 55,
+          "cooldownSec": 2.5,
+          "castTimeMs": 200,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Snappy single-target fan slash with +10% Crit Chance",
+          "effects": [
+            {
+              "kind": "crit_bonus",
+              "amount": 0.1
+            }
+          ],
+          "wiki": {
+            "wikiDescription": "Quick Cut: Snappy single-target fan slash with +10% Crit Chance",
+            "lore": "A flickering wrist-snap taught to young scouts to test a monster’s guard before committing.",
+            "acquisitionSource": "Unlocks automatically at Lv 1 (Scout Skill)",
+            "tags": [
+              "lv_1_20",
+              "starter_skill",
+              "scout",
+              "move",
+              "physical"
+            ]
+          },
+          "weaponLock": [
+            "razor_fans"
+          ],
+          "vfxKind": "fan_lunge",
+          "animClip": "Wep_razor_fans_Lunge"
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Scorchhide Rhino (Lv 32, Normal, 5060 HP) — physical brute of Emberroot Thicket Rift.",
+        "lore": "Basalt-plated charger trampling smoldering clearings in the outer thicket.",
+        "acquisitionSource": "Emberroot Thicket Rift & field camps (Lv 32, Normal).",
+        "tags": [
+          "canonical_roster",
+          "normal",
+          "emberroot_hollows",
+          "emberroot_thicket",
+          "brute",
+          "physical",
+          "lv_32"
+        ]
+      }
+    },
+    "weaknesses": [
+      {
+        "element": "physical",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "fire",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "water",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "ice",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "earth",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "wind",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "light",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "dark",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      }
+    ]
+  },
+  {
+    "kind": "enemy",
+    "id": "nm_frostveil_tundra",
+    "name": "Rimeheart (Glacial Apex Sovereign)",
+    "wiki": {
+      "wikiDescription": "Rimeheart, Glacial Apex Sovereign: rare open-field Notorious Monster in frostveil tundra (1-3 hour respawn).",
+      "lore": "A towering apex threat stalking frostveil tundra, carrying a signature card and rare aura dye chance.",
+      "acquisitionSource": "Spawns rarely in open-field zone frostveil tundra.",
+      "tags": [
+        "frostveil_tundra",
+        "notorious_monster",
+        "open_field"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "chrono_templar",
+        "kind": "enemy",
+        "name": "Chrono Templar"
+      }
+    ],
+    "data": {
+      "id": "nm_frostveil_tundra",
+      "name": "Rimeheart",
+      "level": 88,
+      "rank": "Normal",
+      "hp": 31500,
+      "experiencePercent": 15,
+      "city": "solstice",
+      "biome": "shattered_lumenworks",
+      "starterRiftName": "Starfall Spire Rift",
+      "tier": "boss",
+      "role": "standard",
+      "primaryElement": "physical",
+      "baseHp": 31500,
+      "atkMin": 1724,
+      "atkMax": 1944,
+      "archetype": "brute",
+      "speciesId": "chrono_templar",
+      "modelId": "chrono_templar",
+      "rigFamily": "biped",
+      "visualHeightM": 1.94,
+      "visualRadiusM": 0.56,
+      "signatureMechanic": "Glacial Apex Sovereign — spawns every 1–3 hours in frostveil tundra.",
+      "stats": {
+        "maxHp": 31500,
+        "physAtk": 1834,
+        "physDef": 870,
+        "elemAtk": 1559,
+        "elemDef": 827,
+        "specAtk": 1655,
+        "specDef": 827,
+        "critChance": 0.04,
+        "critMultiplier": 1.5,
+        "dodgeChance": 0.03,
+        "dodgeCap": 0.4,
+        "accuracy": 0.95
+      },
+      "moves": [
+        {
+          "skillId": "heavy_slash",
+          "name": "Heavy Slash",
+          "levelReq": 1,
+          "rarity": "common",
+          "classLock": "squire",
+          "slotType": "move",
+          "category": "physical",
+          "element": "physical",
+          "basePower": 58,
+          "cooldownSec": 7,
+          "castTimeMs": 250,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Reliable single-target steel strike",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Heavy Slash: Reliable single-target steel strike",
+            "lore": "An unhurried steel draw drilled into Steel Watch recruits until every cut bites clean.",
+            "acquisitionSource": "Unlocks automatically at Lv 1 (Squire Skill)",
+            "tags": [
+              "lv_1_20",
+              "starter_skill",
+              "squire",
+              "move",
+              "physical"
+            ]
+          },
+          "weaponLock": [
+            "squire_1h",
+            "sword_2h",
+            "dual_1h"
+          ],
+          "vfxKind": "sword_cleave",
+          "animClip": "Wep_sword_1h_Cleave"
+        },
+        {
+          "skillId": "quick_cut",
+          "name": "Quick Cut",
+          "levelReq": 1,
+          "rarity": "common",
+          "classLock": "scout",
+          "slotType": "move",
+          "category": "physical",
+          "element": "physical",
+          "basePower": 55,
+          "cooldownSec": 2.5,
+          "castTimeMs": 200,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Snappy single-target fan slash with +10% Crit Chance",
+          "effects": [
+            {
+              "kind": "crit_bonus",
+              "amount": 0.1
+            }
+          ],
+          "wiki": {
+            "wikiDescription": "Quick Cut: Snappy single-target fan slash with +10% Crit Chance",
+            "lore": "A flickering wrist-snap taught to young scouts to test a monster’s guard before committing.",
+            "acquisitionSource": "Unlocks automatically at Lv 1 (Scout Skill)",
+            "tags": [
+              "lv_1_20",
+              "starter_skill",
+              "scout",
+              "move",
+              "physical"
+            ]
+          },
+          "weaponLock": [
+            "razor_fans"
+          ],
+          "vfxKind": "fan_lunge",
+          "animClip": "Wep_razor_fans_Lunge"
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Chrono Templar (Lv 88, Normal, 31500 HP) — physical brute of Starfall Spire Rift.",
+        "lore": "Clockwork paladin guarding the upper zenith causeways of Starfall Spire.",
+        "acquisitionSource": "Starfall Spire Rift & field camps (Lv 88, Normal).",
+        "tags": [
+          "canonical_roster",
+          "normal",
+          "shattered_lumenworks",
+          "starfall_spire",
+          "brute",
+          "physical",
+          "lv_88"
+        ]
+      }
+    },
+    "weaknesses": [
+      {
+        "element": "physical",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "fire",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "water",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "ice",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "earth",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "wind",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "light",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "dark",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      }
+    ]
+  },
+  {
+    "kind": "enemy",
+    "id": "nm_gilded_saltflats",
+    "name": "The Salt Regent (Crystalline Sun Colossus)",
+    "wiki": {
+      "wikiDescription": "The Salt Regent, Crystalline Sun Colossus: rare open-field Notorious Monster in gilded saltflats (1-3 hour respawn).",
+      "lore": "A towering apex threat stalking gilded saltflats, carrying a signature card and rare aura dye chance.",
+      "acquisitionSource": "Spawns rarely in open-field zone gilded saltflats.",
+      "tags": [
+        "gilded_saltflats",
+        "notorious_monster",
+        "open_field"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "helios_obelisk",
+        "kind": "enemy",
+        "name": "Helios Obelisk"
+      }
+    ],
+    "data": {
+      "id": "nm_gilded_saltflats",
+      "name": "The Salt Regent",
+      "level": 58,
+      "rank": "Normal",
+      "hp": 12267,
+      "experiencePercent": 15,
+      "city": "sunhaven",
+      "biome": "dawnlit_sanctum",
+      "starterRiftName": "Gilded Saltflats Rift",
+      "tier": "boss",
+      "role": "standard",
+      "primaryElement": "light",
+      "baseHp": 12267,
+      "atkMin": 923,
+      "atkMax": 1041,
+      "archetype": "caster",
+      "speciesId": "helios_obelisk",
+      "modelId": "helios_obelisk",
+      "rigFamily": "floating",
+      "visualHeightM": 2.12,
+      "visualRadiusM": 0.54,
+      "signatureMechanic": "Crystalline Sun Colossus — spawns every 1–3 hours in gilded saltflats.",
+      "stats": {
+        "maxHp": 12267,
+        "physAtk": 748,
+        "physDef": 427,
+        "elemAtk": 982,
+        "elemDef": 512,
+        "specAtk": 933,
+        "specDef": 502,
+        "critChance": 0.04,
+        "critMultiplier": 1.5,
+        "dodgeChance": 0.03,
+        "dodgeCap": 0.4,
+        "accuracy": 0.95
+      },
+      "moves": [
+        {
+          "skillId": "light_smite",
+          "name": "Light Smite",
+          "levelReq": 1,
+          "rarity": "common",
+          "classLock": "acolyte",
+          "slotType": "move",
+          "category": "special",
+          "element": "light",
+          "basePower": 71,
+          "cooldownSec": 2.4,
+          "castTimeMs": 250,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Low-cooldown spammable radiant bolt for steady Light pressure",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Light Smite: Low-cooldown spammable radiant bolt for steady Light pressure",
+            "lore": "A crisp lance of sun-fire snapped from the finial of a sacred two-handed rod.",
+            "acquisitionSource": "Unlocks automatically at Lv 1 (Acolyte Skill)",
+            "tags": [
+              "lv_1_20",
+              "starter_skill",
+              "acolyte",
+              "move",
+              "light",
+              "special"
+            ]
+          },
+          "weaponLock": [
+            "lumen_rod"
+          ],
+          "vfxKind": "stick_smite",
+          "animClip": "Wep_lumen_rod_Smite"
+        },
+        {
+          "skillId": "radiant_chorus",
+          "name": "Radiant Chorus",
+          "levelReq": 23,
+          "rarity": "uncommon",
+          "classLock": "acolyte",
+          "slotType": "move",
+          "category": "special",
+          "element": "light",
+          "basePower": 47,
+          "castTimeMs": 350,
+          "isAoe": true,
+          "hitCount": 1,
+          "salvageDust": 15,
+          "effectSummary": "Resonant Light wave striking all enemies",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Radiant Chorus: Resonant Light wave striking all enemies",
+            "lore": "Three cloister harmonies layered into one sunlit sweep—even iron constructs wince at the high note.",
+            "acquisitionSource": "Monster ability (not learnable by heroes)",
+            "tags": [
+              "monster_move",
+              "move",
+              "light",
+              "special",
+              "aoe"
+            ]
+          },
+          "weaponLock": [
+            "lumen_rod"
+          ],
+          "vfxKind": "stick_hymn",
+          "animClip": "Wep_lumen_rod_Hymn"
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Helios Obelisk (Lv 58, Normal, 12267 HP) — light caster of Gilded Saltflats Rift.",
+        "lore": "Levitating solar monolith focusing blinding desert glare into beams.",
+        "acquisitionSource": "Gilded Saltflats Rift & field camps (Lv 58, Normal).",
+        "tags": [
+          "canonical_roster",
+          "normal",
+          "dawnlit_sanctum",
+          "gilded_saltflats",
+          "caster",
+          "light",
+          "lv_58"
+        ]
+      }
+    },
+    "weaknesses": [
+      {
+        "element": "physical",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "fire",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "water",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "ice",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "earth",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "wind",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "light",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      },
+      {
+        "element": "dark",
+        "primaryMultiplier": 1.25,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      }
+    ]
+  },
+  {
+    "kind": "enemy",
+    "id": "nm_ironwood_outskirts",
+    "name": "Old Mossback (Ancient Heartwood Patriarch)",
+    "wiki": {
+      "wikiDescription": "Old Mossback, Ancient Heartwood Patriarch: rare open-field Notorious Monster in ironwood outskirts (1-3 hour respawn).",
+      "lore": "A towering apex threat stalking ironwood outskirts, carrying a signature card and rare aura dye chance.",
+      "acquisitionSource": "Spawns rarely in open-field zone ironwood outskirts.",
+      "tags": [
+        "ironwood_outskirts",
+        "notorious_monster",
+        "open_field"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "rootcap_brute",
+        "kind": "enemy",
+        "name": "Rootcap Brute"
+      }
+    ],
+    "data": {
+      "id": "nm_ironwood_outskirts",
+      "name": "Old Mossback",
+      "level": 14,
+      "rank": "Normal",
+      "hp": 1580,
+      "experiencePercent": 15,
+      "city": "solstice",
+      "biome": "emberroot_hollows",
+      "starterRiftName": "Emberroot Hollows",
+      "tier": "boss",
+      "role": "standard",
+      "primaryElement": "earth",
+      "baseHp": 1580,
+      "atkMin": 235,
+      "atkMax": 265,
+      "archetype": "brute",
+      "speciesId": "rootcap_brute",
+      "modelId": "rootcap_brute",
+      "rigFamily": "biped",
+      "visualHeightM": 1.98,
+      "visualRadiusM": 0.62,
+      "signatureMechanic": "Ancient Heartwood Patriarch — spawns every 1–3 hours in ironwood outskirts.",
+      "stats": {
+        "maxHp": 1580,
+        "physAtk": 250,
+        "physDef": 119,
+        "elemAtk": 212,
+        "elemDef": 113,
+        "specAtk": 225,
+        "specDef": 113,
+        "critChance": 0.04,
+        "critMultiplier": 1.5,
+        "dodgeChance": 0.03,
+        "dodgeCap": 0.4,
+        "accuracy": 0.95
+      },
+      "moves": [
+        {
+          "skillId": "earthbreaker",
+          "name": "Earthbreaker",
+          "levelReq": 12,
+          "rarity": "uncommon",
+          "classLock": "squire",
+          "slotType": "move",
+          "category": "magic",
+          "element": "earth",
+          "basePower": 58,
+          "castTimeMs": 250,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 15,
+          "effectSummary": "Physical-scaled Earth slam for coverage",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Earthbreaker: Physical-scaled Earth slam for coverage",
+            "lore": "A downwards pommel-spike taught by quarry guards to crack stone hides and stubborn doors alike.",
+            "acquisitionSource": "Monster ability (not learnable by heroes)",
+            "tags": [
+              "monster_move",
+              "move",
+              "earth",
+              "magic"
+            ]
+          },
+          "weaponLock": [
+            "squire_1h",
+            "sword_2h",
+            "dual_1h"
+          ],
+          "vfxKind": "greatsword_slam",
+          "animClip": "Wep_sword_2h_Slam"
+        },
+        {
+          "skillId": "stone_piercer",
+          "name": "Stone Piercer",
+          "levelReq": 16,
+          "rarity": "uncommon",
+          "classLock": "arcanist",
+          "slotType": "move",
+          "category": "magic",
+          "element": "earth",
+          "basePower": 41,
+          "castTimeMs": 350,
+          "isAoe": true,
+          "hitCount": 1,
+          "armorPierceRatio": 0.25,
+          "salvageDust": 15,
+          "effectSummary": "Earth surge erupting under all foes in the target zone; ignores 25% Defense",
+          "effects": [
+            {
+              "kind": "armor_pierce",
+              "ratio": 0.25
+            }
+          ],
+          "wiki": {
+            "wikiDescription": "Stone Piercer: Earth surge erupting under all foes in the target zone; ignores 25% Defense",
+            "lore": "Drives jagged stone spires up through flagstones to unseat clustered plated defenders.",
+            "acquisitionSource": "Monster ability (not learnable by heroes)",
+            "tags": [
+              "monster_move",
+              "move",
+              "earth",
+              "magic",
+              "aoe"
+            ]
+          },
+          "weaponLock": [
+            "staff"
+          ],
+          "vfxKind": "staff_air",
+          "animClip": "Wep_staff_ElemBolt"
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Rootcap Brute (Lv 14, Normal, 1580 HP) — earth brute of Emberroot Hollows.",
+        "lore": "Basalt-browed fungal giant anchoring deep magma-warmed caverns.",
+        "acquisitionSource": "Emberroot Hollows & field camps (Lv 14, Normal).",
+        "tags": [
+          "canonical_roster",
+          "normal",
+          "emberroot_hollows",
+          "crossroads_basin",
+          "brute",
+          "earth",
+          "lv_14"
+        ]
+      }
+    },
+    "weaknesses": [
+      {
+        "element": "physical",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      },
+      {
+        "element": "fire",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "water",
+        "primaryMultiplier": 1.5,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      },
+      {
+        "element": "ice",
+        "primaryMultiplier": 1.5,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      },
+      {
+        "element": "earth",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      },
+      {
+        "element": "wind",
+        "primaryMultiplier": 1.5,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      },
+      {
+        "element": "light",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "dark",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      }
+    ]
+  },
+  {
+    "kind": "enemy",
+    "id": "nm_shattered_azria",
+    "name": "The Sky Sovereign (Crowned Zenith Apex)",
+    "wiki": {
+      "wikiDescription": "The Sky Sovereign, Crowned Zenith Apex: rare open-field Notorious Monster in shattered azria (1-3 hour respawn).",
+      "lore": "A towering apex threat stalking shattered azria, carrying a signature card and rare aura dye chance.",
+      "acquisitionSource": "Spawns rarely in open-field zone shattered azria.",
+      "tags": [
+        "notorious_monster",
+        "open_field",
+        "shattered_azria"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "apex_riftstalker",
+        "kind": "enemy",
+        "name": "Apex Riftstalker"
+      }
+    ],
+    "data": {
+      "id": "nm_shattered_azria",
+      "name": "The Sky Sovereign",
+      "level": 99,
+      "rank": "Normal",
+      "hp": 38202,
+      "experiencePercent": 15,
+      "city": "solstice",
+      "biome": "prism_vaults",
+      "starterRiftName": "Shattered Zaria Rift",
+      "tier": "boss",
+      "role": "standard",
+      "primaryElement": "fire",
+      "baseHp": 38202,
+      "atkMin": 2355,
+      "atkMax": 2655,
+      "archetype": "skirmisher",
+      "speciesId": "apex_riftstalker",
+      "modelId": "apex_riftstalker",
+      "rigFamily": "quadruped",
+      "visualHeightM": 1.4,
+      "visualRadiusM": 0.62,
+      "signatureMechanic": "Crowned Zenith Apex — spawns every 1–3 hours in shattered azria.",
+      "stats": {
+        "maxHp": 38202,
+        "physAtk": 2505,
+        "physDef": 998,
+        "elemAtk": 2147,
+        "elemDef": 1020,
+        "specAtk": 2266,
+        "specDef": 1020,
+        "critChance": 0.04,
+        "critMultiplier": 1.5,
+        "dodgeChance": 0.03,
+        "dodgeCap": 0.4,
+        "accuracy": 0.95
+      },
+      "moves": [
+        {
+          "skillId": "ember_bolt",
+          "name": "Ember Bolt",
+          "levelReq": 1,
+          "rarity": "common",
+          "classLock": "arcanist",
+          "slotType": "move",
+          "category": "magic",
+          "element": "fire",
+          "basePower": 55,
+          "cooldownSec": 6.8,
+          "castTimeMs": 250,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Reliable Fire filler bolt built for steady elemental pressure",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Ember Bolt: Reliable Fire filler bolt built for steady elemental pressure",
+            "lore": "A bright cinder flicked from a novice staff-head; quick to cast and stubborn to extinguish.",
+            "acquisitionSource": "Unlocks automatically at Lv 1 (Arcanist Skill)",
+            "tags": [
+              "lv_1_20",
+              "starter_skill",
+              "arcanist",
+              "move",
+              "fire",
+              "magic"
+            ]
+          },
+          "weaponLock": [
+            "staff"
+          ],
+          "vfxKind": "staff_ember_bolt",
+          "animClip": "Wep_staff_ElemBolt"
+        },
+        {
+          "skillId": "flame_ward",
+          "name": "Flame Ward",
+          "levelReq": 42,
+          "rarity": "common",
+          "classLock": "arcanist",
+          "slotType": "move",
+          "category": "magic",
+          "element": "fire",
+          "basePower": 46,
+          "castTimeMs": 350,
+          "isAoe": true,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Fire blast searing all foes in the target zone",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Flame Ward: Fire blast searing all foes in the target zone",
+            "lore": "Sweeps an expanding ring of furnace flame across surrounding packs; guild scribes still argue over the label.",
+            "acquisitionSource": "Monster ability (not learnable by heroes)",
+            "tags": [
+              "monster_move",
+              "move",
+              "fire",
+              "magic",
+              "aoe"
+            ]
+          },
+          "weaponLock": [
+            "staff"
+          ],
+          "vfxKind": "staff_fire_nova",
+          "animClip": "Wep_staff_ElemNova"
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Apex Riftstalker (Lv 99, Normal, 38202 HP) — fire skirmisher of Shattered Zaria Rift.",
+        "lore": "Blazing apex hunter prowling the threshold of Enlightenment.",
+        "acquisitionSource": "Shattered Zaria Rift & field camps (Lv 99, Normal).",
+        "tags": [
+          "canonical_roster",
+          "normal",
+          "prism_vaults",
+          "shattered_azria",
+          "skirmisher",
+          "fire",
+          "lv_99"
+        ]
+      }
+    },
+    "weaknesses": [
+      {
+        "element": "physical",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "fire",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      },
+      {
+        "element": "water",
+        "primaryMultiplier": 1.5,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      },
+      {
+        "element": "ice",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      },
+      {
+        "element": "earth",
+        "primaryMultiplier": 1.5,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      },
+      {
+        "element": "wind",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "light",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "dark",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      }
+    ]
+  },
+  {
+    "kind": "enemy",
+    "id": "nm_starfall_spire",
+    "name": "Cometborn (Celestial Crater Wyrm)",
+    "wiki": {
+      "wikiDescription": "Cometborn, Celestial Crater Wyrm: rare open-field Notorious Monster in starfall spire (1-3 hour respawn).",
+      "lore": "A towering apex threat stalking starfall spire, carrying a signature card and rare aura dye chance.",
+      "acquisitionSource": "Spawns rarely in open-field zone starfall spire.",
+      "tags": [
+        "notorious_monster",
+        "open_field",
+        "starfall_spire"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "nebula_wyrm",
+        "kind": "enemy",
+        "name": "Nebula Wyrm"
+      }
+    ],
+    "data": {
+      "id": "nm_starfall_spire",
+      "name": "Cometborn",
+      "level": 89,
+      "rank": "Normal",
+      "hp": 28980,
+      "experiencePercent": 15,
+      "city": "solstice",
+      "biome": "shattered_lumenworks",
+      "starterRiftName": "Starfall Spire Rift",
+      "tier": "boss",
+      "role": "standard",
+      "primaryElement": "dark",
+      "baseHp": 28980,
+      "atkMin": 1848,
+      "atkMax": 2084,
+      "archetype": "caster",
+      "speciesId": "nebula_wyrm",
+      "modelId": "nebula_wyrm",
+      "rigFamily": "serpent",
+      "visualHeightM": 1.72,
+      "visualRadiusM": 0.56,
+      "signatureMechanic": "Celestial Crater Wyrm — spawns every 1–3 hours in starfall spire.",
+      "stats": {
+        "maxHp": 28980,
+        "physAtk": 1498,
+        "physDef": 797,
+        "elemAtk": 1966,
+        "elemDef": 956,
+        "specAtk": 1868,
+        "specDef": 938,
+        "critChance": 0.04,
+        "critMultiplier": 1.5,
+        "dodgeChance": 0.03,
+        "dodgeCap": 0.4,
+        "accuracy": 0.95
+      },
+      "moves": [
+        {
+          "skillId": "mind_spike",
+          "name": "Mind Spike",
+          "levelReq": 1,
+          "rarity": "common",
+          "classLock": "arcanist",
+          "slotType": "move",
+          "category": "magic",
+          "element": "dark",
+          "basePower": 59,
+          "cooldownSec": 2.2,
+          "castTimeMs": 220,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Low-cooldown psychic dart that applies stacking Mind-Shackle (45% chance)",
+          "effects": [
+            {
+              "kind": "apply_status",
+              "status": "mind_shackle",
+              "stacks": 1,
+              "durationSec": 10,
+              "potency": 0.05,
+              "chance": 0.45,
+              "target": "target"
+            }
+          ],
+          "wiki": {
+            "wikiDescription": "Mind Spike: Low-cooldown psychic dart that applies stacking Mind-Shackle (45% chance)",
+            "lore": "A quiet needle of telepathic force flicked from a wand-tip directly into a foe’s focus.",
+            "acquisitionSource": "Unlocks automatically at Lv 1 (Arcanist Skill)",
+            "tags": [
+              "lv_1_20",
+              "starter_skill",
+              "arcanist",
+              "move",
+              "dark",
+              "magic"
+            ]
+          },
+          "weaponLock": [
+            "wand"
+          ],
+          "vfxKind": "wand_mental",
+          "animClip": "Wep_wand_MentalBolt"
+        },
+        {
+          "skillId": "kinetic_shove",
+          "name": "Kinetic Shove",
+          "levelReq": 24,
+          "rarity": "uncommon",
+          "classLock": "arcanist",
+          "slotType": "move",
+          "category": "magic",
+          "element": "dark",
+          "basePower": 62,
+          "castTimeMs": 350,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 15,
+          "effectSummary": "Applies Chill (-30% Speed, 3s) and staggers enemy windups (1.5s)",
+          "effects": [
+            {
+              "kind": "tempo_shift",
+              "amount": -0.3,
+              "target": "target"
+            },
+            {
+              "kind": "delay_charge",
+              "durationSec": 4,
+              "target": "target"
+            }
+          ],
+          "wiki": {
+            "wikiDescription": "Kinetic Shove: Applies Chill (-30% Speed, 3s) and staggers enemy windups (1.5s)",
+            "lore": "A polite telekinetic palm to the chest that buys another priceless second before impact.",
+            "acquisitionSource": "Monster ability (not learnable by heroes)",
+            "tags": [
+              "monster_move",
+              "move",
+              "dark",
+              "magic"
+            ]
+          },
+          "weaponLock": [
+            "wand"
+          ],
+          "vfxKind": "wand_mental",
+          "animClip": "Wep_wand_MentalBolt"
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Nebula Wyrm (Lv 89, Normal, 28980 HP) — dark caster of Starfall Spire Rift.",
+        "lore": "Void-scaled sky serpent coiling around ruptured celestial conduits.",
+        "acquisitionSource": "Starfall Spire Rift & field camps (Lv 89, Normal).",
+        "tags": [
+          "canonical_roster",
+          "normal",
+          "shattered_lumenworks",
+          "starfall_spire",
+          "caster",
+          "dark",
+          "lv_89"
+        ]
+      }
+    },
+    "weaknesses": [
+      {
+        "element": "physical",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "fire",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "water",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "ice",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "earth",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "wind",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "light",
+        "primaryMultiplier": 1.25,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      },
+      {
+        "element": "dark",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      }
+    ]
+  },
+  {
+    "kind": "enemy",
+    "id": "nm_sunbleached_dunes",
+    "name": "The Sunscarred Pharaoh (Apex Mirage Sovereign)",
+    "wiki": {
+      "wikiDescription": "The Sunscarred Pharaoh, Apex Mirage Sovereign: rare open-field Notorious Monster in sunbleached dunes (1-3 hour respawn).",
+      "lore": "A towering apex threat stalking sunbleached dunes, carrying a signature card and rare aura dye chance.",
+      "acquisitionSource": "Spawns rarely in open-field zone sunbleached dunes.",
+      "tags": [
+        "notorious_monster",
+        "open_field",
+        "sunbleached_dunes"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "mirage_seraph",
+        "kind": "enemy",
+        "name": "Mirage Seraph"
+      }
+    ],
+    "data": {
+      "id": "nm_sunbleached_dunes",
+      "name": "The Sunscarred Pharaoh",
+      "level": 4,
+      "rank": "Normal",
+      "hp": 502,
+      "experiencePercent": 15,
+      "city": "sunhaven",
+      "biome": "dawnlit_sanctum",
+      "starterRiftName": "The Dawnlit Sanctum",
+      "tier": "boss",
+      "role": "standard",
+      "primaryElement": "light",
+      "baseHp": 502,
+      "atkMin": 113,
+      "atkMax": 127,
+      "archetype": "caster",
+      "speciesId": "mirage_seraph",
+      "modelId": "mirage_seraph",
+      "rigFamily": "avian",
+      "visualHeightM": 1.92,
+      "visualRadiusM": 0.52,
+      "signatureMechanic": "Apex Mirage Sovereign — spawns every 1–3 hours in sunbleached dunes.",
+      "stats": {
+        "maxHp": 502,
+        "physAtk": 91,
+        "physDef": 56,
+        "elemAtk": 120,
+        "elemDef": 67,
+        "specAtk": 114,
+        "specDef": 66,
+        "critChance": 0.04,
+        "critMultiplier": 1.5,
+        "dodgeChance": 0.03,
+        "dodgeCap": 0.4,
+        "accuracy": 0.95
+      },
+      "moves": [
+        {
+          "skillId": "light_smite",
+          "name": "Light Smite",
+          "levelReq": 1,
+          "rarity": "common",
+          "classLock": "acolyte",
+          "slotType": "move",
+          "category": "special",
+          "element": "light",
+          "basePower": 71,
+          "cooldownSec": 2.4,
+          "castTimeMs": 250,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Low-cooldown spammable radiant bolt for steady Light pressure",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Light Smite: Low-cooldown spammable radiant bolt for steady Light pressure",
+            "lore": "A crisp lance of sun-fire snapped from the finial of a sacred two-handed rod.",
+            "acquisitionSource": "Unlocks automatically at Lv 1 (Acolyte Skill)",
+            "tags": [
+              "lv_1_20",
+              "starter_skill",
+              "acolyte",
+              "move",
+              "light",
+              "special"
+            ]
+          },
+          "weaponLock": [
+            "lumen_rod"
+          ],
+          "vfxKind": "stick_smite",
+          "animClip": "Wep_lumen_rod_Smite"
+        },
+        {
+          "skillId": "radiant_chorus",
+          "name": "Radiant Chorus",
+          "levelReq": 23,
+          "rarity": "uncommon",
+          "classLock": "acolyte",
+          "slotType": "move",
+          "category": "special",
+          "element": "light",
+          "basePower": 47,
+          "castTimeMs": 350,
+          "isAoe": true,
+          "hitCount": 1,
+          "salvageDust": 15,
+          "effectSummary": "Resonant Light wave striking all enemies",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Radiant Chorus: Resonant Light wave striking all enemies",
+            "lore": "Three cloister harmonies layered into one sunlit sweep—even iron constructs wince at the high note.",
+            "acquisitionSource": "Monster ability (not learnable by heroes)",
+            "tags": [
+              "monster_move",
+              "move",
+              "light",
+              "special",
+              "aoe"
+            ]
+          },
+          "weaponLock": [
+            "lumen_rod"
+          ],
+          "vfxKind": "stick_hymn",
+          "animClip": "Wep_lumen_rod_Hymn"
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Mirage Seraph (Lv 4, Normal, 502 HP) — light caster of The Dawnlit Sanctum.",
+        "lore": "Choir-winged construct woven from stained-glass refractions and sea haze.",
+        "acquisitionSource": "The Dawnlit Sanctum & field camps (Lv 4, Normal).",
+        "tags": [
+          "canonical_roster",
+          "normal",
+          "dawnlit_sanctum",
+          "sunbleached_dunes",
+          "caster",
+          "light",
+          "lv_4"
+        ]
+      }
+    },
+    "weaknesses": [
+      {
+        "element": "physical",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "fire",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "water",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "ice",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "earth",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "wind",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "light",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      },
+      {
+        "element": "dark",
+        "primaryMultiplier": 1.25,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      }
+    ]
+  },
+  {
+    "kind": "enemy",
+    "id": "nm_sunken_marshlands",
+    "name": "Mirefang the Drowned (Abyssal Bog Tyrant)",
+    "wiki": {
+      "wikiDescription": "Mirefang the Drowned, Abyssal Bog Tyrant: rare open-field Notorious Monster in sunken marshlands (1-3 hour respawn).",
+      "lore": "A towering apex threat stalking sunken marshlands, carrying a signature card and rare aura dye chance.",
+      "acquisitionSource": "Spawns rarely in open-field zone sunken marshlands.",
+      "tags": [
+        "notorious_monster",
+        "open_field",
+        "sunken_marshlands"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "shoal_snapper",
+        "kind": "enemy",
+        "name": "Shoal Snapper"
+      }
+    ],
+    "data": {
+      "id": "nm_sunken_marshlands",
+      "name": "Mirefang the Drowned",
+      "level": 3,
+      "rank": "Normal",
+      "hp": 500,
+      "experiencePercent": 15,
+      "city": "sunhaven",
+      "biome": "dawnlit_sanctum",
+      "starterRiftName": "The Dawnlit Sanctum",
+      "tier": "boss",
+      "role": "standard",
+      "primaryElement": "water",
+      "baseHp": 500,
+      "atkMin": 90,
+      "atkMax": 102,
+      "archetype": "brute",
+      "speciesId": "shoal_snapper",
+      "modelId": "shoal_snapper",
+      "rigFamily": "crawler",
+      "visualHeightM": 1.08,
+      "visualRadiusM": 0.56,
+      "signatureMechanic": "Abyssal Bog Tyrant — spawns every 1–3 hours in sunken marshlands.",
+      "stats": {
+        "maxHp": 500,
+        "physAtk": 96,
+        "physDef": 56,
+        "elemAtk": 82,
+        "elemDef": 53,
+        "specAtk": 87,
+        "specDef": 53,
+        "critChance": 0.04,
+        "critMultiplier": 1.5,
+        "dodgeChance": 0.03,
+        "dodgeCap": 0.4,
+        "accuracy": 0.95
+      },
+      "moves": [
+        {
+          "skillId": "tidal_pulse",
+          "name": "Tidal Pulse",
+          "levelReq": 9,
+          "rarity": "uncommon",
+          "classLock": "acolyte",
+          "slotType": "move",
+          "category": "magic",
+          "element": "water",
+          "basePower": 54,
+          "castTimeMs": 250,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 15,
+          "effectSummary": "Water coverage + applies Chill (-30% Speed, 3s)",
+          "effects": [
+            {
+              "kind": "tempo_shift",
+              "amount": -0.1,
+              "target": "target"
+            }
+          ],
+          "wiki": {
+            "wikiDescription": "Tidal Pulse: Water coverage + applies Chill (-30% Speed, 3s)",
+            "lore": "Draws coastal mist into a surging crest that knocks charging beasts off balance.",
+            "acquisitionSource": "Monster ability (not learnable by heroes)",
+            "tags": [
+              "monster_move",
+              "move",
+              "water",
+              "magic"
+            ]
+          },
+          "weaponLock": [
+            "lumen_rod"
+          ],
+          "vfxKind": "stick_wave",
+          "animClip": "Wep_lumen_rod_HolyWave"
+        },
+        {
+          "skillId": "aqua_surge",
+          "name": "Aqua Surge",
+          "levelReq": 10,
+          "rarity": "common",
+          "classLock": "arcanist",
+          "slotType": "move",
+          "category": "magic",
+          "element": "water",
+          "basePower": 58,
+          "castTimeMs": 250,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Water coverage move",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Aqua Surge: Water coverage move",
+            "lore": "Conjures a pressurized ribbon of springwater—handy for dousing slag beasts and campfires alike.",
+            "acquisitionSource": "Monster ability (not learnable by heroes)",
+            "tags": [
+              "monster_move",
+              "move",
+              "water",
+              "magic"
+            ]
+          },
+          "weaponLock": [
+            "staff"
+          ],
+          "vfxKind": "staff_water",
+          "animClip": "Wep_staff_WaterSurge"
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Shoal Snapper (Lv 3, Normal, 500 HP) — water brute of The Dawnlit Sanctum.",
+        "lore": "Tide-carapace crustacean guarding flooded colonnades and salt basins.",
+        "acquisitionSource": "The Dawnlit Sanctum & field camps (Lv 3, Normal).",
+        "tags": [
+          "canonical_roster",
+          "normal",
+          "dawnlit_sanctum",
+          "sunbleached_dunes",
+          "brute",
+          "water",
+          "lv_3"
+        ]
+      }
+    },
+    "weaknesses": [
+      {
+        "element": "physical",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "fire",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      },
+      {
+        "element": "water",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      },
+      {
+        "element": "ice",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "earth",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      },
+      {
+        "element": "wind",
+        "primaryMultiplier": 1.5,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      },
+      {
+        "element": "light",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "dark",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      }
+    ]
+  },
+  {
+    "kind": "enemy",
+    "id": "nm_umbral_riftwood",
+    "name": "The Dusk Stalker (Rift-Touched Revenant Lord)",
+    "wiki": {
+      "wikiDescription": "The Dusk Stalker, Rift-Touched Revenant Lord: rare open-field Notorious Monster in umbral riftwood (1-3 hour respawn).",
+      "lore": "A towering apex threat stalking umbral riftwood, carrying a signature card and rare aura dye chance.",
+      "acquisitionSource": "Spawns rarely in open-field zone umbral riftwood.",
+      "tags": [
+        "notorious_monster",
+        "open_field",
+        "umbral_riftwood"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "shadowblade_revenant",
+        "kind": "enemy",
+        "name": "Shadowblade Revenant"
+      }
+    ],
+    "data": {
+      "id": "nm_umbral_riftwood",
+      "name": "The Dusk Stalker",
+      "level": 74,
+      "rank": "Normal",
+      "hp": 20558,
+      "experiencePercent": 15,
+      "city": "steel_watch",
+      "biome": "ironspire_vaults",
+      "starterRiftName": "Umbral Riftwood Rift",
+      "tier": "boss",
+      "role": "standard",
+      "primaryElement": "dark",
+      "baseHp": 20558,
+      "atkMin": 1298,
+      "atkMax": 1464,
+      "archetype": "skirmisher",
+      "speciesId": "shadowblade_revenant",
+      "modelId": "shadowblade_revenant",
+      "rigFamily": "biped",
+      "visualHeightM": 1.86,
+      "visualRadiusM": 0.5,
+      "signatureMechanic": "Rift-Touched Revenant Lord — spawns every 1–3 hours in umbral riftwood.",
+      "stats": {
+        "maxHp": 20558,
+        "physAtk": 1381,
+        "physDef": 622,
+        "elemAtk": 1183,
+        "elemDef": 636,
+        "specAtk": 1249,
+        "specDef": 636,
+        "critChance": 0.04,
+        "critMultiplier": 1.5,
+        "dodgeChance": 0.03,
+        "dodgeCap": 0.4,
+        "accuracy": 0.95
+      },
+      "moves": [
+        {
+          "skillId": "mind_spike",
+          "name": "Mind Spike",
+          "levelReq": 1,
+          "rarity": "common",
+          "classLock": "arcanist",
+          "slotType": "move",
+          "category": "magic",
+          "element": "dark",
+          "basePower": 59,
+          "cooldownSec": 2.2,
+          "castTimeMs": 220,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Low-cooldown psychic dart that applies stacking Mind-Shackle (45% chance)",
+          "effects": [
+            {
+              "kind": "apply_status",
+              "status": "mind_shackle",
+              "stacks": 1,
+              "durationSec": 10,
+              "potency": 0.05,
+              "chance": 0.45,
+              "target": "target"
+            }
+          ],
+          "wiki": {
+            "wikiDescription": "Mind Spike: Low-cooldown psychic dart that applies stacking Mind-Shackle (45% chance)",
+            "lore": "A quiet needle of telepathic force flicked from a wand-tip directly into a foe’s focus.",
+            "acquisitionSource": "Unlocks automatically at Lv 1 (Arcanist Skill)",
+            "tags": [
+              "lv_1_20",
+              "starter_skill",
+              "arcanist",
+              "move",
+              "dark",
+              "magic"
+            ]
+          },
+          "weaponLock": [
+            "wand"
+          ],
+          "vfxKind": "wand_mental",
+          "animClip": "Wep_wand_MentalBolt"
+        },
+        {
+          "skillId": "kinetic_shove",
+          "name": "Kinetic Shove",
+          "levelReq": 24,
+          "rarity": "uncommon",
+          "classLock": "arcanist",
+          "slotType": "move",
+          "category": "magic",
+          "element": "dark",
+          "basePower": 62,
+          "castTimeMs": 350,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 15,
+          "effectSummary": "Applies Chill (-30% Speed, 3s) and staggers enemy windups (1.5s)",
+          "effects": [
+            {
+              "kind": "tempo_shift",
+              "amount": -0.3,
+              "target": "target"
+            },
+            {
+              "kind": "delay_charge",
+              "durationSec": 4,
+              "target": "target"
+            }
+          ],
+          "wiki": {
+            "wikiDescription": "Kinetic Shove: Applies Chill (-30% Speed, 3s) and staggers enemy windups (1.5s)",
+            "lore": "A polite telekinetic palm to the chest that buys another priceless second before impact.",
+            "acquisitionSource": "Monster ability (not learnable by heroes)",
+            "tags": [
+              "monster_move",
+              "move",
+              "dark",
+              "magic"
+            ]
+          },
+          "weaponLock": [
+            "wand"
+          ],
+          "vfxKind": "wand_mental",
+          "animClip": "Wep_wand_MentalBolt"
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Shadowblade Revenant (Lv 74, Normal, 20558 HP) — dark skirmisher of Umbral Riftwood Rift.",
+        "lore": "Void-armored duelist haunting shattered foundry roads in the Riftwood.",
+        "acquisitionSource": "Umbral Riftwood Rift & field camps (Lv 74, Normal).",
+        "tags": [
+          "canonical_roster",
+          "normal",
+          "ironspire_vaults",
+          "umbral_riftwood",
+          "skirmisher",
+          "dark",
+          "lv_74"
+        ]
+      }
+    },
+    "weaknesses": [
+      {
+        "element": "physical",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "fire",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "water",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "ice",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "earth",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "wind",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "light",
+        "primaryMultiplier": 1.25,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      },
+      {
+        "element": "dark",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      }
+    ]
+  },
+  {
+    "kind": "enemy",
+    "id": "nm_whispering_boughs",
+    "name": "The Elder Canopy (Apex World-Root Warden)",
+    "wiki": {
+      "wikiDescription": "The Elder Canopy, Apex World-Root Warden: rare open-field Notorious Monster in whispering boughs (1-3 hour respawn).",
+      "lore": "A towering apex threat stalking whispering boughs, carrying a signature card and rare aura dye chance.",
+      "acquisitionSource": "Spawns rarely in open-field zone whispering boughs.",
+      "tags": [
+        "notorious_monster",
+        "open_field",
+        "whispering_boughs"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "rootcap_brute",
+        "kind": "enemy",
+        "name": "Rootcap Brute"
+      }
+    ],
+    "data": {
+      "id": "nm_whispering_boughs",
+      "name": "The Elder Canopy",
+      "level": 14,
+      "rank": "Normal",
+      "hp": 1580,
+      "experiencePercent": 15,
+      "city": "solstice",
+      "biome": "emberroot_hollows",
+      "starterRiftName": "Emberroot Hollows",
+      "tier": "boss",
+      "role": "standard",
+      "primaryElement": "earth",
+      "baseHp": 1580,
+      "atkMin": 235,
+      "atkMax": 265,
+      "archetype": "brute",
+      "speciesId": "rootcap_brute",
+      "modelId": "rootcap_brute",
+      "rigFamily": "biped",
+      "visualHeightM": 1.98,
+      "visualRadiusM": 0.62,
+      "signatureMechanic": "Apex World-Root Warden — spawns every 1–3 hours in whispering boughs.",
+      "stats": {
+        "maxHp": 1580,
+        "physAtk": 250,
+        "physDef": 119,
+        "elemAtk": 212,
+        "elemDef": 113,
+        "specAtk": 225,
+        "specDef": 113,
+        "critChance": 0.04,
+        "critMultiplier": 1.5,
+        "dodgeChance": 0.03,
+        "dodgeCap": 0.4,
+        "accuracy": 0.95
+      },
+      "moves": [
+        {
+          "skillId": "earthbreaker",
+          "name": "Earthbreaker",
+          "levelReq": 12,
+          "rarity": "uncommon",
+          "classLock": "squire",
+          "slotType": "move",
+          "category": "magic",
+          "element": "earth",
+          "basePower": 58,
+          "castTimeMs": 250,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 15,
+          "effectSummary": "Physical-scaled Earth slam for coverage",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Earthbreaker: Physical-scaled Earth slam for coverage",
+            "lore": "A downwards pommel-spike taught by quarry guards to crack stone hides and stubborn doors alike.",
+            "acquisitionSource": "Monster ability (not learnable by heroes)",
+            "tags": [
+              "monster_move",
+              "move",
+              "earth",
+              "magic"
+            ]
+          },
+          "weaponLock": [
+            "squire_1h",
+            "sword_2h",
+            "dual_1h"
+          ],
+          "vfxKind": "greatsword_slam",
+          "animClip": "Wep_sword_2h_Slam"
+        },
+        {
+          "skillId": "stone_piercer",
+          "name": "Stone Piercer",
+          "levelReq": 16,
+          "rarity": "uncommon",
+          "classLock": "arcanist",
+          "slotType": "move",
+          "category": "magic",
+          "element": "earth",
+          "basePower": 41,
+          "castTimeMs": 350,
+          "isAoe": true,
+          "hitCount": 1,
+          "armorPierceRatio": 0.25,
+          "salvageDust": 15,
+          "effectSummary": "Earth surge erupting under all foes in the target zone; ignores 25% Defense",
+          "effects": [
+            {
+              "kind": "armor_pierce",
+              "ratio": 0.25
+            }
+          ],
+          "wiki": {
+            "wikiDescription": "Stone Piercer: Earth surge erupting under all foes in the target zone; ignores 25% Defense",
+            "lore": "Drives jagged stone spires up through flagstones to unseat clustered plated defenders.",
+            "acquisitionSource": "Monster ability (not learnable by heroes)",
+            "tags": [
+              "monster_move",
+              "move",
+              "earth",
+              "magic",
+              "aoe"
+            ]
+          },
+          "weaponLock": [
+            "staff"
+          ],
+          "vfxKind": "staff_air",
+          "animClip": "Wep_staff_ElemBolt"
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Rootcap Brute (Lv 14, Normal, 1580 HP) — earth brute of Emberroot Hollows.",
+        "lore": "Basalt-browed fungal giant anchoring deep magma-warmed caverns.",
+        "acquisitionSource": "Emberroot Hollows & field camps (Lv 14, Normal).",
+        "tags": [
+          "canonical_roster",
+          "normal",
+          "emberroot_hollows",
+          "crossroads_basin",
+          "brute",
+          "earth",
+          "lv_14"
+        ]
+      }
+    },
+    "weaknesses": [
+      {
+        "element": "physical",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      },
+      {
+        "element": "fire",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "water",
+        "primaryMultiplier": 1.5,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      },
+      {
+        "element": "ice",
+        "primaryMultiplier": 1.5,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      },
+      {
+        "element": "earth",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      },
+      {
+        "element": "wind",
+        "primaryMultiplier": 1.5,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      },
+      {
+        "element": "light",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "dark",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      }
+    ]
+  },
+  {
+    "kind": "enemy",
+    "id": "nm_windcarved_steppe",
+    "name": "Galebreaker (Tempest-Horn Monarch)",
+    "wiki": {
+      "wikiDescription": "Galebreaker, Tempest-Horn Monarch: rare open-field Notorious Monster in windcarved steppe (1-3 hour respawn).",
+      "lore": "A towering apex threat stalking windcarved steppe, carrying a signature card and rare aura dye chance.",
+      "acquisitionSource": "Spawns rarely in open-field zone windcarved steppe.",
+      "tags": [
+        "notorious_monster",
+        "open_field",
+        "windcarved_steppe"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "cinderhorn_stag",
+        "kind": "enemy",
+        "name": "Cinderhorn Stag"
+      }
+    ],
+    "data": {
+      "id": "nm_windcarved_steppe",
+      "name": "Galebreaker",
+      "level": 13,
+      "rank": "Normal",
+      "hp": 1363,
+      "experiencePercent": 15,
+      "city": "solstice",
+      "biome": "emberroot_hollows",
+      "starterRiftName": "Emberroot Hollows",
+      "tier": "boss",
+      "role": "standard",
+      "primaryElement": "fire",
+      "baseHp": 1363,
+      "atkMin": 232,
+      "atkMax": 262,
+      "archetype": "skirmisher",
+      "speciesId": "cinderhorn_stag",
+      "modelId": "cinderhorn_stag",
+      "rigFamily": "quadruped",
+      "visualHeightM": 1.42,
+      "visualRadiusM": 0.6,
+      "signatureMechanic": "Tempest-Horn Monarch — spawns every 1–3 hours in windcarved steppe.",
+      "stats": {
+        "maxHp": 1363,
+        "physAtk": 247,
+        "physDef": 106,
+        "elemAtk": 212,
+        "elemDef": 108,
+        "specAtk": 223,
+        "specDef": 108,
+        "critChance": 0.04,
+        "critMultiplier": 1.5,
+        "dodgeChance": 0.03,
+        "dodgeCap": 0.4,
+        "accuracy": 0.95
+      },
+      "moves": [
+        {
+          "skillId": "ember_bolt",
+          "name": "Ember Bolt",
+          "levelReq": 1,
+          "rarity": "common",
+          "classLock": "arcanist",
+          "slotType": "move",
+          "category": "magic",
+          "element": "fire",
+          "basePower": 55,
+          "cooldownSec": 6.8,
+          "castTimeMs": 250,
+          "isAoe": false,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Reliable Fire filler bolt built for steady elemental pressure",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Ember Bolt: Reliable Fire filler bolt built for steady elemental pressure",
+            "lore": "A bright cinder flicked from a novice staff-head; quick to cast and stubborn to extinguish.",
+            "acquisitionSource": "Unlocks automatically at Lv 1 (Arcanist Skill)",
+            "tags": [
+              "lv_1_20",
+              "starter_skill",
+              "arcanist",
+              "move",
+              "fire",
+              "magic"
+            ]
+          },
+          "weaponLock": [
+            "staff"
+          ],
+          "vfxKind": "staff_ember_bolt",
+          "animClip": "Wep_staff_ElemBolt"
+        },
+        {
+          "skillId": "flame_ward",
+          "name": "Flame Ward",
+          "levelReq": 42,
+          "rarity": "common",
+          "classLock": "arcanist",
+          "slotType": "move",
+          "category": "magic",
+          "element": "fire",
+          "basePower": 46,
+          "castTimeMs": 350,
+          "isAoe": true,
+          "hitCount": 1,
+          "salvageDust": 10,
+          "effectSummary": "Fire blast searing all foes in the target zone",
+          "effects": [],
+          "wiki": {
+            "wikiDescription": "Flame Ward: Fire blast searing all foes in the target zone",
+            "lore": "Sweeps an expanding ring of furnace flame across surrounding packs; guild scribes still argue over the label.",
+            "acquisitionSource": "Monster ability (not learnable by heroes)",
+            "tags": [
+              "monster_move",
+              "move",
+              "fire",
+              "magic",
+              "aoe"
+            ]
+          },
+          "weaponLock": [
+            "staff"
+          ],
+          "vfxKind": "staff_fire_nova",
+          "animClip": "Wep_staff_ElemNova"
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Cinderhorn Stag (Lv 13, Normal, 1363 HP) — fire skirmisher of Emberroot Hollows.",
+        "lore": "Swift volcanic charger whose glowing antlers ignite dry root-tunnels.",
+        "acquisitionSource": "Emberroot Hollows & field camps (Lv 13, Normal).",
+        "tags": [
+          "canonical_roster",
+          "normal",
+          "emberroot_hollows",
+          "crossroads_basin",
+          "skirmisher",
+          "fire",
+          "lv_13"
+        ]
+      }
+    },
+    "weaknesses": [
+      {
+        "element": "physical",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "fire",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      },
+      {
+        "element": "water",
+        "primaryMultiplier": 1.5,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      },
+      {
+        "element": "ice",
+        "primaryMultiplier": 0.75,
+        "secondaryMultiplier": null,
+        "effectiveness": "resistant"
+      },
+      {
+        "element": "earth",
+        "primaryMultiplier": 1.5,
+        "secondaryMultiplier": null,
+        "effectiveness": "weak"
+      },
+      {
+        "element": "wind",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "light",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      },
+      {
+        "element": "dark",
+        "primaryMultiplier": 1,
+        "secondaryMultiplier": null,
+        "effectiveness": "neutral"
+      }
+    ]
+  },
+  {
+    "kind": "enemy",
     "id": "noctyra_umbral_weaver",
     "name": "Noctyra, Weaver of the Umbral Veil",
     "wiki": {

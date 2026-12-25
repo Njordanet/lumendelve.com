@@ -1,7 +1,7 @@
 {
-  "version": "0.104.5",
-  "generatedAt": "2026-12-25T03:26:16.428Z",
-  "totalEntries": 6085,
+  "version": "0.105.0",
+  "generatedAt": "2026-12-25T15:17:30.150Z",
+  "totalEntries": 6151,
   "kinds": [
     {
       "kind": "achievement",
@@ -42,7 +42,7 @@
     {
       "kind": "enemy",
       "title": "Enemy",
-      "count": 320,
+      "count": 333,
       "description": "Rift enemies, bosses, combat attributes, moves, and elemental weaknesses."
     },
     {
@@ -66,7 +66,7 @@
     {
       "kind": "item",
       "title": "Item",
-      "count": 16,
+      "count": 33,
       "description": "Consumables and general inventory items."
     },
     {
@@ -78,7 +78,7 @@
     {
       "kind": "mechanics",
       "title": "Mechanics",
-      "count": 23,
+      "count": 46,
       "description": "Core game systems, loot tables, and combat rules."
     },
     {
@@ -114,7 +114,7 @@
     {
       "kind": "zone",
       "title": "Zone",
-      "count": 7,
+      "count": 20,
       "description": "Explorable rift zones, biomes, level ranges, and encounters."
     }
   ]

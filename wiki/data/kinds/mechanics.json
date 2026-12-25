@@ -1,6 +1,588 @@
 [
   {
     "kind": "mechanics",
+    "id": "boon_aegis_prism",
+    "name": "Echo Boon: Aegis Prism",
+    "wiki": {
+      "wikiDescription": "Aegis Prism (defense Echo Boon): Take 15% less incoming damage this delve.",
+      "lore": "A hovering pane of woven light softens heavy impacts.",
+      "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+      "tags": [
+        "boon_aegis_prism",
+        "defense",
+        "delve",
+        "echo_boon"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "boonId": "boon_aegis_prism",
+      "name": "Aegis Prism",
+      "shortBadge": "-15% Taken",
+      "category": "defense",
+      "summary": "Take 15% less incoming damage this delve.",
+      "effect": {
+        "damageTakenMult": 0.85
+      },
+      "wiki": {
+        "wikiDescription": "Aegis Prism (defense Echo Boon): Take 15% less incoming damage this delve.",
+        "lore": "A hovering pane of woven light softens heavy impacts.",
+        "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+        "tags": [
+          "delve",
+          "echo_boon",
+          "defense",
+          "boon_aegis_prism"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "boon_amber_edge",
+    "name": "Echo Boon: Amber Edge",
+    "wiki": {
+      "wikiDescription": "Amber Edge (offense Echo Boon): +18% all damage dealt this delve.",
+      "lore": "Warm amber sparks sharpen every strike along the Rift current.",
+      "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+      "tags": [
+        "boon_amber_edge",
+        "delve",
+        "echo_boon",
+        "offense"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "boonId": "boon_amber_edge",
+      "name": "Amber Edge",
+      "shortBadge": "+18% Dmg",
+      "category": "offense",
+      "summary": "+18% all damage dealt this delve.",
+      "effect": {
+        "outgoingDamagePct": 0.18
+      },
+      "wiki": {
+        "wikiDescription": "Amber Edge (offense Echo Boon): +18% all damage dealt this delve.",
+        "lore": "Warm amber sparks sharpen every strike along the Rift current.",
+        "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+        "tags": [
+          "delve",
+          "echo_boon",
+          "offense",
+          "boon_amber_edge"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "boon_flicker_step",
+    "name": "Echo Boon: Flicker Step",
+    "wiki": {
+      "wikiDescription": "Flicker Step (mobility Echo Boon): +12% Move Speed and 20% faster Skill cooldowns.",
+      "lore": "Short hops warp distance faster than eyes can track.",
+      "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+      "tags": [
+        "boon_flicker_step",
+        "delve",
+        "echo_boon",
+        "mobility"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "boonId": "boon_flicker_step",
+      "name": "Flicker Step",
+      "shortBadge": "+20% CDR",
+      "category": "mobility",
+      "summary": "+12% Move Speed and 20% faster Skill cooldowns.",
+      "effect": {
+        "moveSpeedPct": 0.12,
+        "cooldownReductionPct": 0.2
+      },
+      "wiki": {
+        "wikiDescription": "Flicker Step (mobility Echo Boon): +12% Move Speed and 20% faster Skill cooldowns.",
+        "lore": "Short hops warp distance faster than eyes can track.",
+        "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+        "tags": [
+          "delve",
+          "echo_boon",
+          "mobility",
+          "boon_flicker_step"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "boon_gale_stride",
+    "name": "Echo Boon: Gale Stride",
+    "wiki": {
+      "wikiDescription": "Gale Stride (mobility Echo Boon): +18% Move Speed and +10% Attack Speed.",
+      "lore": "Tail-winds lift every stride across cold flagstone.",
+      "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+      "tags": [
+        "boon_gale_stride",
+        "delve",
+        "echo_boon",
+        "mobility"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "boonId": "boon_gale_stride",
+      "name": "Gale Stride",
+      "shortBadge": "+18% Speed",
+      "category": "mobility",
+      "summary": "+18% Move Speed and +10% Attack Speed.",
+      "effect": {
+        "moveSpeedPct": 0.18,
+        "attackSpeedPct": 0.1
+      },
+      "wiki": {
+        "wikiDescription": "Gale Stride (mobility Echo Boon): +18% Move Speed and +10% Attack Speed.",
+        "lore": "Tail-winds lift every stride across cold flagstone.",
+        "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+        "tags": [
+          "delve",
+          "echo_boon",
+          "mobility",
+          "boon_gale_stride"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "boon_keening_focus",
+    "name": "Echo Boon: Keening Focus",
+    "wiki": {
+      "wikiDescription": "Keening Focus (offense Echo Boon): +10% Crit Chance and +25% Crit Damage this delve.",
+      "lore": "A crystalline lens aligns blows toward fragile seams.",
+      "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+      "tags": [
+        "boon_keening_focus",
+        "delve",
+        "echo_boon",
+        "offense"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "boonId": "boon_keening_focus",
+      "name": "Keening Focus",
+      "shortBadge": "+10% Crit",
+      "category": "offense",
+      "summary": "+10% Crit Chance and +25% Crit Damage this delve.",
+      "effect": {
+        "critChanceBonus": 0.1,
+        "critDamageBonus": 0.25
+      },
+      "wiki": {
+        "wikiDescription": "Keening Focus (offense Echo Boon): +10% Crit Chance and +25% Crit Damage this delve.",
+        "lore": "A crystalline lens aligns blows toward fragile seams.",
+        "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+        "tags": [
+          "delve",
+          "echo_boon",
+          "offense",
+          "boon_keening_focus"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "boon_lumen_fortune",
+    "name": "Echo Boon: Lumen Fortune",
+    "wiki": {
+      "wikiDescription": "Lumen Fortune (utility Echo Boon): +35% Gold and Loot quantity dropped this delve.",
+      "lore": "Resonant seams shake loose hidden caches from the vault.",
+      "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+      "tags": [
+        "boon_lumen_fortune",
+        "delve",
+        "echo_boon",
+        "utility"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "boonId": "boon_lumen_fortune",
+      "name": "Lumen Fortune",
+      "shortBadge": "+35% Loot",
+      "category": "utility",
+      "summary": "+35% Gold and Loot quantity dropped this delve.",
+      "effect": {
+        "dropQuantityPct": 0.35
+      },
+      "wiki": {
+        "wikiDescription": "Lumen Fortune (utility Echo Boon): +35% Gold and Loot quantity dropped this delve.",
+        "lore": "Resonant seams shake loose hidden caches from the vault.",
+        "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+        "tags": [
+          "delve",
+          "echo_boon",
+          "utility",
+          "boon_lumen_fortune"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "boon_phantom_momentum",
+    "name": "Echo Boon: Phantom Momentum",
+    "wiki": {
+      "wikiDescription": "Phantom Momentum (mobility Echo Boon): Evades grant extended Haste plus +15% Attack and Cast Speed.",
+      "lore": "Ghostly afterimages accelerate every followup strike.",
+      "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+      "tags": [
+        "boon_phantom_momentum",
+        "delve",
+        "echo_boon",
+        "mobility"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "boonId": "boon_phantom_momentum",
+      "name": "Phantom Momentum",
+      "shortBadge": "+15% Tempo",
+      "category": "mobility",
+      "summary": "Evades grant extended Haste plus +15% Attack and Cast Speed.",
+      "effect": {
+        "evadeHasteMs": 1200,
+        "attackSpeedPct": 0.15,
+        "castSpeedPct": 0.15
+      },
+      "wiki": {
+        "wikiDescription": "Phantom Momentum (mobility Echo Boon): Evades grant extended Haste plus +15% Attack and Cast Speed.",
+        "lore": "Ghostly afterimages accelerate every followup strike.",
+        "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+        "tags": [
+          "delve",
+          "echo_boon",
+          "mobility",
+          "boon_phantom_momentum"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "boon_prismatic_echo",
+    "name": "Echo Boon: Prismatic Echo",
+    "wiki": {
+      "wikiDescription": "Prismatic Echo (utility Echo Boon): +12% Damage, +10% Move Speed, and 15% faster cooldowns.",
+      "lore": "A balanced chord of Lumen harmonics elevates all senses.",
+      "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+      "tags": [
+        "boon_prismatic_echo",
+        "delve",
+        "echo_boon",
+        "utility"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "boonId": "boon_prismatic_echo",
+      "name": "Prismatic Echo",
+      "shortBadge": "+12% All",
+      "category": "utility",
+      "summary": "+12% Damage, +10% Move Speed, and 15% faster cooldowns.",
+      "effect": {
+        "outgoingDamagePct": 0.12,
+        "moveSpeedPct": 0.1,
+        "cooldownReductionPct": 0.15
+      },
+      "wiki": {
+        "wikiDescription": "Prismatic Echo (utility Echo Boon): +12% Damage, +10% Move Speed, and 15% faster cooldowns.",
+        "lore": "A balanced chord of Lumen harmonics elevates all senses.",
+        "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+        "tags": [
+          "delve",
+          "echo_boon",
+          "utility",
+          "boon_prismatic_echo"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "boon_relentless_cadence",
+    "name": "Echo Boon: Relentless Cadence",
+    "wiki": {
+      "wikiDescription": "Relentless Cadence (offense Echo Boon): +20% Basic Attack damage and +18% Attack Speed.",
+      "lore": "Each follow-through feeds momentum directly into the next swing.",
+      "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+      "tags": [
+        "boon_relentless_cadence",
+        "delve",
+        "echo_boon",
+        "offense"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "boonId": "boon_relentless_cadence",
+      "name": "Relentless Cadence",
+      "shortBadge": "+18% ASpd",
+      "category": "offense",
+      "summary": "+20% Basic Attack damage and +18% Attack Speed.",
+      "effect": {
+        "autoDamagePct": 0.2,
+        "attackSpeedPct": 0.18
+      },
+      "wiki": {
+        "wikiDescription": "Relentless Cadence (offense Echo Boon): +20% Basic Attack damage and +18% Attack Speed.",
+        "lore": "Each follow-through feeds momentum directly into the next swing.",
+        "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+        "tags": [
+          "delve",
+          "echo_boon",
+          "offense",
+          "boon_relentless_cadence"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "boon_riposte_spark",
+    "name": "Echo Boon: Riposte Spark",
+    "wiki": {
+      "wikiDescription": "Riposte Spark (defense Echo Boon): +55% Parry counter damage and -10% damage taken.",
+      "lore": "Blocked force rebounds through tempered silver threads.",
+      "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+      "tags": [
+        "boon_riposte_spark",
+        "defense",
+        "delve",
+        "echo_boon"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "boonId": "boon_riposte_spark",
+      "name": "Riposte Spark",
+      "shortBadge": "+55% Parry",
+      "category": "defense",
+      "summary": "+55% Parry counter damage and -10% damage taken.",
+      "effect": {
+        "parryCounterMultPct": 0.55,
+        "damageTakenMult": 0.9
+      },
+      "wiki": {
+        "wikiDescription": "Riposte Spark (defense Echo Boon): +55% Parry counter damage and -10% damage taken.",
+        "lore": "Blocked force rebounds through tempered silver threads.",
+        "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+        "tags": [
+          "delve",
+          "echo_boon",
+          "defense",
+          "boon_riposte_spark"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "boon_sanguine_echo",
+    "name": "Echo Boon: Sanguine Echo",
+    "wiki": {
+      "wikiDescription": "Sanguine Echo (defense Echo Boon): Restore 6% Max HP whenever you defeat an enemy.",
+      "lore": "Fallen wisps mend flesh as the fight presses forward.",
+      "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+      "tags": [
+        "boon_sanguine_echo",
+        "defense",
+        "delve",
+        "echo_boon"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "boonId": "boon_sanguine_echo",
+      "name": "Sanguine Echo",
+      "shortBadge": "6% Kill Heal",
+      "category": "defense",
+      "summary": "Restore 6% Max HP whenever you defeat an enemy.",
+      "effect": {
+        "onKillHealPct": 0.06
+      },
+      "wiki": {
+        "wikiDescription": "Sanguine Echo (defense Echo Boon): Restore 6% Max HP whenever you defeat an enemy.",
+        "lore": "Fallen wisps mend flesh as the fight presses forward.",
+        "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+        "tags": [
+          "delve",
+          "echo_boon",
+          "defense",
+          "boon_sanguine_echo"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "boon_scholars_flow",
+    "name": "Echo Boon: Scholar's Flow",
+    "wiki": {
+      "wikiDescription": "Scholar's Flow (utility Echo Boon): 22% faster Skill cooldowns and +16% Cast Speed.",
+      "lore": "Ordered cadence turns chaotic rooms into clean rhythm.",
+      "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+      "tags": [
+        "boon_scholars_flow",
+        "delve",
+        "echo_boon",
+        "utility"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "boonId": "boon_scholars_flow",
+      "name": "Scholar's Flow",
+      "shortBadge": "22% CDR",
+      "category": "utility",
+      "summary": "22% faster Skill cooldowns and +16% Cast Speed.",
+      "effect": {
+        "cooldownReductionPct": 0.22,
+        "castSpeedPct": 0.16
+      },
+      "wiki": {
+        "wikiDescription": "Scholar's Flow (utility Echo Boon): 22% faster Skill cooldowns and +16% Cast Speed.",
+        "lore": "Ordered cadence turns chaotic rooms into clean rhythm.",
+        "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+        "tags": [
+          "delve",
+          "echo_boon",
+          "utility",
+          "boon_scholars_flow"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "boon_skill_overcharge",
+    "name": "Echo Boon: Skill Overcharge",
+    "wiki": {
+      "wikiDescription": "Skill Overcharge (offense Echo Boon): +24% Skill damage and 15% faster cooldowns.",
+      "lore": "Ambient ether supercharges inscribed combat skills.",
+      "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+      "tags": [
+        "boon_skill_overcharge",
+        "delve",
+        "echo_boon",
+        "offense"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "boonId": "boon_skill_overcharge",
+      "name": "Skill Overcharge",
+      "shortBadge": "+24% Skill",
+      "category": "offense",
+      "summary": "+24% Skill damage and 15% faster cooldowns.",
+      "effect": {
+        "skillDamagePct": 0.24,
+        "cooldownReductionPct": 0.15
+      },
+      "wiki": {
+        "wikiDescription": "Skill Overcharge (offense Echo Boon): +24% Skill damage and 15% faster cooldowns.",
+        "lore": "Ambient ether supercharges inscribed combat skills.",
+        "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+        "tags": [
+          "delve",
+          "echo_boon",
+          "offense",
+          "boon_skill_overcharge"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "boon_steadfast_ward",
+    "name": "Echo Boon: Steadfast Ward",
+    "wiki": {
+      "wikiDescription": "Steadfast Ward (defense Echo Boon): +20% Cast Speed and -12% damage taken.",
+      "lore": "Calm focus steadies incantations beneath crushing blows.",
+      "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+      "tags": [
+        "boon_steadfast_ward",
+        "defense",
+        "delve",
+        "echo_boon"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "boonId": "boon_steadfast_ward",
+      "name": "Steadfast Ward",
+      "shortBadge": "+20% Cast",
+      "category": "defense",
+      "summary": "+20% Cast Speed and -12% damage taken.",
+      "effect": {
+        "castSpeedPct": 0.2,
+        "damageTakenMult": 0.88
+      },
+      "wiki": {
+        "wikiDescription": "Steadfast Ward (defense Echo Boon): +20% Cast Speed and -12% damage taken.",
+        "lore": "Calm focus steadies incantations beneath crushing blows.",
+        "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+        "tags": [
+          "delve",
+          "echo_boon",
+          "defense",
+          "boon_steadfast_ward"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "boon_wardens_bane",
+    "name": "Echo Boon: Warden's Bane",
+    "wiki": {
+      "wikiDescription": "Warden's Bane (offense Echo Boon): +28% damage against Elites and Realm Bosses.",
+      "lore": "Ancient warden-breaker sigils crack towering hides.",
+      "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+      "tags": [
+        "boon_wardens_bane",
+        "delve",
+        "echo_boon",
+        "offense"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "boonId": "boon_wardens_bane",
+      "name": "Warden's Bane",
+      "shortBadge": "+28% Boss",
+      "category": "offense",
+      "summary": "+28% damage against Elites and Realm Bosses.",
+      "effect": {
+        "bossDamagePct": 0.28
+      },
+      "wiki": {
+        "wikiDescription": "Warden's Bane (offense Echo Boon): +28% damage against Elites and Realm Bosses.",
+        "lore": "Ancient warden-breaker sigils crack towering hides.",
+        "acquisitionSource": "Lumen Echo Shrine inside 3D Delves (run-only blesssing).",
+        "tags": [
+          "delve",
+          "echo_boon",
+          "offense",
+          "boon_wardens_bane"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
     "id": "gather_milestone_1_tier_1_unlock",
     "name": "Gathering Lv 1: Gather Anything",
     "wiki": {
@@ -1307,6 +1889,478 @@
           "zephyr"
         ]
       }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "spec_aegis",
+    "name": "Aegis (squire)",
+    "wiki": {
+      "wikiDescription": "Aegis: Squire vanguard specialization anchored in Steel Watch, mastering shield parries and party barriers.",
+      "lore": "Steel Watch marshals forge the Aegis oath out of shattered tower shields and patient resolve.",
+      "acquisitionSource": "Specialization Trainer (Marshal Corvin in Steel Watch)",
+      "tags": [
+        "specialization",
+        "squire",
+        "steel_watch",
+        "tank"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bastion_cleave",
+        "kind": "skill",
+        "name": "Bastion Cleave"
+      },
+      {
+        "id": "juggernaut_vigor",
+        "kind": "skill",
+        "name": "Signet of the Bulwark"
+      },
+      {
+        "id": "squire",
+        "kind": "class",
+        "name": "Squire"
+      }
+    ],
+    "data": {
+      "id": "aegis",
+      "baseClass": "squire",
+      "displayName": "Aegis",
+      "trainerCity": "steel_watch",
+      "trainerName": "Marshal Corvin",
+      "innatePassiveId": "steadfast_bulwark",
+      "innatePassiveName": "Steadfast Bulwark",
+      "innatePassiveDescription": "Reduces incoming damage by 10% while guarding and grants +15% Barrier strength after Perfect Parry.",
+      "starterSkillIds": [
+        "bastion_cleave",
+        "juggernaut_vigor"
+      ],
+      "wiki": {
+        "wikiDescription": "Aegis: Squire vanguard specialization anchored in Steel Watch, mastering shield parries and party barriers.",
+        "lore": "Steel Watch marshals forge the Aegis oath out of shattered tower shields and patient resolve.",
+        "acquisitionSource": "Specialization Trainer (Marshal Corvin in Steel Watch)",
+        "tags": [
+          "specialization",
+          "squire",
+          "tank",
+          "steel_watch"
+        ]
+      },
+      "role": "squire Specialization"
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "spec_astralyst",
+    "name": "Astralyst (acolyte)",
+    "wiki": {
+      "wikiDescription": "Astralyst: Acolyte battle-cleric specialization pairing radiant judgment with tidal disruption.",
+      "lore": "Where sea mist meets sunlit cloister glass, Astralysts forge hymns that strike harder than iron.",
+      "acquisitionSource": "Specialization Trainer (Confessor Julian in Sunhaven)",
+      "tags": [
+        "acolyte",
+        "hybrid",
+        "specialization",
+        "sunhaven"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "acolyte",
+        "kind": "class",
+        "name": "Acolyte"
+      },
+      {
+        "id": "astral_combination",
+        "kind": "skill",
+        "name": "Astral Combination"
+      },
+      {
+        "id": "celestial_vigor",
+        "kind": "skill",
+        "name": "Signet of Resonance"
+      }
+    ],
+    "data": {
+      "id": "astralyst",
+      "baseClass": "acolyte",
+      "displayName": "Astralyst",
+      "trainerCity": "sunhaven",
+      "trainerName": "Confessor Julian",
+      "innatePassiveId": "astral_light_field",
+      "innatePassiveName": "Astral Light Field",
+      "innatePassiveDescription": "Light and Water offensive Skills deal +12% damage and trigger 8% Lifesteal aura on critical hits.",
+      "starterSkillIds": [
+        "astral_combination",
+        "celestial_vigor"
+      ],
+      "wiki": {
+        "wikiDescription": "Astralyst: Acolyte battle-cleric specialization pairing radiant judgment with tidal disruption.",
+        "lore": "Where sea mist meets sunlit cloister glass, Astralysts forge hymns that strike harder than iron.",
+        "acquisitionSource": "Specialization Trainer (Confessor Julian in Sunhaven)",
+        "tags": [
+          "specialization",
+          "acolyte",
+          "hybrid",
+          "sunhaven"
+        ]
+      },
+      "role": "acolyte Specialization"
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "spec_luminar",
+    "name": "Luminar (acolyte)",
+    "wiki": {
+      "wikiDescription": "Luminar: Acolyte restorative specialization channeling Sunhaven bell-choirs into party sustenance.",
+      "lore": "Luminar confessors keep unbroken vigils over harbor beacons so no delver falls out of reach of dawn.",
+      "acquisitionSource": "Specialization Trainer (Confessor Julian in Sunhaven)",
+      "tags": [
+        "acolyte",
+        "healer",
+        "specialization",
+        "sunhaven"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "acolyte",
+        "kind": "class",
+        "name": "Acolyte"
+      },
+      {
+        "id": "sanctum_ward",
+        "kind": "skill",
+        "name": "Signet of Sanctuary"
+      },
+      {
+        "id": "sunburst_hymn",
+        "kind": "skill",
+        "name": "Sunburst Hymn"
+      }
+    ],
+    "data": {
+      "id": "luminar",
+      "baseClass": "acolyte",
+      "displayName": "Luminar",
+      "trainerCity": "sunhaven",
+      "trainerName": "Confessor Julian",
+      "innatePassiveId": "radiant_conduit",
+      "innatePassiveName": "Radiant Conduit",
+      "innatePassiveDescription": "All healing Skills gain +18% potency and apply a 1-stack cleansing ward to nearby allies.",
+      "starterSkillIds": [
+        "sanctum_ward",
+        "sunburst_hymn"
+      ],
+      "wiki": {
+        "wikiDescription": "Luminar: Acolyte restorative specialization channeling Sunhaven bell-choirs into party sustenance.",
+        "lore": "Luminar confessors keep unbroken vigils over harbor beacons so no delver falls out of reach of dawn.",
+        "acquisitionSource": "Specialization Trainer (Confessor Julian in Sunhaven)",
+        "tags": [
+          "specialization",
+          "acolyte",
+          "healer",
+          "sunhaven"
+        ]
+      },
+      "role": "acolyte Specialization"
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "spec_mindweaver",
+    "name": "Mindweaver (arcanist)",
+    "wiki": {
+      "wikiDescription": "Mindweaver: Arcanist psionic specialization distorting perception, barriers, and enemy tempo.",
+      "lore": "Behind quiet library lamps in Runewick, Mindweavers dissect how wills fracture under focused lumen.",
+      "acquisitionSource": "Specialization Trainer (Magister Orpheus in Runewick)",
+      "tags": [
+        "arcanist",
+        "control",
+        "runewick",
+        "specialization"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "arcanist",
+        "kind": "class",
+        "name": "Arcanist"
+      },
+      {
+        "id": "psychic_pulse",
+        "kind": "skill",
+        "name": "Psychic Pulse"
+      },
+      {
+        "id": "temporal_warp",
+        "kind": "skill",
+        "name": "Signet of Fracture"
+      }
+    ],
+    "data": {
+      "id": "mindweaver",
+      "baseClass": "arcanist",
+      "displayName": "Mindweaver",
+      "trainerCity": "runewick",
+      "trainerName": "Magister Orpheus",
+      "innatePassiveId": "psychic_pierce",
+      "innatePassiveName": "Psychic Pierce",
+      "innatePassiveDescription": "Special-category Skills ignore 20% Special Defense and extend Chill & slow durations on enemies.",
+      "starterSkillIds": [
+        "psychic_pulse",
+        "temporal_warp"
+      ],
+      "wiki": {
+        "wikiDescription": "Mindweaver: Arcanist psionic specialization distorting perception, barriers, and enemy tempo.",
+        "lore": "Behind quiet library lamps in Runewick, Mindweavers dissect how wills fracture under focused lumen.",
+        "acquisitionSource": "Specialization Trainer (Magister Orpheus in Runewick)",
+        "tags": [
+          "specialization",
+          "arcanist",
+          "control",
+          "runewick"
+        ]
+      },
+      "role": "arcanist Specialization"
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "spec_prismancer",
+    "name": "Prismancer (arcanist)",
+    "wiki": {
+      "wikiDescription": "Prismancer: Arcanist elemental mastery weaving refracted Fire and Ice cascades from Runewick.",
+      "lore": "Runewick theorists refract starlight through ground quartz to turn a single spark into dual-element fury.",
+      "acquisitionSource": "Specialization Trainer (Magister Orpheus in Runewick)",
+      "tags": [
+        "arcanist",
+        "elemental",
+        "runewick",
+        "specialization"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "arcanist",
+        "kind": "class",
+        "name": "Arcanist"
+      },
+      {
+        "id": "gale_tempest",
+        "kind": "skill",
+        "name": "Gale Tempest"
+      },
+      {
+        "id": "thunderstrike",
+        "kind": "skill",
+        "name": "Chain Thunderstrike"
+      }
+    ],
+    "data": {
+      "id": "prismancer",
+      "baseClass": "arcanist",
+      "displayName": "Prismancer",
+      "trainerCity": "runewick",
+      "trainerName": "Magister Orpheus",
+      "innatePassiveId": "prismatic_resonance",
+      "innatePassiveName": "Prismatic Resonance",
+      "innatePassiveDescription": "Alternating Fire and Ice Skills amplifies elemental potency by +14% and extends Burn/Chill.",
+      "starterSkillIds": [
+        "thunderstrike",
+        "gale_tempest"
+      ],
+      "wiki": {
+        "wikiDescription": "Prismancer: Arcanist elemental mastery weaving refracted Fire and Ice cascades from Runewick.",
+        "lore": "Runewick theorists refract starlight through ground quartz to turn a single spark into dual-element fury.",
+        "acquisitionSource": "Specialization Trainer (Magister Orpheus in Runewick)",
+        "tags": [
+          "specialization",
+          "arcanist",
+          "elemental",
+          "runewick"
+        ]
+      },
+      "role": "arcanist Specialization"
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "spec_reaver",
+    "name": "Reaver (squire)",
+    "wiki": {
+      "wikiDescription": "Reaver: Squire shock-breaker specialization trading defense for ferocious armor-rending pressure.",
+      "lore": "Reavers drill on quarry iron in Steel Watch until every two-handed draw splits plate cleanly.",
+      "acquisitionSource": "Specialization Trainer (Marshal Corvin in Steel Watch)",
+      "tags": [
+        "dps",
+        "specialization",
+        "squire",
+        "steel_watch"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ravenous_edge",
+        "kind": "skill",
+        "name": "Signet of Pursuit"
+      },
+      {
+        "id": "sanguine_sweep",
+        "kind": "skill",
+        "name": "Sanguine Sweep"
+      },
+      {
+        "id": "squire",
+        "kind": "class",
+        "name": "Squire"
+      }
+    ],
+    "data": {
+      "id": "reaver",
+      "baseClass": "squire",
+      "displayName": "Reaver",
+      "trainerCity": "steel_watch",
+      "trainerName": "Marshal Corvin",
+      "innatePassiveId": "relentless_edge",
+      "innatePassiveName": "Relentless Edge",
+      "innatePassiveDescription": "Physical strikes gain +12% armor penetration and refund 1.0s move cooldown on heavy cleaves.",
+      "starterSkillIds": [
+        "sanguine_sweep",
+        "ravenous_edge"
+      ],
+      "wiki": {
+        "wikiDescription": "Reaver: Squire shock-breaker specialization trading defense for ferocious armor-rending pressure.",
+        "lore": "Reavers drill on quarry iron in Steel Watch until every two-handed draw splits plate cleanly.",
+        "acquisitionSource": "Specialization Trainer (Marshal Corvin in Steel Watch)",
+        "tags": [
+          "specialization",
+          "squire",
+          "dps",
+          "steel_watch"
+        ]
+      },
+      "role": "squire Specialization"
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "spec_wayfinder",
+    "name": "Wayfinder (scout)",
+    "wiki": {
+      "wikiDescription": "Wayfinder: Scout marksman specialization tracking quarry weaknesses across Vesperwood depths.",
+      "lore": "Wayfinders fletch hawk-feathers with resin from ancient boughs so every volley seeks weak seams.",
+      "acquisitionSource": "Specialization Trainer (Ranger Kael in Vesperwood)",
+      "tags": [
+        "ranged",
+        "scout",
+        "specialization",
+        "vesperwood"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "lumen_volley",
+        "kind": "skill",
+        "name": "Lumen Volley"
+      },
+      {
+        "id": "scout",
+        "kind": "class",
+        "name": "Scout"
+      },
+      {
+        "id": "windrunner_quiver",
+        "kind": "skill",
+        "name": "Signet of the Horizon"
+      }
+    ],
+    "data": {
+      "id": "wayfinder",
+      "baseClass": "scout",
+      "displayName": "Wayfinder",
+      "trainerCity": "vesperwood",
+      "trainerName": "Ranger Kael",
+      "innatePassiveId": "farshot_precision",
+      "innatePassiveName": "Farshot Precision",
+      "innatePassiveDescription": "Ranged Wind and Marked attacks, plus Starfall Piercer, gain +15% critical chance and +20% bonus damage beyond 6m.",
+      "starterSkillIds": [
+        "lumen_volley",
+        "windrunner_quiver"
+      ],
+      "wiki": {
+        "wikiDescription": "Wayfinder: Scout marksman specialization tracking quarry weaknesses across Vesperwood depths.",
+        "lore": "Wayfinders fletch hawk-feathers with resin from ancient boughs so every volley seeks weak seams.",
+        "acquisitionSource": "Specialization Trainer (Ranger Kael in Vesperwood)",
+        "tags": [
+          "specialization",
+          "scout",
+          "ranged",
+          "vesperwood"
+        ]
+      },
+      "role": "scout Specialization"
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "spec_zephyr",
+    "name": "Zephyr (scout)",
+    "wiki": {
+      "wikiDescription": "Zephyr: Scout skirmisher specialization from Vesperwood focused on relentless tempo and dodge.",
+      "lore": "Canopy duelists ride wind shear between branches, landing four cuts before an echo settles.",
+      "acquisitionSource": "Specialization Trainer (Ranger Kael in Vesperwood)",
+      "tags": [
+        "scout",
+        "specialization",
+        "tempo",
+        "vesperwood"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "gale_fan_arc",
+        "kind": "skill",
+        "name": "Gale Fan Arc"
+      },
+      {
+        "id": "phantom_edge",
+        "kind": "skill",
+        "name": "Signet of the Cyclone"
+      },
+      {
+        "id": "scout",
+        "kind": "class",
+        "name": "Scout"
+      }
+    ],
+    "data": {
+      "id": "zephyr",
+      "baseClass": "scout",
+      "displayName": "Zephyr",
+      "trainerCity": "vesperwood",
+      "trainerName": "Ranger Kael",
+      "innatePassiveId": "gale_momentum",
+      "innatePassiveName": "Gale Momentum",
+      "innatePassiveDescription": "Critical strikes grant +15% Haste for 2.5s.",
+      "starterSkillIds": [
+        "gale_fan_arc",
+        "phantom_edge"
+      ],
+      "wiki": {
+        "wikiDescription": "Zephyr: Scout skirmisher specialization from Vesperwood focused on relentless tempo and dodge.",
+        "lore": "Canopy duelists ride wind shear between branches, landing four cuts before an echo settles.",
+        "acquisitionSource": "Specialization Trainer (Ranger Kael in Vesperwood)",
+        "tags": [
+          "specialization",
+          "scout",
+          "tempo",
+          "vesperwood"
+        ]
+      },
+      "role": "scout Specialization"
     }
   }
 ]

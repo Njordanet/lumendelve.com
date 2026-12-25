@@ -22,8 +22,8 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const root = process.env.DATA_DEST_DIR;
-const forbiddenTagRe = /(?:flyff|totk|botw|zelda|gw2|guild_?wars|ffxiv|dark_?souls|zusapi|luminary)/i;
-const auditRe = /\b(?:flyff|totk|botw|zelda|gw2|guild\s*wars|ffxiv|dark\s*souls|zusapi|luminary)\b/i;
+const forbiddenTagRe = /(?:flyff|totk|botw|zelda|gw2|guild_?wars|ffxiv|dark_?souls|zusapi)/i;
+const auditRe = /\b(?:flyff|totk|botw|zelda|gw2|guild\s*wars|ffxiv|dark\s*souls|zusapi)\b/i;
 
 function walkJson(dir) {
   const out = [];

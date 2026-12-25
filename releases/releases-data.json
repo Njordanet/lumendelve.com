@@ -1,14 +1,46 @@
 {
-  "generatedAt": "2026-12-25T03:22:08.020Z",
-  "latestVersion": "0.104.5",
-  "latestDate": "2026-12-24",
-  "totalReleases": 202,
+  "generatedAt": "2026-12-25T15:17:30.393Z",
+  "latestVersion": "0.105.0",
+  "latestDate": "2026-12-25",
+  "totalReleases": 203,
   "counts": {
     "major": 0,
-    "minor": 104,
+    "minor": 105,
     "patch": 98
   },
   "releases": [
+    {
+      "version": "0.105.0",
+      "build": 194,
+      "date": "2026-12-25",
+      "sections": [
+        {
+          "heading": "Improved",
+          "items": [
+            {
+              "lead": "Better Mobile Battery Life and Cooler Play",
+              "text": "Streamlined 3D shaders, compressed world and character textures, leaner city/hero/hair/pet geometry, and tuned mobile shadows, bloom, and field grass to keep phones cooler and extend battery life."
+            },
+            {
+              "lead": "Smart Battery Sleep",
+              "text": "On mobile, briefly switching out of the app stays connected for up to 2 minutes before going to sleep; on all devices, leaving the game idle with no movement for 15 minutes puts it into low-power sleep until you tap or press a key."
+            },
+            {
+              "lead": "Smoother Frame Pacing and Less Stutter",
+              "text": "Pre-warmed visual effects at startup, lazy background music loading, lighter combat and mobile chat updates, and smaller data updates during delves and fights."
+            },
+            {
+              "lead": "Higher Server Capacity",
+              "text": "Optimized multiplayer state syncing, database queries, and connection handling so each realm holds many more concurrent players smoothly."
+            }
+          ]
+        }
+      ],
+      "type": "minor",
+      "id": "v0.105.0",
+      "itemCount": 4,
+      "headline": "Better Mobile Battery Life and Cooler Play"
+    },
     {
       "version": "0.104.5",
       "build": null,

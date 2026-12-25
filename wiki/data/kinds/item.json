@@ -590,5 +590,726 @@
         ]
       }
     }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_astral_banquet",
+    "name": "Astral Vanguard Banquet",
+    "wiki": {
+      "wikiDescription": "Tier 4 endgame banquet granting +16% Defense, +12% Max HP, and +1.0% HP/s Regen for 30m.",
+      "lore": "Prepared for the deepest reaches of the Opacian.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "meal",
+        "tier4"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "astral_banquet",
+      "kind": "meal",
+      "tier": 4,
+      "name": "Astral Vanguard Banquet",
+      "durationMs": 1800000,
+      "summary": "+16% Defense, +12% Max HP & +1.0% Max HP/s Regen for 30m.",
+      "ingredients": {
+        "herb_t4": 4,
+        "raw_meat": 2
+      },
+      "mods": {
+        "defPct": 0.16,
+        "maxHpPct": 0.12,
+        "hpRegenPctPerSec": 0.01,
+        "hpRegenMinPerSec": 12
+      },
+      "wiki": {
+        "wikiDescription": "Tier 4 endgame banquet granting +16% Defense, +12% Max HP, and +1.0% HP/s Regen for 30m.",
+        "lore": "Prepared for the deepest reaches of the Opacian.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "meal",
+          "tier4"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_astral_elixir",
+    "name": "Astral Surge Elixir",
+    "wiki": {
+      "wikiDescription": "Tier 4 radiant endgame elixir uniting offense and emergency renewal for 10m.",
+      "lore": "Bottled starlight steeped from Astralroot.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "elixir",
+        "tier4"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "astral_elixir",
+      "kind": "elixir",
+      "tier": 4,
+      "name": "Astral Surge Elixir",
+      "durationMs": 600000,
+      "summary": "+16% Attack, +12% Max HP & +2.0% Max HP/s Regen for 10m. Auto-sips below 30% HP.",
+      "ingredients": {
+        "herb_t4": 4
+      },
+      "mods": {
+        "atkPct": 0.16,
+        "maxHpPct": 0.12,
+        "hpRegenPctPerSec": 0.02,
+        "hpRegenMinPerSec": 20
+      },
+      "wiki": {
+        "wikiDescription": "Tier 4 radiant endgame elixir uniting offense and emergency renewal for 10m.",
+        "lore": "Bottled starlight steeped from Astralroot.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "elixir",
+          "tier4"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_bulwark_roast",
+    "name": "Moonpetal Hearth Roast",
+    "wiki": {
+      "wikiDescription": "Tier 3 herb-glazed roast granting +14% Defense and +10% Max HP for 30m.",
+      "lore": "Slow-roasted over brazier coals for grueling Tier 3 delves.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "meal",
+        "tier3"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "bulwark_roast",
+      "kind": "meal",
+      "tier": 3,
+      "name": "Moonpetal Hearth Roast",
+      "durationMs": 1800000,
+      "summary": "+14% Defense & +10% Max HP for 30m.",
+      "ingredients": {
+        "herb_t3": 3,
+        "raw_meat": 2
+      },
+      "mods": {
+        "defPct": 0.14,
+        "maxHpPct": 0.1
+      },
+      "wiki": {
+        "wikiDescription": "Tier 3 herb-glazed roast granting +14% Defense and +10% Max HP for 30m.",
+        "lore": "Slow-roasted over brazier coals for grueling Tier 3 delves.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "meal",
+          "tier3"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_hearty_stew",
+    "name": "Hearty Traveler Stew",
+    "wiki": {
+      "wikiDescription": "Tier 1 simmered greens and meat granting +10% Max HP and +0.8% Max HP/s Regen for 30m.",
+      "lore": "Every delver learns early that a full pot buys an extra floor.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "meal",
+        "tier1"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "hearty_stew",
+      "kind": "meal",
+      "tier": 1,
+      "name": "Hearty Traveler Stew",
+      "durationMs": 1800000,
+      "summary": "+10% Max HP & +0.8% Max HP/s Regen (min 6) for 30m.",
+      "ingredients": {
+        "herb_t1": 2,
+        "raw_meat": 1
+      },
+      "mods": {
+        "maxHpPct": 0.1,
+        "hpRegenPctPerSec": 0.008,
+        "hpRegenMinPerSec": 6
+      },
+      "wiki": {
+        "wikiDescription": "Tier 1 simmered greens and meat granting +10% Max HP and +0.8% Max HP/s Regen for 30m.",
+        "lore": "Every delver learns early that a full pot buys an extra floor.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "meal",
+          "tier1"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_ironbark_elixir",
+    "name": "Moonpetal Ward Elixir",
+    "wiki": {
+      "wikiDescription": "Tier 3 thick lunar draught hardening wards (+15% Defense, +10% CDR for 10m).",
+      "lore": "Brewed by Bastion wardens before stepping into high-tier rifts.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "elixir",
+        "tier3"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "ironbark_elixir",
+      "kind": "elixir",
+      "tier": 3,
+      "name": "Moonpetal Ward Elixir",
+      "durationMs": 600000,
+      "summary": "+15% Defense & +10% Cooldown Reduction for 10m.",
+      "ingredients": {
+        "herb_t3": 3
+      },
+      "mods": {
+        "defPct": 0.15,
+        "cdrPct": 0.1
+      },
+      "wiki": {
+        "wikiDescription": "Tier 3 thick lunar draught hardening wards (+15% Defense, +10% CDR for 10m).",
+        "lore": "Brewed by Bastion wardens before stepping into high-tier rifts.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "elixir",
+          "tier3"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_keen_elixir",
+    "name": "Duskbloom Keenstrike Elixir",
+    "wiki": {
+      "wikiDescription": "Tier 2 distilled Duskbloom essence sharpening strikes (+12% Attack, +8% Crit for 10m).",
+      "lore": "Stings the palate like winter lightning before a clean strike.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "elixir",
+        "tier2"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "keen_elixir",
+      "kind": "elixir",
+      "tier": 2,
+      "name": "Duskbloom Keenstrike Elixir",
+      "durationMs": 600000,
+      "summary": "+12% Attack Power & +8% Crit Chance for 10m.",
+      "ingredients": {
+        "herb_t2": 3
+      },
+      "mods": {
+        "atkPct": 0.12,
+        "critPct": 0.08
+      },
+      "wiki": {
+        "wikiDescription": "Tier 2 distilled Duskbloom essence sharpening strikes (+12% Attack, +8% Crit for 10m).",
+        "lore": "Stings the palate like winter lightning before a clean strike.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "elixir",
+          "tier2"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_meadow_pie",
+    "name": "Sunleaf Meadow Galette",
+    "wiki": {
+      "wikiDescription": "Tier 1 flaky herb galette granting +10% Move Speed and +15% Gold Find for 30m.",
+      "lore": "Traders along the Solspire road swear by a warm slice before sunrise.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "meal",
+        "tier1"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "meadow_pie",
+      "kind": "meal",
+      "tier": 1,
+      "name": "Sunleaf Meadow Galette",
+      "durationMs": 1800000,
+      "summary": "+10% Move Speed & +15% Gold Find for 30m.",
+      "ingredients": {
+        "herb_t1": 3
+      },
+      "mods": {
+        "moveSpeedPct": 0.1,
+        "goldFindPct": 0.15
+      },
+      "wiki": {
+        "wikiDescription": "Tier 1 flaky herb galette granting +10% Move Speed and +15% Gold Find for 30m.",
+        "lore": "Traders along the Solspire road swear by a warm slice before sunrise.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "meal",
+          "tier1"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_moonlit_feast",
+    "name": "Moonlit Hunter Feast",
+    "wiki": {
+      "wikiDescription": "Tier 3 savory hunter platter granting +12% Attack Power and +8% Crit Chance for 30m.",
+      "lore": "Shared around frontier wayshrines before night hunts.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "meal",
+        "tier3"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "moonlit_feast",
+      "kind": "meal",
+      "tier": 3,
+      "name": "Moonlit Hunter Feast",
+      "durationMs": 1800000,
+      "summary": "+12% Attack Power & +8% Crit Chance for 30m.",
+      "ingredients": {
+        "herb_t3": 3,
+        "raw_meat": 2
+      },
+      "mods": {
+        "atkPct": 0.12,
+        "critPct": 0.08
+      },
+      "wiki": {
+        "wikiDescription": "Tier 3 savory hunter platter granting +12% Attack Power and +8% Crit Chance for 30m.",
+        "lore": "Shared around frontier wayshrines before night hunts.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "meal",
+          "tier3"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_scholar_broth",
+    "name": "Duskbloom Scholar Broth",
+    "wiki": {
+      "wikiDescription": "Tier 2 luminous broth granting +15% Combat XP and +8% Cooldown Reduction for 30m.",
+      "lore": "Steeped carefully so the shimmer never clouds the bowl.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "meal",
+        "tier2"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "scholar_broth",
+      "kind": "meal",
+      "tier": 2,
+      "name": "Duskbloom Scholar Broth",
+      "durationMs": 1800000,
+      "summary": "+15% Combat XP & +8% Cooldown Reduction for 30m.",
+      "ingredients": {
+        "herb_t2": 3
+      },
+      "mods": {
+        "xpBonusPct": 0.15,
+        "cdrPct": 0.08
+      },
+      "wiki": {
+        "wikiDescription": "Tier 2 luminous broth granting +15% Combat XP and +8% Cooldown Reduction for 30m.",
+        "lore": "Steeped carefully so the shimmer never clouds the bowl.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "meal",
+          "tier2"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_starfall_feast",
+    "name": "Starfall Apex Feast",
+    "wiki": {
+      "wikiDescription": "Tier 4 apex raid feast granting +15% Attack, +10% Crit, and +10% CDR for 30m.",
+      "lore": "A radiant cut glazed in Astralroot reduction.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "meal",
+        "tier4"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "starfall_feast",
+      "kind": "meal",
+      "tier": 4,
+      "name": "Starfall Apex Feast",
+      "durationMs": 1800000,
+      "summary": "+15% Attack Power, +10% Crit Chance & +10% CDR for 30m.",
+      "ingredients": {
+        "herb_t4": 4,
+        "raw_meat": 2
+      },
+      "mods": {
+        "atkPct": 0.15,
+        "critPct": 0.1,
+        "cdrPct": 0.1
+      },
+      "wiki": {
+        "wikiDescription": "Tier 4 apex raid feast granting +15% Attack, +10% Crit, and +10% CDR for 30m.",
+        "lore": "A radiant cut glazed in Astralroot reduction.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "meal",
+          "tier4"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_trail_skewer",
+    "name": "Duskbloom Trail Skewer",
+    "wiki": {
+      "wikiDescription": "Tier 2 seasoned skewers granting +10% Attack Power and +6% Crit Chance for 30m.",
+      "lore": "Spiced sharply enough to wake drowsy sentries before boss doors.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "meal",
+        "tier2"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "trail_skewer",
+      "kind": "meal",
+      "tier": 2,
+      "name": "Duskbloom Trail Skewer",
+      "durationMs": 1800000,
+      "summary": "+10% Attack Power & +6% Crit Chance for 30m.",
+      "ingredients": {
+        "herb_t2": 2,
+        "raw_meat": 1
+      },
+      "mods": {
+        "atkPct": 0.1,
+        "critPct": 0.06
+      },
+      "wiki": {
+        "wikiDescription": "Tier 2 seasoned skewers granting +10% Attack Power and +6% Crit Chance for 30m.",
+        "lore": "Spiced sharply enough to wake drowsy sentries before boss doors.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "meal",
+          "tier2"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_treat_amber_beetle",
+    "name": "Herb-Glazed Crisp",
+    "wiki": {
+      "wikiDescription": "Crunchy herb-glazed campfire snack favored by scale-kin.",
+      "lore": "Crackles over a wayshrine flame with a warm snap.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "pet-treat"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "treat_amber_beetle",
+      "kind": "treat",
+      "tier": 1,
+      "name": "Herb-Glazed Crisp",
+      "durationMs": 0,
+      "favoriteSpeciesId": "lizard",
+      "summary": "+30m Satiety + +45 Bond XP for Lizard companions (+25 XP for others).",
+      "ingredients": {
+        "herb_t1": 1,
+        "raw_meat": 1
+      },
+      "wiki": {
+        "wikiDescription": "Crunchy herb-glazed campfire snack favored by scale-kin.",
+        "lore": "Crackles over a wayshrine flame with a warm snap.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "pet-treat"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_treat_charred_marrow",
+    "name": "Charred Marrow Bone",
+    "wiki": {
+      "wikiDescription": "Savory smoked marrow treat prized above all else by loyal hounds.",
+      "lore": "One whiff pulls any sleeping hound straight to its feet.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "pet-treat"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "treat_charred_marrow",
+      "kind": "treat",
+      "tier": 1,
+      "name": "Charred Marrow Bone",
+      "durationMs": 0,
+      "favoriteSpeciesId": "dog",
+      "summary": "+30m Satiety + +45 Bond XP for Dog companions (+25 XP for others).",
+      "ingredients": {
+        "herb_t1": 1,
+        "raw_meat": 1
+      },
+      "wiki": {
+        "wikiDescription": "Savory smoked marrow treat prized above all else by loyal hounds.",
+        "lore": "One whiff pulls any sleeping hound straight to its feet.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "pet-treat"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_treat_lavender_puff",
+    "name": "Sunleaf Cloud Puff",
+    "wiki": {
+      "wikiDescription": "Fluffy sweet morsel adored by round little puff companions.",
+      "lore": "Leaves a faint green tuft of sugar around tiny whiskers.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "pet-treat"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "treat_lavender_puff",
+      "kind": "treat",
+      "tier": 1,
+      "name": "Sunleaf Cloud Puff",
+      "durationMs": 0,
+      "favoriteSpeciesId": "puff_ball",
+      "summary": "+30m Satiety + +45 Bond XP for Puff Ball companions (+25 XP for others).",
+      "ingredients": {
+        "herb_t1": 2
+      },
+      "wiki": {
+        "wikiDescription": "Fluffy sweet morsel adored by round little puff companions.",
+        "lore": "Leaves a faint green tuft of sugar around tiny whiskers.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "pet-treat"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_treat_mint_broth",
+    "name": "Sunleaf Mint Broth",
+    "wiki": {
+      "wikiDescription": "Fragrant warm broth whisked from sunleaf herbs.",
+      "lore": "Earned the slow blink of approval from Glaris alleyway mousers.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "pet-treat"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "treat_mint_broth",
+      "kind": "treat",
+      "tier": 1,
+      "name": "Sunleaf Mint Broth",
+      "durationMs": 0,
+      "favoriteSpeciesId": "cat",
+      "summary": "+30m Satiety + +45 Bond XP for Cat companions (+25 XP for others).",
+      "ingredients": {
+        "herb_t1": 2
+      },
+      "wiki": {
+        "wikiDescription": "Fragrant warm broth whisked from sunleaf herbs.",
+        "lore": "Earned the slow blink of approval from Glaris alleyway mousers.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "pet-treat"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_treat_sunberry_seed",
+    "name": "Gilded Herb Seedcake",
+    "wiki": {
+      "wikiDescription": "Crisp pressed seed-and-herb cake favorite of winged scouts.",
+      "lore": "Crumbled neatly onto gloves between cavern flights.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "pet-treat"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "treat_sunberry_seed",
+      "kind": "treat",
+      "tier": 1,
+      "name": "Gilded Herb Seedcake",
+      "durationMs": 0,
+      "favoriteSpeciesId": "bird",
+      "summary": "+30m Satiety + +45 Bond XP for Bird companions (+25 XP for others).",
+      "ingredients": {
+        "herb_t1": 2
+      },
+      "wiki": {
+        "wikiDescription": "Crisp pressed seed-and-herb cake favorite of winged scouts.",
+        "lore": "Crumbled neatly onto gloves between cavern flights.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "pet-treat"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
+  },
+  {
+    "kind": "item",
+    "id": "recipe_vital_elixir",
+    "name": "Sunleaf Renewal Elixir",
+    "wiki": {
+      "wikiDescription": "Tier 1 botanical draught restoring % Max HP continuously and triggering emergency auto-sips.",
+      "lore": "Keep one corked inside your belt pouch for tight solo boss phases.",
+      "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+      "tags": [
+        "cooking",
+        "elixir",
+        "tier1"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "vital_elixir",
+      "kind": "elixir",
+      "tier": 1,
+      "name": "Sunleaf Renewal Elixir",
+      "durationMs": 600000,
+      "summary": "+8% Max HP & +1.5% Max HP/s Regen (min 12) for 10m. Auto-sips below 30% HP.",
+      "ingredients": {
+        "herb_t1": 3
+      },
+      "mods": {
+        "maxHpPct": 0.08,
+        "hpRegenPctPerSec": 0.015,
+        "hpRegenMinPerSec": 12
+      },
+      "wiki": {
+        "wikiDescription": "Tier 1 botanical draught restoring % Max HP continuously and triggering emergency auto-sips.",
+        "lore": "Keep one corked inside your belt pouch for tight solo boss phases.",
+        "acquisitionSource": "Cooked at any City Brazier or Field Wayshrine from tiered Herbs & Raw Meat.",
+        "tags": [
+          "cooking",
+          "elixir",
+          "tier1"
+        ]
+      },
+      "category": "consumable",
+      "maxStack": 99
+    }
   }
 ]
