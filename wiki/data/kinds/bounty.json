@@ -1,6 +1,105 @@
 [
   {
     "kind": "bounty",
+    "id": "bounty_daily_ascended_clear",
+    "name": "Ascended Trial",
+    "wiki": {
+      "wikiDescription": "Clear 1 Tier 5 or Ascended Rift.",
+      "lore": "The Lumen Gate Wardens post a standing purse for Ascended clears.",
+      "acquisitionSource": "Daily Bounty Board (Lv 100+).",
+      "tags": [
+        "ascended",
+        "bounty",
+        "clear_rift_tier",
+        "daily",
+        "endgame"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "bountyId": "bounty_daily_ascended_clear",
+      "cadence": "daily",
+      "title": "Ascended Trial",
+      "minLevel": 100,
+      "objective": {
+        "kind": "clear_rift_tier",
+        "count": 1,
+        "minTier": 5
+      },
+      "reward": {
+        "gold": 4224,
+        "upgradeDust": 286,
+        "xp": 8899,
+        "materials": {
+          "5": 6
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Clear 1 Tier 5 or Ascended Rift.",
+        "lore": "The Lumen Gate Wardens post a standing purse for Ascended clears.",
+        "acquisitionSource": "Daily Bounty Board (Lv 100+).",
+        "tags": [
+          "bounty",
+          "daily",
+          "clear_rift_tier",
+          "ascended",
+          "endgame"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "bounty",
+    "id": "bounty_daily_ascended_elites",
+    "name": "Ascended Vanguard",
+    "wiki": {
+      "wikiDescription": "Defeat 6 elites in any Rift.",
+      "lore": "Vanguard pay doubles when the Opacian stirs.",
+      "acquisitionSource": "Daily Bounty Board (Lv 100+).",
+      "tags": [
+        "ascended",
+        "bounty",
+        "daily",
+        "defeat_elite",
+        "elite",
+        "endgame"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "bountyId": "bounty_daily_ascended_elites",
+      "cadence": "daily",
+      "title": "Ascended Vanguard",
+      "minLevel": 100,
+      "objective": {
+        "kind": "defeat_elite",
+        "count": 6
+      },
+      "reward": {
+        "gold": 3840,
+        "upgradeDust": 260,
+        "xp": 8090,
+        "materials": {
+          "5": 6
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Defeat 6 elites in any Rift.",
+        "lore": "Vanguard pay doubles when the Opacian stirs.",
+        "acquisitionSource": "Daily Bounty Board (Lv 100+).",
+        "tags": [
+          "bounty",
+          "daily",
+          "defeat_elite",
+          "ascended",
+          "elite",
+          "endgame"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "bounty",
     "id": "bounty_daily_causeway_cull",
     "name": "Aqueduct Cleanup",
     "wiki": {
@@ -538,6 +637,573 @@
           "defeat_elite",
           "emberroot_hollows",
           "elite"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "bounty",
+    "id": "bounty_daily_endgame_elite_emberroot_hollows",
+    "name": "Hollow Elite Hunt",
+    "wiki": {
+      "wikiDescription": "Defeat 3 elites in emberroot hollows.",
+      "lore": "Elites in the deeper galleries pay the best chits on the board.",
+      "acquisitionSource": "Daily Bounty Board (Lv 31+).",
+      "tags": [
+        "bounty",
+        "daily",
+        "defeat_elite",
+        "delve",
+        "elite",
+        "emberroot_hollows",
+        "endgame"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "bountyId": "bounty_daily_endgame_elite_emberroot_hollows",
+      "cadence": "daily",
+      "title": "Hollow Elite Hunt",
+      "minLevel": 31,
+      "objective": {
+        "kind": "defeat_elite",
+        "count": 3,
+        "zoneId": "emberroot_hollows"
+      },
+      "reward": {
+        "gold": 949,
+        "upgradeDust": 66,
+        "xp": 1799,
+        "materials": {
+          "2": 4
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Defeat 3 elites in emberroot hollows.",
+        "lore": "Elites in the deeper galleries pay the best chits on the board.",
+        "acquisitionSource": "Daily Bounty Board (Lv 31+).",
+        "tags": [
+          "bounty",
+          "daily",
+          "defeat_elite",
+          "delve",
+          "emberroot_hollows",
+          "elite",
+          "endgame"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "bounty",
+    "id": "bounty_daily_endgame_elite_shattered_lumenworks",
+    "name": "Lumenworks Elite Hunt",
+    "wiki": {
+      "wikiDescription": "Defeat 3 elites in shattered lumenworks.",
+      "lore": "Elites in the deeper galleries pay the best chits on the board.",
+      "acquisitionSource": "Daily Bounty Board (Lv 51+).",
+      "tags": [
+        "bounty",
+        "daily",
+        "defeat_elite",
+        "delve",
+        "elite",
+        "endgame",
+        "shattered_lumenworks"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "bountyId": "bounty_daily_endgame_elite_shattered_lumenworks",
+      "cadence": "daily",
+      "title": "Lumenworks Elite Hunt",
+      "minLevel": 51,
+      "objective": {
+        "kind": "defeat_elite",
+        "count": 3,
+        "zoneId": "shattered_lumenworks"
+      },
+      "reward": {
+        "gold": 1453,
+        "upgradeDust": 100,
+        "xp": 2919,
+        "materials": {
+          "3": 4
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Defeat 3 elites in shattered lumenworks.",
+        "lore": "Elites in the deeper galleries pay the best chits on the board.",
+        "acquisitionSource": "Daily Bounty Board (Lv 51+).",
+        "tags": [
+          "bounty",
+          "daily",
+          "defeat_elite",
+          "delve",
+          "shattered_lumenworks",
+          "elite",
+          "endgame"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "bounty",
+    "id": "bounty_daily_endgame_elite_sunken_causeway",
+    "name": "Causeway Elite Hunt",
+    "wiki": {
+      "wikiDescription": "Defeat 3 elites in sunken causeway.",
+      "lore": "Elites in the deeper galleries pay the best chits on the board.",
+      "acquisitionSource": "Daily Bounty Board (Lv 21+).",
+      "tags": [
+        "bounty",
+        "daily",
+        "defeat_elite",
+        "delve",
+        "elite",
+        "endgame",
+        "sunken_causeway"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "bountyId": "bounty_daily_endgame_elite_sunken_causeway",
+      "cadence": "daily",
+      "title": "Causeway Elite Hunt",
+      "minLevel": 21,
+      "objective": {
+        "kind": "defeat_elite",
+        "count": 3,
+        "zoneId": "sunken_causeway"
+      },
+      "reward": {
+        "gold": 697,
+        "upgradeDust": 49,
+        "xp": 1239,
+        "materials": {
+          "1": 3
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Defeat 3 elites in sunken causeway.",
+        "lore": "Elites in the deeper galleries pay the best chits on the board.",
+        "acquisitionSource": "Daily Bounty Board (Lv 21+).",
+        "tags": [
+          "bounty",
+          "daily",
+          "defeat_elite",
+          "delve",
+          "sunken_causeway",
+          "elite",
+          "endgame"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "bounty",
+    "id": "bounty_daily_field_emberroot_thicket",
+    "name": "Cinderwood Sweep",
+    "wiki": {
+      "wikiDescription": "Defeat 14 enemies in emberroot thicket.",
+      "lore": "Field wardens post contracts wherever the roads thin out.",
+      "acquisitionSource": "Daily Bounty Board (Lv 31+).",
+      "tags": [
+        "bounty",
+        "daily",
+        "emberroot_thicket",
+        "endgame",
+        "field",
+        "kill_enemies"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "bountyId": "bounty_daily_field_emberroot_thicket",
+      "cadence": "daily",
+      "title": "Cinderwood Sweep",
+      "minLevel": 31,
+      "objective": {
+        "kind": "kill_enemies",
+        "count": 14,
+        "zoneId": "emberroot_hollows"
+      },
+      "reward": {
+        "gold": 678,
+        "upgradeDust": 47,
+        "xp": 1285,
+        "materials": {
+          "2": 4
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Defeat 14 enemies in emberroot thicket.",
+        "lore": "Field wardens post contracts wherever the roads thin out.",
+        "acquisitionSource": "Daily Bounty Board (Lv 31+).",
+        "tags": [
+          "bounty",
+          "daily",
+          "kill_enemies",
+          "field",
+          "emberroot_thicket",
+          "endgame"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "bounty",
+    "id": "bounty_daily_field_frostveil_tundra",
+    "name": "Tundra Thaw",
+    "wiki": {
+      "wikiDescription": "Defeat 14 enemies in frostveil tundra.",
+      "lore": "Field wardens post contracts wherever the roads thin out.",
+      "acquisitionSource": "Daily Bounty Board (Lv 61+).",
+      "tags": [
+        "bounty",
+        "daily",
+        "endgame",
+        "field",
+        "frostveil_tundra",
+        "kill_enemies"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "bountyId": "bounty_daily_field_frostveil_tundra",
+      "cadence": "daily",
+      "title": "Tundra Thaw",
+      "minLevel": 61,
+      "objective": {
+        "kind": "kill_enemies",
+        "count": 14,
+        "zoneId": "prism_vaults"
+      },
+      "reward": {
+        "gold": 1218,
+        "upgradeDust": 83,
+        "xp": 2485,
+        "materials": {
+          "3": 5
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Defeat 14 enemies in frostveil tundra.",
+        "lore": "Field wardens post contracts wherever the roads thin out.",
+        "acquisitionSource": "Daily Bounty Board (Lv 61+).",
+        "tags": [
+          "bounty",
+          "daily",
+          "kill_enemies",
+          "field",
+          "frostveil_tundra",
+          "endgame"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "bounty",
+    "id": "bounty_daily_field_gilded_saltflats",
+    "name": "Saltflat Watch",
+    "wiki": {
+      "wikiDescription": "Defeat 14 enemies in gilded saltflats.",
+      "lore": "Field wardens post contracts wherever the roads thin out.",
+      "acquisitionSource": "Daily Bounty Board (Lv 51+).",
+      "tags": [
+        "bounty",
+        "daily",
+        "endgame",
+        "field",
+        "gilded_saltflats",
+        "kill_enemies"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "bountyId": "bounty_daily_field_gilded_saltflats",
+      "cadence": "daily",
+      "title": "Saltflat Watch",
+      "minLevel": 51,
+      "objective": {
+        "kind": "kill_enemies",
+        "count": 14,
+        "zoneId": "dawnlit_sanctum"
+      },
+      "reward": {
+        "gold": 1038,
+        "upgradeDust": 71,
+        "xp": 2085,
+        "materials": {
+          "3": 4
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Defeat 14 enemies in gilded saltflats.",
+        "lore": "Field wardens post contracts wherever the roads thin out.",
+        "acquisitionSource": "Daily Bounty Board (Lv 51+).",
+        "tags": [
+          "bounty",
+          "daily",
+          "kill_enemies",
+          "field",
+          "gilded_saltflats",
+          "endgame"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "bounty",
+    "id": "bounty_daily_field_shattered_azria",
+    "name": "Skybridge Purge",
+    "wiki": {
+      "wikiDescription": "Defeat 14 enemies in shattered azria.",
+      "lore": "Field wardens post contracts wherever the roads thin out.",
+      "acquisitionSource": "Daily Bounty Board (Lv 108+).",
+      "tags": [
+        "bounty",
+        "daily",
+        "endgame",
+        "field",
+        "kill_enemies",
+        "shattered_azria"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "bountyId": "bounty_daily_field_shattered_azria",
+      "cadence": "daily",
+      "title": "Skybridge Purge",
+      "minLevel": 108,
+      "objective": {
+        "kind": "kill_enemies",
+        "count": 14,
+        "zoneId": "prism_vaults"
+      },
+      "reward": {
+        "gold": 2064,
+        "upgradeDust": 140,
+        "xp": 4365,
+        "materials": {
+          "5": 6
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Defeat 14 enemies in shattered azria.",
+        "lore": "Field wardens post contracts wherever the roads thin out.",
+        "acquisitionSource": "Daily Bounty Board (Lv 108+).",
+        "tags": [
+          "bounty",
+          "daily",
+          "kill_enemies",
+          "field",
+          "shattered_azria",
+          "endgame"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "bounty",
+    "id": "bounty_daily_field_starfall_spire",
+    "name": "Spire Conduit Cull",
+    "wiki": {
+      "wikiDescription": "Defeat 14 enemies in starfall spire.",
+      "lore": "Field wardens post contracts wherever the roads thin out.",
+      "acquisitionSource": "Daily Bounty Board (Lv 104+).",
+      "tags": [
+        "bounty",
+        "daily",
+        "endgame",
+        "field",
+        "kill_enemies",
+        "starfall_spire"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "bountyId": "bounty_daily_field_starfall_spire",
+      "cadence": "daily",
+      "title": "Spire Conduit Cull",
+      "minLevel": 104,
+      "objective": {
+        "kind": "kill_enemies",
+        "count": 14,
+        "zoneId": "shattered_lumenworks"
+      },
+      "reward": {
+        "gold": 1992,
+        "upgradeDust": 135,
+        "xp": 4205,
+        "materials": {
+          "5": 6
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Defeat 14 enemies in starfall spire.",
+        "lore": "Field wardens post contracts wherever the roads thin out.",
+        "acquisitionSource": "Daily Bounty Board (Lv 104+).",
+        "tags": [
+          "bounty",
+          "daily",
+          "kill_enemies",
+          "field",
+          "starfall_spire",
+          "endgame"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "bounty",
+    "id": "bounty_daily_field_sunken_marshlands",
+    "name": "Marsh Patrol",
+    "wiki": {
+      "wikiDescription": "Defeat 14 enemies in sunken marshlands.",
+      "lore": "Field wardens post contracts wherever the roads thin out.",
+      "acquisitionSource": "Daily Bounty Board (Lv 21+).",
+      "tags": [
+        "bounty",
+        "daily",
+        "endgame",
+        "field",
+        "kill_enemies",
+        "sunken_marshlands"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "bountyId": "bounty_daily_field_sunken_marshlands",
+      "cadence": "daily",
+      "title": "Marsh Patrol",
+      "minLevel": 21,
+      "objective": {
+        "kind": "kill_enemies",
+        "count": 14,
+        "zoneId": "sunken_causeway"
+      },
+      "reward": {
+        "gold": 498,
+        "upgradeDust": 35,
+        "xp": 885,
+        "materials": {
+          "1": 3
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Defeat 14 enemies in sunken marshlands.",
+        "lore": "Field wardens post contracts wherever the roads thin out.",
+        "acquisitionSource": "Daily Bounty Board (Lv 21+).",
+        "tags": [
+          "bounty",
+          "daily",
+          "kill_enemies",
+          "field",
+          "sunken_marshlands",
+          "endgame"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "bounty",
+    "id": "bounty_daily_field_umbral_riftwood",
+    "name": "Riftwood Dusk Cull",
+    "wiki": {
+      "wikiDescription": "Defeat 14 enemies in umbral riftwood.",
+      "lore": "Field wardens post contracts wherever the roads thin out.",
+      "acquisitionSource": "Daily Bounty Board (Lv 100+).",
+      "tags": [
+        "bounty",
+        "daily",
+        "endgame",
+        "field",
+        "kill_enemies",
+        "umbral_riftwood"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "bountyId": "bounty_daily_field_umbral_riftwood",
+      "cadence": "daily",
+      "title": "Riftwood Dusk Cull",
+      "minLevel": 100,
+      "objective": {
+        "kind": "kill_enemies",
+        "count": 14,
+        "zoneId": "ironspire_vaults"
+      },
+      "reward": {
+        "gold": 1920,
+        "upgradeDust": 130,
+        "xp": 4045,
+        "materials": {
+          "5": 6
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Defeat 14 enemies in umbral riftwood.",
+        "lore": "Field wardens post contracts wherever the roads thin out.",
+        "acquisitionSource": "Daily Bounty Board (Lv 100+).",
+        "tags": [
+          "bounty",
+          "daily",
+          "kill_enemies",
+          "field",
+          "umbral_riftwood",
+          "endgame"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "bounty",
+    "id": "bounty_daily_field_windcarved_steppe",
+    "name": "Steppe Riders",
+    "wiki": {
+      "wikiDescription": "Defeat 14 enemies in windcarved steppe.",
+      "lore": "Field wardens post contracts wherever the roads thin out.",
+      "acquisitionSource": "Daily Bounty Board (Lv 41+).",
+      "tags": [
+        "bounty",
+        "daily",
+        "endgame",
+        "field",
+        "kill_enemies",
+        "windcarved_steppe"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "bountyId": "bounty_daily_field_windcarved_steppe",
+      "cadence": "daily",
+      "title": "Steppe Riders",
+      "minLevel": 41,
+      "objective": {
+        "kind": "kill_enemies",
+        "count": 14,
+        "zoneId": "galehollow_canopy"
+      },
+      "reward": {
+        "gold": 858,
+        "upgradeDust": 59,
+        "xp": 1685,
+        "materials": {
+          "2": 4
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Defeat 14 enemies in windcarved steppe.",
+        "lore": "Field wardens post contracts wherever the roads thin out.",
+        "acquisitionSource": "Daily Bounty Board (Lv 41+).",
+        "tags": [
+          "bounty",
+          "daily",
+          "kill_enemies",
+          "field",
+          "windcarved_steppe",
+          "endgame"
         ]
       }
     }
@@ -1093,7 +1759,7 @@
     "name": "Refined Dust",
     "wiki": {
       "wikiDescription": "Salvage 2 Uncommon or higher items at the Forge.",
-      "lore": "Uncommon cores yield purer rune dust for affix re-forging.",
+      "lore": "Uncommon cores yield purer Lumen Dust for affix re-forging.",
       "acquisitionSource": "Daily Bounty Board (Lv 6+).",
       "tags": [
         "bounty",
@@ -1124,7 +1790,7 @@
       },
       "wiki": {
         "wikiDescription": "Salvage 2 Uncommon or higher items at the Forge.",
-        "lore": "Uncommon cores yield purer rune dust for affix re-forging.",
+        "lore": "Uncommon cores yield purer Lumen Dust for affix re-forging.",
         "acquisitionSource": "Daily Bounty Board (Lv 6+).",
         "tags": [
           "bounty",
@@ -1236,581 +1902,212 @@
   },
   {
     "kind": "bounty",
-    "id": "bounty_weekly_causeway_tier3",
-    "name": "Tidewall Bastion",
+    "id": "bounty_weekly_notorious_frostveil_tundra",
+    "name": "Notorious Hunt: frostveil tundra",
     "wiki": {
-      "wikiDescription": "Clear Sunken Causeway 3 times at Rift Tier 3 or higher.",
-      "lore": "High-tier aqueduct sweeps protect Solstice’s lower cisterns.",
-      "acquisitionSource": "Weekly Bounty Board (Lv 6+; guarantees Rare zone set piece).",
+      "wikiDescription": "Defeat the Notorious Monster stalking frostveil tundra this week.",
+      "lore": "Notorious beasts return on long timers; the board pays a weekly premium.",
+      "acquisitionSource": "Weekly Notorious Hunt (Lv 61+).",
       "tags": [
         "bounty",
-        "clear_rift_tier",
-        "guaranteed_set_piece",
-        "sunken_causeway",
-        "tier_3",
+        "daily",
+        "defeat_elite",
+        "endgame",
+        "frostveil_tundra",
+        "notorious",
         "weekly"
       ]
     },
     "resolvedLinks": [],
     "data": {
-      "bountyId": "bounty_weekly_causeway_tier3",
+      "bountyId": "bounty_weekly_notorious_frostveil_tundra",
       "cadence": "weekly",
-      "title": "Tidewall Bastion",
-      "minLevel": 6,
+      "title": "Notorious Hunt: frostveil tundra",
+      "minLevel": 61,
       "objective": {
-        "kind": "clear_rift_tier",
-        "count": 3,
-        "minTier": 3,
+        "kind": "defeat_elite",
+        "count": 1,
+        "zoneId": "prism_vaults"
+      },
+      "reward": {
+        "gold": 4872,
+        "upgradeDust": 333,
+        "xp": 9940,
+        "materials": {
+          "3": 5
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Defeat the Notorious Monster stalking frostveil tundra this week.",
+        "lore": "Notorious beasts return on long timers; the board pays a weekly premium.",
+        "acquisitionSource": "Weekly Notorious Hunt (Lv 61+).",
+        "tags": [
+          "bounty",
+          "daily",
+          "defeat_elite",
+          "notorious",
+          "frostveil_tundra",
+          "endgame",
+          "weekly"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "bounty",
+    "id": "bounty_weekly_notorious_shattered_azria",
+    "name": "Notorious Hunt: shattered azria",
+    "wiki": {
+      "wikiDescription": "Defeat the Notorious Monster stalking shattered azria this week.",
+      "lore": "Notorious beasts return on long timers; the board pays a weekly premium.",
+      "acquisitionSource": "Weekly Notorious Hunt (Lv 100+).",
+      "tags": [
+        "bounty",
+        "daily",
+        "defeat_elite",
+        "endgame",
+        "notorious",
+        "shattered_azria",
+        "weekly"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "bountyId": "bounty_weekly_notorious_shattered_azria",
+      "cadence": "weekly",
+      "title": "Notorious Hunt: shattered azria",
+      "minLevel": 100,
+      "objective": {
+        "kind": "defeat_elite",
+        "count": 1,
+        "zoneId": "prism_vaults"
+      },
+      "reward": {
+        "gold": 7680,
+        "upgradeDust": 520,
+        "xp": 16180,
+        "materials": {
+          "5": 6
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Defeat the Notorious Monster stalking shattered azria this week.",
+        "lore": "Notorious beasts return on long timers; the board pays a weekly premium.",
+        "acquisitionSource": "Weekly Notorious Hunt (Lv 100+).",
+        "tags": [
+          "bounty",
+          "daily",
+          "defeat_elite",
+          "notorious",
+          "shattered_azria",
+          "endgame",
+          "weekly"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "bounty",
+    "id": "bounty_weekly_notorious_sunken_marshlands",
+    "name": "Notorious Hunt: sunken marshlands",
+    "wiki": {
+      "wikiDescription": "Defeat the Notorious Monster stalking sunken marshlands this week.",
+      "lore": "Notorious beasts return on long timers; the board pays a weekly premium.",
+      "acquisitionSource": "Weekly Notorious Hunt (Lv 21+).",
+      "tags": [
+        "bounty",
+        "daily",
+        "defeat_elite",
+        "endgame",
+        "notorious",
+        "sunken_marshlands",
+        "weekly"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "bountyId": "bounty_weekly_notorious_sunken_marshlands",
+      "cadence": "weekly",
+      "title": "Notorious Hunt: sunken marshlands",
+      "minLevel": 21,
+      "objective": {
+        "kind": "defeat_elite",
+        "count": 1,
         "zoneId": "sunken_causeway"
       },
       "reward": {
-        "gold": 880,
-        "upgradeDust": 95,
-        "xp": 1100,
+        "gold": 1992,
+        "upgradeDust": 141,
+        "xp": 3540,
         "materials": {
-          "2": 8,
-          "3": 4
-        },
-        "guaranteedRareSetPiece": true
+          "1": 3
+        }
       },
       "wiki": {
-        "wikiDescription": "Clear Sunken Causeway 3 times at Rift Tier 3 or higher.",
-        "lore": "High-tier aqueduct sweeps protect Solstice’s lower cisterns.",
-        "acquisitionSource": "Weekly Bounty Board (Lv 6+; guarantees Rare zone set piece).",
+        "wikiDescription": "Defeat the Notorious Monster stalking sunken marshlands this week.",
+        "lore": "Notorious beasts return on long timers; the board pays a weekly premium.",
+        "acquisitionSource": "Weekly Notorious Hunt (Lv 21+).",
         "tags": [
           "bounty",
-          "weekly",
-          "clear_rift_tier",
-          "guaranteed_set_piece",
-          "sunken_causeway",
-          "tier_3"
+          "daily",
+          "defeat_elite",
+          "notorious",
+          "sunken_marshlands",
+          "endgame",
+          "weekly"
         ]
       }
     }
   },
   {
     "kind": "bounty",
-    "id": "bounty_weekly_elite_bounty",
-    "name": "Affixed Menace",
+    "id": "bounty_weekly_notorious_windcarved_steppe",
+    "name": "Notorious Hunt: windcarved steppe",
     "wiki": {
-      "wikiDescription": "Defeat 6 Elite guardians across any Rift delves.",
-      "lore": "Taking down half a dozen champions earns priority armory salvage.",
-      "acquisitionSource": "Weekly Bounty Board (Lv 3+; guarantees Rare zone set piece).",
+      "wikiDescription": "Defeat the Notorious Monster stalking windcarved steppe this week.",
+      "lore": "Notorious beasts return on long timers; the board pays a weekly premium.",
+      "acquisitionSource": "Weekly Notorious Hunt (Lv 41+).",
       "tags": [
         "bounty",
-        "combat",
+        "daily",
         "defeat_elite",
-        "elite",
-        "guaranteed_set_piece",
-        "weekly"
+        "endgame",
+        "notorious",
+        "weekly",
+        "windcarved_steppe"
       ]
     },
     "resolvedLinks": [],
     "data": {
-      "bountyId": "bounty_weekly_elite_bounty",
+      "bountyId": "bounty_weekly_notorious_windcarved_steppe",
       "cadence": "weekly",
-      "title": "Affixed Menace",
-      "minLevel": 3,
+      "title": "Notorious Hunt: windcarved steppe",
+      "minLevel": 41,
       "objective": {
         "kind": "defeat_elite",
-        "count": 6
+        "count": 1,
+        "zoneId": "galehollow_canopy"
       },
       "reward": {
-        "gold": 700,
-        "upgradeDust": 75,
-        "xp": 880,
+        "gold": 3432,
+        "upgradeDust": 237,
+        "xp": 6740,
         "materials": {
-          "2": 6
-        },
-        "guaranteedRareSetPiece": true
+          "2": 4
+        }
       },
       "wiki": {
-        "wikiDescription": "Defeat 6 Elite guardians across any Rift delves.",
-        "lore": "Taking down half a dozen champions earns priority armory salvage.",
-        "acquisitionSource": "Weekly Bounty Board (Lv 3+; guarantees Rare zone set piece).",
+        "wikiDescription": "Defeat the Notorious Monster stalking windcarved steppe this week.",
+        "lore": "Notorious beasts return on long timers; the board pays a weekly premium.",
+        "acquisitionSource": "Weekly Notorious Hunt (Lv 41+).",
         "tags": [
           "bounty",
-          "weekly",
+          "daily",
           "defeat_elite",
-          "guaranteed_set_piece",
-          "combat",
-          "elite"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "bounty",
-    "id": "bounty_weekly_emberroot_tier3",
-    "name": "Heartwood Reckoning",
-    "wiki": {
-      "wikiDescription": "Clear Emberroot Hollows 3 times at Rift Tier 3 or higher.",
-      "lore": "Tier 3 ember fissures yield pristine heartwood alloys.",
-      "acquisitionSource": "Weekly Bounty Board (Lv 11+; guarantees Rare zone set piece).",
-      "tags": [
-        "bounty",
-        "clear_rift_tier",
-        "emberroot_hollows",
-        "guaranteed_set_piece",
-        "tier_3",
-        "weekly"
-      ]
-    },
-    "resolvedLinks": [],
-    "data": {
-      "bountyId": "bounty_weekly_emberroot_tier3",
-      "cadence": "weekly",
-      "title": "Heartwood Reckoning",
-      "minLevel": 11,
-      "objective": {
-        "kind": "clear_rift_tier",
-        "count": 3,
-        "minTier": 3,
-        "zoneId": "emberroot_hollows"
-      },
-      "reward": {
-        "gold": 1050,
-        "upgradeDust": 115,
-        "xp": 1350,
-        "materials": {
-          "3": 8,
-          "4": 3
-        },
-        "guaranteedRareSetPiece": true
-      },
-      "wiki": {
-        "wikiDescription": "Clear Emberroot Hollows 3 times at Rift Tier 3 or higher.",
-        "lore": "Tier 3 ember fissures yield pristine heartwood alloys.",
-        "acquisitionSource": "Weekly Bounty Board (Lv 11+; guarantees Rare zone set piece).",
-        "tags": [
-          "bounty",
-          "weekly",
-          "clear_rift_tier",
-          "guaranteed_set_piece",
-          "emberroot_hollows",
-          "tier_3"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "bounty",
-    "id": "bounty_weekly_forge_patron",
-    "name": "Hammer & Anvil",
-    "wiki": {
-      "wikiDescription": "Complete 4 gear upgrades to +2 or higher.",
-      "lore": "Master smiths sponsor delvers who invest steadily in tempered gear.",
-      "acquisitionSource": "Weekly Bounty Board (Lv 3+; guarantees Rare zone set piece).",
-      "tags": [
-        "bounty",
-        "forge",
-        "guaranteed_set_piece",
-        "upgrade",
-        "upgrade_gear",
-        "weekly"
-      ]
-    },
-    "resolvedLinks": [],
-    "data": {
-      "bountyId": "bounty_weekly_forge_patron",
-      "cadence": "weekly",
-      "title": "Hammer & Anvil",
-      "minLevel": 3,
-      "objective": {
-        "kind": "upgrade_gear",
-        "count": 4,
-        "minTargetLevel": 2
-      },
-      "reward": {
-        "gold": 600,
-        "upgradeDust": 85,
-        "xp": 750,
-        "materials": {
-          "2": 5
-        },
-        "guaranteedRareSetPiece": true
-      },
-      "wiki": {
-        "wikiDescription": "Complete 4 gear upgrades to +2 or higher.",
-        "lore": "Master smiths sponsor delvers who invest steadily in tempered gear.",
-        "acquisitionSource": "Weekly Bounty Board (Lv 3+; guarantees Rare zone set piece).",
-        "tags": [
-          "bounty",
-          "weekly",
-          "upgrade_gear",
-          "guaranteed_set_piece",
-          "forge",
-          "upgrade"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "bounty",
-    "id": "bounty_weekly_grand_cull",
-    "name": "Weekly Rift Purge",
-    "wiki": {
-      "wikiDescription": "Defeat 35 enemies across any Rift delves this week.",
-      "lore": "Sustained week-long pressure keeps every Rift corridor from spilling over.",
-      "acquisitionSource": "Weekly Bounty Board (Lv 1+; guarantees Rare zone set piece).",
-      "tags": [
-        "bounty",
-        "combat",
-        "guaranteed_set_piece",
-        "kill_enemies",
-        "universal",
-        "weekly"
-      ]
-    },
-    "resolvedLinks": [],
-    "data": {
-      "bountyId": "bounty_weekly_grand_cull",
-      "cadence": "weekly",
-      "title": "Weekly Rift Purge",
-      "minLevel": 1,
-      "objective": {
-        "kind": "kill_enemies",
-        "count": 35
-      },
-      "reward": {
-        "gold": 550,
-        "upgradeDust": 60,
-        "xp": 700,
-        "materials": {
-          "1": 6,
-          "2": 3
-        },
-        "guaranteedRareSetPiece": true
-      },
-      "wiki": {
-        "wikiDescription": "Defeat 35 enemies across any Rift delves this week.",
-        "lore": "Sustained week-long pressure keeps every Rift corridor from spilling over.",
-        "acquisitionSource": "Weekly Bounty Board (Lv 1+; guarantees Rare zone set piece).",
-        "tags": [
-          "bounty",
-          "weekly",
-          "kill_enemies",
-          "guaranteed_set_piece",
-          "combat",
-          "universal"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "bounty",
-    "id": "bounty_weekly_lumenworks_tier3",
-    "name": "Core Containment",
-    "wiki": {
-      "wikiDescription": "Clear Shattered Lumenworks 3 times at Rift Tier 3 or higher.",
-      "lore": "Only veteran squads hold the Sovereign vaults at Tier 3 and beyond.",
-      "acquisitionSource": "Weekly Bounty Board (Lv 16+; guarantees Rare zone set piece).",
-      "tags": [
-        "bounty",
-        "clear_rift_tier",
-        "guaranteed_set_piece",
-        "shattered_lumenworks",
-        "tier_3",
-        "weekly"
-      ]
-    },
-    "resolvedLinks": [],
-    "data": {
-      "bountyId": "bounty_weekly_lumenworks_tier3",
-      "cadence": "weekly",
-      "title": "Core Containment",
-      "minLevel": 16,
-      "objective": {
-        "kind": "clear_rift_tier",
-        "count": 3,
-        "minTier": 3,
-        "zoneId": "shattered_lumenworks"
-      },
-      "reward": {
-        "gold": 1300,
-        "upgradeDust": 140,
-        "xp": 1650,
-        "materials": {
-          "4": 8,
-          "5": 3
-        },
-        "guaranteedRareSetPiece": true
-      },
-      "wiki": {
-        "wikiDescription": "Clear Shattered Lumenworks 3 times at Rift Tier 3 or higher.",
-        "lore": "Only veteran squads hold the Sovereign vaults at Tier 3 and beyond.",
-        "acquisitionSource": "Weekly Bounty Board (Lv 16+; guarantees Rare zone set piece).",
-        "tags": [
-          "bounty",
-          "weekly",
-          "clear_rift_tier",
-          "guaranteed_set_piece",
-          "shattered_lumenworks",
-          "tier_3"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "bounty",
-    "id": "bounty_weekly_rift_conqueror",
-    "name": "Delve Endurance",
-    "wiki": {
-      "wikiDescription": "Clear 5 Rift delves at Tier 1 or higher this week.",
-      "lore": "Seasoned delvers earn quartermaster set requisitions through steady clears.",
-      "acquisitionSource": "Weekly Bounty Board (Lv 1+; guarantees Rare zone set piece).",
-      "tags": [
-        "bounty",
-        "clear_rift_tier",
-        "delve",
-        "guaranteed_set_piece",
-        "universal",
-        "weekly"
-      ]
-    },
-    "resolvedLinks": [],
-    "data": {
-      "bountyId": "bounty_weekly_rift_conqueror",
-      "cadence": "weekly",
-      "title": "Delve Endurance",
-      "minLevel": 1,
-      "objective": {
-        "kind": "clear_rift_tier",
-        "count": 5,
-        "minTier": 1
-      },
-      "reward": {
-        "gold": 650,
-        "upgradeDust": 70,
-        "xp": 820,
-        "materials": {
-          "1": 8,
-          "2": 4
-        },
-        "guaranteedRareSetPiece": true
-      },
-      "wiki": {
-        "wikiDescription": "Clear 5 Rift delves at Tier 1 or higher this week.",
-        "lore": "Seasoned delvers earn quartermaster set requisitions through steady clears.",
-        "acquisitionSource": "Weekly Bounty Board (Lv 1+; guarantees Rare zone set piece).",
-        "tags": [
-          "bounty",
-          "weekly",
-          "clear_rift_tier",
-          "guaranteed_set_piece",
-          "delve",
-          "universal"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "bounty",
-    "id": "bounty_weekly_salvage_quota",
-    "name": "Quartermaster Reclamation",
-    "wiki": {
-      "wikiDescription": "Salvage 15 items at the Forge this week.",
-      "lore": "Melting down surplus steel keeps Solstice’s war-forges stocked.",
-      "acquisitionSource": "Weekly Bounty Board (Lv 2+; guarantees Rare zone set piece).",
-      "tags": [
-        "bounty",
-        "forge",
-        "guaranteed_set_piece",
-        "salvage",
-        "salvage_items",
-        "weekly"
-      ]
-    },
-    "resolvedLinks": [],
-    "data": {
-      "bountyId": "bounty_weekly_salvage_quota",
-      "cadence": "weekly",
-      "title": "Quartermaster Reclamation",
-      "minLevel": 2,
-      "objective": {
-        "kind": "salvage_items",
-        "count": 15
-      },
-      "reward": {
-        "gold": 540,
-        "upgradeDust": 95,
-        "xp": 700,
-        "materials": {
-          "1": 8,
-          "2": 4
-        },
-        "guaranteedRareSetPiece": true
-      },
-      "wiki": {
-        "wikiDescription": "Salvage 15 items at the Forge this week.",
-        "lore": "Melting down surplus steel keeps Solstice’s war-forges stocked.",
-        "acquisitionSource": "Weekly Bounty Board (Lv 2+; guarantees Rare zone set piece).",
-        "tags": [
-          "bounty",
-          "weekly",
-          "salvage_items",
-          "guaranteed_set_piece",
-          "forge",
-          "salvage"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "bounty",
-    "id": "bounty_weekly_secret_seeker",
-    "name": "Hidden Vault Surveyor",
-    "wiki": {
-      "wikiDescription": "Uncover 6 hidden Secret Wall chambers this week.",
-      "lore": "Guild cartographers reward maps of every concealed alcove.",
-      "acquisitionSource": "Weekly Bounty Board (Lv 2+; guarantees Rare zone set piece).",
-      "tags": [
-        "bounty",
-        "exploration",
-        "find_secrets",
-        "guaranteed_set_piece",
-        "secrets",
-        "weekly"
-      ]
-    },
-    "resolvedLinks": [],
-    "data": {
-      "bountyId": "bounty_weekly_secret_seeker",
-      "cadence": "weekly",
-      "title": "Hidden Vault Surveyor",
-      "minLevel": 2,
-      "objective": {
-        "kind": "find_secrets",
-        "count": 6
-      },
-      "reward": {
-        "gold": 620,
-        "upgradeDust": 65,
-        "xp": 780,
-        "materials": {
-          "1": 6,
-          "2": 4
-        },
-        "guaranteedRareSetPiece": true
-      },
-      "wiki": {
-        "wikiDescription": "Uncover 6 hidden Secret Wall chambers this week.",
-        "lore": "Guild cartographers reward maps of every concealed alcove.",
-        "acquisitionSource": "Weekly Bounty Board (Lv 2+; guarantees Rare zone set piece).",
-        "tags": [
-          "bounty",
-          "weekly",
-          "find_secrets",
-          "guaranteed_set_piece",
-          "exploration",
-          "secrets"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "bounty",
-    "id": "bounty_weekly_trash_purge",
-    "name": "Weekly Trash Purge",
-    "wiki": {
-      "wikiDescription": "Defeat 300 trash enemies across any Rift delves this week.",
-      "lore": "Steady clearing of Rift vermin keeps supply lines open for every guild expedition.",
-      "acquisitionSource": "Weekly Bounty Board (Lv 1+; guarantees Rare zone set piece).",
-      "tags": [
-        "bounty",
-        "combat",
-        "guaranteed_set_piece",
-        "kill_enemies",
-        "trash",
-        "universal",
-        "weekly"
-      ]
-    },
-    "resolvedLinks": [],
-    "data": {
-      "bountyId": "bounty_weekly_trash_purge",
-      "cadence": "weekly",
-      "title": "Weekly Trash Purge",
-      "minLevel": 1,
-      "objective": {
-        "kind": "kill_enemies",
-        "count": 300,
-        "role": "trash"
-      },
-      "reward": {
-        "gold": 330,
-        "upgradeDust": 36,
-        "xp": 420,
-        "materials": {
-          "1": 4,
-          "2": 2
-        },
-        "guaranteedRareSetPiece": true
-      },
-      "wiki": {
-        "wikiDescription": "Defeat 300 trash enemies across any Rift delves this week.",
-        "lore": "Steady clearing of Rift vermin keeps supply lines open for every guild expedition.",
-        "acquisitionSource": "Weekly Bounty Board (Lv 1+; guarantees Rare zone set piece).",
-        "tags": [
-          "bounty",
-          "weekly",
-          "kill_enemies",
-          "guaranteed_set_piece",
-          "combat",
-          "trash",
-          "universal"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "bounty",
-    "id": "bounty_weekly_vault_raider",
-    "name": "Sealed Vault Breaker",
-    "wiki": {
-      "wikiDescription": "Unlock 3 Sealed Vaults using Lumen Keys.",
-      "lore": "Opening three vaults in a week unlocks an extra Rare set piece from the guild cache.",
-      "acquisitionSource": "Weekly Bounty Board (Lv 4+; guarantees Rare zone set piece).",
-      "tags": [
-        "bounty",
-        "exploration",
-        "guaranteed_set_piece",
-        "open_sealed_vault",
-        "vault",
-        "weekly"
-      ]
-    },
-    "resolvedLinks": [],
-    "data": {
-      "bountyId": "bounty_weekly_vault_raider",
-      "cadence": "weekly",
-      "title": "Sealed Vault Breaker",
-      "minLevel": 4,
-      "objective": {
-        "kind": "open_sealed_vault",
-        "count": 3
-      },
-      "reward": {
-        "gold": 780,
-        "upgradeDust": 80,
-        "xp": 940,
-        "materials": {
-          "2": 6,
-          "3": 2
-        },
-        "guaranteedRareSetPiece": true
-      },
-      "wiki": {
-        "wikiDescription": "Unlock 3 Sealed Vaults using Lumen Keys.",
-        "lore": "Opening three vaults in a week unlocks an extra Rare set piece from the guild cache.",
-        "acquisitionSource": "Weekly Bounty Board (Lv 4+; guarantees Rare zone set piece).",
-        "tags": [
-          "bounty",
-          "weekly",
-          "open_sealed_vault",
-          "guaranteed_set_piece",
-          "exploration",
-          "vault"
+          "notorious",
+          "windcarved_steppe",
+          "endgame",
+          "weekly"
         ]
       }
     }

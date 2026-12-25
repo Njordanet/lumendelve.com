@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Lumendelve Faceted Lumen Crystal Crest">
+  <defs>
+    <!-- Forged Gold Bevel Gradients -->
+    <linearGradient id="goldFrame" x1="12%" y1="8%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#FFF2B8" />
+      <stop offset="28%" stop-color="#F4C542" />
+      <stop offset="65%" stop-color="#CC9329" />
+      <stop offset="100%" stop-color="#9E7020" />
+    </linearGradient>
+    <linearGradient id="goldHighlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF3C7" />
+      <stop offset="45%" stop-color="#F4C542" />
+      <stop offset="100%" stop-color="#B07D22" />
+    </linearGradient>
+    <linearGradient id="goldCap" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9E7020" />
+      <stop offset="35%" stop-color="#F4C542" />
+      <stop offset="55%" stop-color="#FFF2B8" />
+      <stop offset="100%" stop-color="#9E7020" />
+    </linearGradient>
+
+    <!-- Midnight Indigo Inner Jewel Field -->
+    <radialGradient id="midnightField" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#1E3A63" />
+      <stop offset="48%" stop-color="#111C36" />
+      <stop offset="100%" stop-color="#0A0F1E" />
+    </radialGradient>
+
+    <!-- Crystal Glow & Facet Gradients -->
+    <radialGradient id="lumenAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.42" />
+      <stop offset="58%" stop-color="#38BDF8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="coreIce" x1="25%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#BAE6FD" />
+    </linearGradient>
+    <linearGradient id="facetTopLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0F9FF" />
+      <stop offset="100%" stop-color="#7DD3FC" />
+    </linearGradient>
+    <linearGradient id="facetMidCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <linearGradient id="facetMidDeep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="facetBottom" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#035E91" />
+    </linearGradient>
+    <linearGradient id="jewelCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Forged-Gold Beveled Diamond Frame -->
+  <polygon
+    points="128,16 240,128 128,240 16,128"
+    fill="url(#goldFrame)"
+    stroke="#1A1512"
+    stroke-width="3.5"
+    stroke-linejoin="miter"
+  />
+  <!-- Upper-left metallic bevel glint -->
+  <polyline
+    points="24,128 128,24 232,128"
+    fill="none"
+    stroke="#FFF7D6"
+    stroke-opacity="0.55"
+    stroke-width="2"
+    stroke-linejoin="miter"
+  />
+
+  <!-- Inner Midnight Indigo Field -->
+  <polygon
+    points="128,31 225,128 128,225 31,128"
+    fill="url(#midnightField)"
+    stroke="#1A1512"
+    stroke-width="2.5"
+    stroke-linejoin="miter"
+  />
+
+  <!-- Fine Inner Engraved Gold Filigree Diamond -->
+  <polygon
+    points="128,40 216,128 128,216 40,128"
+    fill="none"
+    stroke="url(#goldHighlight)"
+    stroke-width="2.2"
+    stroke-opacity="0.9"
+  />
+
+  <!-- Ambient Lumen Crystal Glow -->
+  <circle cx="128" cy="128" r="64" fill="url(#lumenAura)" />
+
+  <!-- Curved Forged-Gold Lantern Cage Ribs -->
+  <path
+    d="M112,73 C77,104 77,152 112,183"
+    fill="none"
+    stroke="#1A1512"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <path
+    d="M112,73 C77,104 77,152 112,183"
+    fill="none"
+    stroke="url(#goldHighlight)"
+    stroke-width="3.6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M144,73 C179,104 179,152 144,183"
+    fill="none"
+    stroke="#1A1512"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <path
+    d="M144,73 C179,104 179,152 144,183"
+    fill="none"
+    stroke="url(#goldHighlight)"
+    stroke-width="3.6"
+    stroke-linecap="round"
+  />
+
+  <!-- Top Suspension Bail Ring & Crown Cap -->
+  <circle cx="128" cy="57" r="7.5" fill="none" stroke="#1A1512" stroke-width="6.5" />
+  <circle cx="128" cy="57" r="7.5" fill="none" stroke="url(#goldHighlight)" stroke-width="3.4" />
+  <polygon
+    points="119,65 137,65 146,77 110,77"
+    fill="url(#goldCap)"
+    stroke="#1A1512"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+
+  <!-- Bottom Tapered Pedestal Cap & Finial -->
+  <polygon
+    points="112,179 144,179 135,192 121,192"
+    fill="url(#goldCap)"
+    stroke="#1A1512"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+  <polygon
+    points="121,192 135,192 128,203"
+    fill="url(#goldFrame)"
+    stroke="#1A1512"
+    stroke-width="2.2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Faceted Cyan Lumen Crystal Body -->
+  <g stroke="#1A1512" stroke-width="2.2" stroke-linejoin="round">
+    <!-- Upper Crown Facets -->
+    <polygon points="128,77 104,102 128,99" fill="url(#facetTopLight)" />
+    <polygon points="128,77 152,102 128,99" fill="#BAE6FD" />
+
+    <!-- Upper-Mid Side Facets -->
+    <polygon points="104,102 93,128 111,128 128,99" fill="url(#facetMidCyan)" />
+    <polygon points="152,102 163,128 145,128 128,99" fill="#38BDF8" />
+
+    <!-- Lower-Mid Side Facets -->
+    <polygon points="93,128 104,154 128,157 111,128" fill="url(#facetMidDeep)" />
+    <polygon points="163,128 152,154 128,157 145,128" fill="#0EA5E9" />
+
+    <!-- Lower Base Facets -->
+    <polygon points="104,154 128,179 128,157" fill="url(#facetBottom)" />
+    <polygon points="152,154 128,179 128,157" fill="#0284C7" />
+
+    <!-- Bright Radiant Ice-White Inner Diamond Table -->
+    <polygon points="128,99 111,128 128,128" fill="#FFFFFF" />
+    <polygon points="128,99 145,128 128,128" fill="#E0F2FE" />
+    <polygon points="111,128 128,157 128,128" fill="url(#coreIce)" />
+    <polygon points="145,128 128,157 128,128" fill="#BAE6FD" />
+
+    <!-- Crisp Outer Crystal Keyline -->
+    <polygon
+      points="128,77 152,102 163,128 152,154 128,179 104,154 93,128 104,102"
+      fill="none"
+      stroke="#1A1512"
+      stroke-width="2.8"
+    />
+  </g>
+
+  <!-- Four Forged-Gold Corner Clasps with Cyan Lumen Jewels -->
+  <g stroke="#1A1512" stroke-linejoin="miter">
+    <!-- North -->
+    <polygon points="128,6 139,17 128,28 117,17" fill="url(#goldHighlight)" stroke-width="2.2" />
+    <polygon points="128,11.5 133.5,17 128,22.5 122.5,17" fill="url(#jewelCyan)" stroke-width="1.5" />
+    <!-- East -->
+    <polygon points="239,117 250,128 239,139 228,128" fill="url(#goldHighlight)" stroke-width="2.2" />
+    <polygon points="239,122.5 244.5,128 239,133.5 233.5,128" fill="url(#jewelCyan)" stroke-width="1.5" />
+    <!-- South -->
+    <polygon points="128,228 139,239 128,250 117,239" fill="url(#goldHighlight)" stroke-width="2.2" />
+    <polygon points="128,233.5 133.5,239 128,244.5 122.5,239" fill="url(#jewelCyan)" stroke-width="1.5" />
+    <!-- West -->
+    <polygon points="17,117 28,128 17,139 6,128" fill="url(#goldHighlight)" stroke-width="2.2" />
+    <polygon points="17,122.5 22.5,128 17,133.5 11.5,128" fill="url(#jewelCyan)" stroke-width="1.5" />
+  </g>
+</svg>

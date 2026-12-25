@@ -1,0 +1,4542 @@
+[
+  {
+    "kind": "title",
+    "id": "title_apex_challenger",
+    "name": "Apex Challenger",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Apex Challenger\", unlocked by claiming the Apex Challenger achievement.",
+      "lore": "Only delvers who welcome a boss at full fury earn the gilded mark beside their name.",
+      "acquisitionSource": "Achievement (Apex Challenger): Toggle Apex Dare at the Lumen Gate and defeat the delve realm boss.",
+      "tags": [
+        "achievement",
+        "combat",
+        "cosmetic",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_apex_challenger",
+        "kind": "achievement",
+        "name": "Apex Challenger"
+      }
+    ],
+    "data": {
+      "titleId": "title_apex_challenger",
+      "displayName": "Apex Challenger",
+      "howUnlocked": "Achievement: Apex Challenger (Toggle Apex Dare at the Lumen Gate and defeat the delve realm boss.)",
+      "category": "achievement",
+      "sourceId": "ach_apex_challenger",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Apex Challenger\", unlocked by claiming the Apex Challenger achievement.",
+        "lore": "Only delvers who welcome a boss at full fury earn the gilded mark beside their name.",
+        "acquisitionSource": "Achievement (Apex Challenger): Toggle Apex Dare at the Lumen Gate and defeat the delve realm boss.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "combat"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_apex_delver",
+    "name": "Apex Delver",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Apex Delver\", unlocked by claiming the Apex Delver achievement.",
+      "lore": "Double-affixed elites and lethal swells could not stop your ascent.",
+      "acquisitionSource": "Achievement (Apex Delver): Delve: clear Rift Tier 5.",
+      "tags": [
+        "achievement",
+        "combat",
+        "cosmetic",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_tier5_clear",
+        "kind": "achievement",
+        "name": "Apex Delver"
+      }
+    ],
+    "data": {
+      "titleId": "title_apex_delver",
+      "displayName": "Apex Delver",
+      "howUnlocked": "Achievement: Apex Delver (Delve: clear Rift Tier 5.)",
+      "category": "achievement",
+      "sourceId": "ach_tier5_clear",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Apex Delver\", unlocked by claiming the Apex Delver achievement.",
+        "lore": "Double-affixed elites and lethal swells could not stop your ascent.",
+        "acquisitionSource": "Achievement (Apex Delver): Delve: clear Rift Tier 5.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "combat"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_blazing_forgemaster",
+    "name": "Blazing Forgemaster",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Blazing Forgemaster\", unlocked by claiming the Blazing Forgemaster achievement.",
+      "lore": "Few smiths ever coax a +10 blaze without faltering at the anvil.",
+      "acquisitionSource": "Achievement (Blazing Forgemaster): Forge: reach +10 on any item.",
+      "tags": [
+        "achievement",
+        "cosmetic",
+        "forge",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_upgrade_plus10",
+        "kind": "achievement",
+        "name": "Blazing Forgemaster"
+      }
+    ],
+    "data": {
+      "titleId": "title_blazing_forgemaster",
+      "displayName": "Blazing Forgemaster",
+      "howUnlocked": "Achievement: Blazing Forgemaster (Forge: reach +10 on any item.)",
+      "category": "achievement",
+      "sourceId": "ach_upgrade_plus10",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Blazing Forgemaster\", unlocked by claiming the Blazing Forgemaster achievement.",
+        "lore": "Few smiths ever coax a +10 blaze without faltering at the anvil.",
+        "acquisitionSource": "Achievement (Blazing Forgemaster): Forge: reach +10 on any item.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "forge"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_aether_conduit",
+    "name": "Aether Conduit Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Aether Conduit Hunter\", granted upon completing the Aether Conduit Bestiary page.",
+      "lore": "A complete Aether Conduit family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Aether Conduit size plus its Crimson and Gleaming variants. Grants the \"Aether Conduit Hunter\" title and +2% XP & drops against the Aether Conduit family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "shattered_lumenworks",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_aether_conduit",
+        "kind": "collection",
+        "name": "Codex Page: Aether Conduit"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_aether_conduit",
+      "displayName": "Aether Conduit Hunter",
+      "howUnlocked": "Bestiary: Complete Aether Conduit family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_aether_conduit",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Aether Conduit Hunter\", granted upon completing the Aether Conduit Bestiary page.",
+        "lore": "A complete Aether Conduit family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Aether Conduit size plus its Crimson and Gleaming variants. Grants the \"Aether Conduit Hunter\" title and +2% XP & drops against the Aether Conduit family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "shattered_lumenworks"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_aether_gyro",
+    "name": "Aether Gyro Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Aether Gyro Hunter\", granted upon completing the Aether Gyro Bestiary page.",
+      "lore": "A complete Aether Gyro family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Aether Gyro size plus its Crimson and Gleaming variants. Grants the \"Aether Gyro Hunter\" title and +2% XP & drops against the Aether Gyro family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "shattered_lumenworks",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_aether_gyro",
+        "kind": "collection",
+        "name": "Codex Page: Aether Gyro"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_aether_gyro",
+      "displayName": "Aether Gyro Hunter",
+      "howUnlocked": "Bestiary: Complete Aether Gyro family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_aether_gyro",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Aether Gyro Hunter\", granted upon completing the Aether Gyro Bestiary page.",
+        "lore": "A complete Aether Gyro family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Aether Gyro size plus its Crimson and Gleaming variants. Grants the \"Aether Gyro Hunter\" title and +2% XP & drops against the Aether Gyro family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "shattered_lumenworks"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_apex_riftstalker",
+    "name": "Apex Riftstalker Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Apex Riftstalker Hunter\", granted upon completing the Apex Riftstalker Bestiary page.",
+      "lore": "A complete Apex Riftstalker family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Apex Riftstalker size plus its Crimson and Gleaming variants. Grants the \"Apex Riftstalker Hunter\" title and +2% XP & drops against the Apex Riftstalker family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "prism_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_apex_riftstalker",
+        "kind": "collection",
+        "name": "Codex Page: Apex Riftstalker"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_apex_riftstalker",
+      "displayName": "Apex Riftstalker Hunter",
+      "howUnlocked": "Bestiary: Complete Apex Riftstalker family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_apex_riftstalker",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Apex Riftstalker Hunter\", granted upon completing the Apex Riftstalker Bestiary page.",
+        "lore": "A complete Apex Riftstalker family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Apex Riftstalker size plus its Crimson and Gleaming variants. Grants the \"Apex Riftstalker Hunter\" title and +2% XP & drops against the Apex Riftstalker family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_ashen_harrier",
+    "name": "Ashen Harrier Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Ashen Harrier Hunter\", granted upon completing the Ashen Harrier Bestiary page.",
+      "lore": "A complete Ashen Harrier family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Ashen Harrier size plus its Crimson and Gleaming variants. Grants the \"Ashen Harrier Hunter\" title and +2% XP & drops against the Ashen Harrier family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "emberroot_hollows",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_ashen_harrier",
+        "kind": "collection",
+        "name": "Codex Page: Ashen Harrier"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_ashen_harrier",
+      "displayName": "Ashen Harrier Hunter",
+      "howUnlocked": "Bestiary: Complete Ashen Harrier family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_ashen_harrier",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Ashen Harrier Hunter\", granted upon completing the Ashen Harrier Bestiary page.",
+        "lore": "A complete Ashen Harrier family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Ashen Harrier size plus its Crimson and Gleaming variants. Grants the \"Ashen Harrier Hunter\" title and +2% XP & drops against the Ashen Harrier family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "emberroot_hollows"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_astral_gryphon",
+    "name": "Astral Gryphon Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Astral Gryphon Hunter\", granted upon completing the Astral Gryphon Bestiary page.",
+      "lore": "A complete Astral Gryphon family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Astral Gryphon size plus its Crimson and Gleaming variants. Grants the \"Astral Gryphon Hunter\" title and +2% XP & drops against the Astral Gryphon family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "shattered_lumenworks",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_astral_gryphon",
+        "kind": "collection",
+        "name": "Codex Page: Astral Gryphon"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_astral_gryphon",
+      "displayName": "Astral Gryphon Hunter",
+      "howUnlocked": "Bestiary: Complete Astral Gryphon family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_astral_gryphon",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Astral Gryphon Hunter\", granted upon completing the Astral Gryphon Bestiary page.",
+        "lore": "A complete Astral Gryphon family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Astral Gryphon size plus its Crimson and Gleaming variants. Grants the \"Astral Gryphon Hunter\" title and +2% XP & drops against the Astral Gryphon family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "shattered_lumenworks"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_barnacle_hulk",
+    "name": "Barnacle Hulk Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Barnacle Hulk Hunter\", granted upon completing the Barnacle Hulk Bestiary page.",
+      "lore": "A complete Barnacle Hulk family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Barnacle Hulk size plus its Crimson and Gleaming variants. Grants the \"Barnacle Hulk Hunter\" title and +2% XP & drops against the Barnacle Hulk family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "sunken_causeway",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_barnacle_hulk",
+        "kind": "collection",
+        "name": "Codex Page: Barnacle Hulk"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_barnacle_hulk",
+      "displayName": "Barnacle Hulk Hunter",
+      "howUnlocked": "Bestiary: Complete Barnacle Hulk family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_barnacle_hulk",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Barnacle Hulk Hunter\", granted upon completing the Barnacle Hulk Bestiary page.",
+        "lore": "A complete Barnacle Hulk family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Barnacle Hulk size plus its Crimson and Gleaming variants. Grants the \"Barnacle Hulk Hunter\" title and +2% XP & drops against the Barnacle Hulk family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "sunken_causeway"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_bellows_warden",
+    "name": "Bellows Warden Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Bellows Warden Hunter\", granted upon completing the Bellows Warden Bestiary page.",
+      "lore": "A complete Bellows Warden family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Bellows Warden size plus its Crimson and Gleaming variants. Grants the \"Bellows Warden Hunter\" title and +2% XP & drops against the Bellows Warden family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "ironspire_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_bellows_warden",
+        "kind": "collection",
+        "name": "Codex Page: Bellows Warden"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_bellows_warden",
+      "displayName": "Bellows Warden Hunter",
+      "howUnlocked": "Bestiary: Complete Bellows Warden family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_bellows_warden",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Bellows Warden Hunter\", granted upon completing the Bellows Warden Bestiary page.",
+        "lore": "A complete Bellows Warden family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Bellows Warden size plus its Crimson and Gleaming variants. Grants the \"Bellows Warden Hunter\" title and +2% XP & drops against the Bellows Warden family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "ironspire_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_blightbark_treant",
+    "name": "Blightbark Treant Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Blightbark Treant Hunter\", granted upon completing the Blightbark Treant Bestiary page.",
+      "lore": "A complete Blightbark Treant family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Blightbark Treant size plus its Crimson and Gleaming variants. Grants the \"Blightbark Treant Hunter\" title and +2% XP & drops against the Blightbark Treant family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "ironspire_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_blightbark_treant",
+        "kind": "collection",
+        "name": "Codex Page: Blightbark Treant"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_blightbark_treant",
+      "displayName": "Blightbark Treant Hunter",
+      "howUnlocked": "Bestiary: Complete Blightbark Treant family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_blightbark_treant",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Blightbark Treant Hunter\", granted upon completing the Blightbark Treant Bestiary page.",
+        "lore": "A complete Blightbark Treant family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Blightbark Treant size plus its Crimson and Gleaming variants. Grants the \"Blightbark Treant Hunter\" title and +2% XP & drops against the Blightbark Treant family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "ironspire_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_bog_dredger",
+    "name": "Bog Dredger Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Bog Dredger Hunter\", granted upon completing the Bog Dredger Bestiary page.",
+      "lore": "A complete Bog Dredger family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Bog Dredger size plus its Crimson and Gleaming variants. Grants the \"Bog Dredger Hunter\" title and +2% XP & drops against the Bog Dredger family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "sunken_causeway",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_bog_dredger",
+        "kind": "collection",
+        "name": "Codex Page: Bog Dredger"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_bog_dredger",
+      "displayName": "Bog Dredger Hunter",
+      "howUnlocked": "Bestiary: Complete Bog Dredger family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_bog_dredger",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Bog Dredger Hunter\", granted upon completing the Bog Dredger Bestiary page.",
+        "lore": "A complete Bog Dredger family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Bog Dredger size plus its Crimson and Gleaming variants. Grants the \"Bog Dredger Hunter\" title and +2% XP & drops against the Bog Dredger family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "sunken_causeway"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_boreal_wendigo",
+    "name": "Boreal Wendigo Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Boreal Wendigo Hunter\", granted upon completing the Boreal Wendigo Bestiary page.",
+      "lore": "A complete Boreal Wendigo family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Boreal Wendigo size plus its Crimson and Gleaming variants. Grants the \"Boreal Wendigo Hunter\" title and +2% XP & drops against the Boreal Wendigo family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "prism_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_boreal_wendigo",
+        "kind": "collection",
+        "name": "Codex Page: Boreal Wendigo"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_boreal_wendigo",
+      "displayName": "Boreal Wendigo Hunter",
+      "howUnlocked": "Bestiary: Complete Boreal Wendigo family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_boreal_wendigo",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Boreal Wendigo Hunter\", granted upon completing the Boreal Wendigo Bestiary page.",
+        "lore": "A complete Boreal Wendigo family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Boreal Wendigo size plus its Crimson and Gleaming variants. Grants the \"Boreal Wendigo Hunter\" title and +2% XP & drops against the Boreal Wendigo family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_bramble_boarlet",
+    "name": "Bramble Boarlet Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Bramble Boarlet Hunter\", granted upon completing the Bramble Boarlet Bestiary page.",
+      "lore": "A complete Bramble Boarlet family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Bramble Boarlet size plus its Crimson and Gleaming variants. Grants the \"Bramble Boarlet Hunter\" title and +2% XP & drops against the Bramble Boarlet family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "galehollow_canopy",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_bramble_boarlet",
+        "kind": "collection",
+        "name": "Codex Page: Bramble Boarlet"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_bramble_boarlet",
+      "displayName": "Bramble Boarlet Hunter",
+      "howUnlocked": "Bestiary: Complete Bramble Boarlet family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_bramble_boarlet",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Bramble Boarlet Hunter\", granted upon completing the Bramble Boarlet Bestiary page.",
+        "lore": "A complete Bramble Boarlet family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Bramble Boarlet size plus its Crimson and Gleaming variants. Grants the \"Bramble Boarlet Hunter\" title and +2% XP & drops against the Bramble Boarlet family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "galehollow_canopy"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_briar_hexer",
+    "name": "Briar Hexer Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Briar Hexer Hunter\", granted upon completing the Briar Hexer Bestiary page.",
+      "lore": "A complete Briar Hexer family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Briar Hexer size plus its Crimson and Gleaming variants. Grants the \"Briar Hexer Hunter\" title and +2% XP & drops against the Briar Hexer family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "emberroot_hollows",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_briar_hexer",
+        "kind": "collection",
+        "name": "Codex Page: Briar Hexer"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_briar_hexer",
+      "displayName": "Briar Hexer Hunter",
+      "howUnlocked": "Bestiary: Complete Briar Hexer family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_briar_hexer",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Briar Hexer Hunter\", granted upon completing the Briar Hexer Bestiary page.",
+        "lore": "A complete Briar Hexer family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Briar Hexer size plus its Crimson and Gleaming variants. Grants the \"Briar Hexer Hunter\" title and +2% XP & drops against the Briar Hexer family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "emberroot_hollows"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_brine_scorpion",
+    "name": "Brine Scorpion Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Brine Scorpion Hunter\", granted upon completing the Brine Scorpion Bestiary page.",
+      "lore": "A complete Brine Scorpion family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Brine Scorpion size plus its Crimson and Gleaming variants. Grants the \"Brine Scorpion Hunter\" title and +2% XP & drops against the Brine Scorpion family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "dawnlit_sanctum",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_brine_scorpion",
+        "kind": "collection",
+        "name": "Codex Page: Brine Scorpion"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_brine_scorpion",
+      "displayName": "Brine Scorpion Hunter",
+      "howUnlocked": "Bestiary: Complete Brine Scorpion family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_brine_scorpion",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Brine Scorpion Hunter\", granted upon completing the Brine Scorpion Bestiary page.",
+        "lore": "A complete Brine Scorpion family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Brine Scorpion size plus its Crimson and Gleaming variants. Grants the \"Brine Scorpion Hunter\" title and +2% XP & drops against the Brine Scorpion family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "dawnlit_sanctum"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_charwood_idol",
+    "name": "Charwood Idol Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Charwood Idol Hunter\", granted upon completing the Charwood Idol Bestiary page.",
+      "lore": "A complete Charwood Idol family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Charwood Idol size plus its Crimson and Gleaming variants. Grants the \"Charwood Idol Hunter\" title and +2% XP & drops against the Charwood Idol family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "emberroot_hollows",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_charwood_idol",
+        "kind": "collection",
+        "name": "Codex Page: Charwood Idol"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_charwood_idol",
+      "displayName": "Charwood Idol Hunter",
+      "howUnlocked": "Bestiary: Complete Charwood Idol family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_charwood_idol",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Charwood Idol Hunter\", granted upon completing the Charwood Idol Bestiary page.",
+        "lore": "A complete Charwood Idol family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Charwood Idol size plus its Crimson and Gleaming variants. Grants the \"Charwood Idol Hunter\" title and +2% XP & drops against the Charwood Idol family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "emberroot_hollows"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_chrono_templar",
+    "name": "Chrono Templar Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Chrono Templar Hunter\", granted upon completing the Chrono Templar Bestiary page.",
+      "lore": "A complete Chrono Templar family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Chrono Templar size plus its Crimson and Gleaming variants. Grants the \"Chrono Templar Hunter\" title and +2% XP & drops against the Chrono Templar family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "shattered_lumenworks",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_chrono_templar",
+        "kind": "collection",
+        "name": "Codex Page: Chrono Templar"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_chrono_templar",
+      "displayName": "Chrono Templar Hunter",
+      "howUnlocked": "Bestiary: Complete Chrono Templar family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_chrono_templar",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Chrono Templar Hunter\", granted upon completing the Chrono Templar Bestiary page.",
+        "lore": "A complete Chrono Templar family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Chrono Templar size plus its Crimson and Gleaming variants. Grants the \"Chrono Templar Hunter\" title and +2% XP & drops against the Chrono Templar family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "shattered_lumenworks"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_cinderhorn_stag",
+    "name": "Cinderhorn Stag Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Cinderhorn Stag Hunter\", granted upon completing the Cinderhorn Stag Bestiary page.",
+      "lore": "A complete Cinderhorn Stag family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Cinderhorn Stag size plus its Crimson and Gleaming variants. Grants the \"Cinderhorn Stag Hunter\" title and +2% XP & drops against the Cinderhorn Stag family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "emberroot_hollows",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_cinderhorn_stag",
+        "kind": "collection",
+        "name": "Codex Page: Cinderhorn Stag"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_cinderhorn_stag",
+      "displayName": "Cinderhorn Stag Hunter",
+      "howUnlocked": "Bestiary: Complete Cinderhorn Stag family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_cinderhorn_stag",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Cinderhorn Stag Hunter\", granted upon completing the Cinderhorn Stag Bestiary page.",
+        "lore": "A complete Cinderhorn Stag family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Cinderhorn Stag size plus its Crimson and Gleaming variants. Grants the \"Cinderhorn Stag Hunter\" title and +2% XP & drops against the Cinderhorn Stag family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "emberroot_hollows"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_cliffhorn_behemoth",
+    "name": "Cliffhorn Behemoth Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Cliffhorn Behemoth Hunter\", granted upon completing the Cliffhorn Behemoth Bestiary page.",
+      "lore": "A complete Cliffhorn Behemoth family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Cliffhorn Behemoth size plus its Crimson and Gleaming variants. Grants the \"Cliffhorn Behemoth Hunter\" title and +2% XP & drops against the Cliffhorn Behemoth family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "galehollow_canopy",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_cliffhorn_behemoth",
+        "kind": "collection",
+        "name": "Codex Page: Cliffhorn Behemoth"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_cliffhorn_behemoth",
+      "displayName": "Cliffhorn Behemoth Hunter",
+      "howUnlocked": "Bestiary: Complete Cliffhorn Behemoth family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_cliffhorn_behemoth",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Cliffhorn Behemoth Hunter\", granted upon completing the Cliffhorn Behemoth Bestiary page.",
+        "lore": "A complete Cliffhorn Behemoth family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Cliffhorn Behemoth size plus its Crimson and Gleaming variants. Grants the \"Cliffhorn Behemoth Hunter\" title and +2% XP & drops against the Cliffhorn Behemoth family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "galehollow_canopy"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_conduit_leech",
+    "name": "Conduit Leech Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Conduit Leech Hunter\", granted upon completing the Conduit Leech Bestiary page.",
+      "lore": "A complete Conduit Leech family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Conduit Leech size plus its Crimson and Gleaming variants. Grants the \"Conduit Leech Hunter\" title and +2% XP & drops against the Conduit Leech family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "shattered_lumenworks",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_conduit_leech",
+        "kind": "collection",
+        "name": "Codex Page: Conduit Leech"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_conduit_leech",
+      "displayName": "Conduit Leech Hunter",
+      "howUnlocked": "Bestiary: Complete Conduit Leech family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_conduit_leech",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Conduit Leech Hunter\", granted upon completing the Conduit Leech Bestiary page.",
+        "lore": "A complete Conduit Leech family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Conduit Leech size plus its Crimson and Gleaming variants. Grants the \"Conduit Leech Hunter\" title and +2% XP & drops against the Conduit Leech family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "shattered_lumenworks"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_cryocore_sentinel",
+    "name": "Cryocore Sentinel Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Cryocore Sentinel Hunter\", granted upon completing the Cryocore Sentinel Bestiary page.",
+      "lore": "A complete Cryocore Sentinel family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Cryocore Sentinel size plus its Crimson and Gleaming variants. Grants the \"Cryocore Sentinel Hunter\" title and +2% XP & drops against the Cryocore Sentinel family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "prism_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_cryocore_sentinel",
+        "kind": "collection",
+        "name": "Codex Page: Cryocore Sentinel"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_cryocore_sentinel",
+      "displayName": "Cryocore Sentinel Hunter",
+      "howUnlocked": "Bestiary: Complete Cryocore Sentinel family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_cryocore_sentinel",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Cryocore Sentinel Hunter\", granted upon completing the Cryocore Sentinel Bestiary page.",
+        "lore": "A complete Cryocore Sentinel family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Cryocore Sentinel size plus its Crimson and Gleaming variants. Grants the \"Cryocore Sentinel Hunter\" title and +2% XP & drops against the Cryocore Sentinel family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_dew_mote",
+    "name": "Dew Mote Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Dew Mote Hunter\", granted upon completing the Dew Mote Bestiary page.",
+      "lore": "A complete Dew Mote family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Dew Mote size plus its Crimson and Gleaming variants. Grants the \"Dew Mote Hunter\" title and +2% XP & drops against the Dew Mote family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "galehollow_canopy",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_dew_mote",
+        "kind": "collection",
+        "name": "Codex Page: Dew Mote"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_dew_mote",
+      "displayName": "Dew Mote Hunter",
+      "howUnlocked": "Bestiary: Complete Dew Mote family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_dew_mote",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Dew Mote Hunter\", granted upon completing the Dew Mote Bestiary page.",
+        "lore": "A complete Dew Mote family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Dew Mote size plus its Crimson and Gleaming variants. Grants the \"Dew Mote Hunter\" title and +2% XP & drops against the Dew Mote family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "galehollow_canopy"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_drowned_cantor",
+    "name": "Drowned Cantor Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Drowned Cantor Hunter\", granted upon completing the Drowned Cantor Bestiary page.",
+      "lore": "A complete Drowned Cantor family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Drowned Cantor size plus its Crimson and Gleaming variants. Grants the \"Drowned Cantor Hunter\" title and +2% XP & drops against the Drowned Cantor family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "sunken_causeway",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_drowned_cantor",
+        "kind": "collection",
+        "name": "Codex Page: Drowned Cantor"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_drowned_cantor",
+      "displayName": "Drowned Cantor Hunter",
+      "howUnlocked": "Bestiary: Complete Drowned Cantor family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_drowned_cantor",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Drowned Cantor Hunter\", granted upon completing the Drowned Cantor Bestiary page.",
+        "lore": "A complete Drowned Cantor family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Drowned Cantor size plus its Crimson and Gleaming variants. Grants the \"Drowned Cantor Hunter\" title and +2% XP & drops against the Drowned Cantor family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "sunken_causeway"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_dune_scarab",
+    "name": "Dune Scarab Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Dune Scarab Hunter\", granted upon completing the Dune Scarab Bestiary page.",
+      "lore": "A complete Dune Scarab family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Dune Scarab size plus its Crimson and Gleaming variants. Grants the \"Dune Scarab Hunter\" title and +2% XP & drops against the Dune Scarab family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "dawnlit_sanctum",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_dune_scarab",
+        "kind": "collection",
+        "name": "Codex Page: Dune Scarab"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_dune_scarab",
+      "displayName": "Dune Scarab Hunter",
+      "howUnlocked": "Bestiary: Complete Dune Scarab family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_dune_scarab",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Dune Scarab Hunter\", granted upon completing the Dune Scarab Bestiary page.",
+        "lore": "A complete Dune Scarab family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Dune Scarab size plus its Crimson and Gleaming variants. Grants the \"Dune Scarab Hunter\" title and +2% XP & drops against the Dune Scarab family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "dawnlit_sanctum"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_eclipse_oracle",
+    "name": "Eclipse Oracle Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Eclipse Oracle Hunter\", granted upon completing the Eclipse Oracle Bestiary page.",
+      "lore": "A complete Eclipse Oracle family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Eclipse Oracle size plus its Crimson and Gleaming variants. Grants the \"Eclipse Oracle Hunter\" title and +2% XP & drops against the Eclipse Oracle family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "prism_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_eclipse_oracle",
+        "kind": "collection",
+        "name": "Codex Page: Eclipse Oracle"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_eclipse_oracle",
+      "displayName": "Eclipse Oracle Hunter",
+      "howUnlocked": "Bestiary: Complete Eclipse Oracle family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_eclipse_oracle",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Eclipse Oracle Hunter\", granted upon completing the Eclipse Oracle Bestiary page.",
+        "lore": "A complete Eclipse Oracle family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Eclipse Oracle size plus its Crimson and Gleaming variants. Grants the \"Eclipse Oracle Hunter\" title and +2% XP & drops against the Eclipse Oracle family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_emberclaw_prowler",
+    "name": "Emberclaw Prowler Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Emberclaw Prowler Hunter\", granted upon completing the Emberclaw Prowler Bestiary page.",
+      "lore": "A complete Emberclaw Prowler family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Emberclaw Prowler size plus its Crimson and Gleaming variants. Grants the \"Emberclaw Prowler Hunter\" title and +2% XP & drops against the Emberclaw Prowler family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "emberroot_hollows",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_emberclaw_prowler",
+        "kind": "collection",
+        "name": "Codex Page: Emberclaw Prowler"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_emberclaw_prowler",
+      "displayName": "Emberclaw Prowler Hunter",
+      "howUnlocked": "Bestiary: Complete Emberclaw Prowler family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_emberclaw_prowler",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Emberclaw Prowler Hunter\", granted upon completing the Emberclaw Prowler Bestiary page.",
+        "lore": "A complete Emberclaw Prowler family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Emberclaw Prowler size plus its Crimson and Gleaming variants. Grants the \"Emberclaw Prowler Hunter\" title and +2% XP & drops against the Emberclaw Prowler family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "emberroot_hollows"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_fen_lantern",
+    "name": "Fen Lantern Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Fen Lantern Hunter\", granted upon completing the Fen Lantern Bestiary page.",
+      "lore": "A complete Fen Lantern family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Fen Lantern size plus its Crimson and Gleaming variants. Grants the \"Fen Lantern Hunter\" title and +2% XP & drops against the Fen Lantern family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "sunken_causeway",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_fen_lantern",
+        "kind": "collection",
+        "name": "Codex Page: Fen Lantern"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_fen_lantern",
+      "displayName": "Fen Lantern Hunter",
+      "howUnlocked": "Bestiary: Complete Fen Lantern family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_fen_lantern",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Fen Lantern Hunter\", granted upon completing the Fen Lantern Bestiary page.",
+        "lore": "A complete Fen Lantern family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Fen Lantern size plus its Crimson and Gleaming variants. Grants the \"Fen Lantern Hunter\" title and +2% XP & drops against the Fen Lantern family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "sunken_causeway"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_flux_sentinel",
+    "name": "Flux Sentinel Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Flux Sentinel Hunter\", granted upon completing the Flux Sentinel Bestiary page.",
+      "lore": "A complete Flux Sentinel family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Flux Sentinel size plus its Crimson and Gleaming variants. Grants the \"Flux Sentinel Hunter\" title and +2% XP & drops against the Flux Sentinel family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "shattered_lumenworks",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_flux_sentinel",
+        "kind": "collection",
+        "name": "Codex Page: Flux Sentinel"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_flux_sentinel",
+      "displayName": "Flux Sentinel Hunter",
+      "howUnlocked": "Bestiary: Complete Flux Sentinel family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_flux_sentinel",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Flux Sentinel Hunter\", granted upon completing the Flux Sentinel Bestiary page.",
+        "lore": "A complete Flux Sentinel family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Flux Sentinel size plus its Crimson and Gleaming variants. Grants the \"Flux Sentinel Hunter\" title and +2% XP & drops against the Flux Sentinel family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "shattered_lumenworks"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_galedart_hawk",
+    "name": "Galedart Hawk Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Galedart Hawk Hunter\", granted upon completing the Galedart Hawk Bestiary page.",
+      "lore": "A complete Galedart Hawk family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Galedart Hawk size plus its Crimson and Gleaming variants. Grants the \"Galedart Hawk Hunter\" title and +2% XP & drops against the Galedart Hawk family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "galehollow_canopy",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_galedart_hawk",
+        "kind": "collection",
+        "name": "Codex Page: Galedart Hawk"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_galedart_hawk",
+      "displayName": "Galedart Hawk Hunter",
+      "howUnlocked": "Bestiary: Complete Galedart Hawk family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_galedart_hawk",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Galedart Hawk Hunter\", granted upon completing the Galedart Hawk Bestiary page.",
+        "lore": "A complete Galedart Hawk family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Galedart Hawk size plus its Crimson and Gleaming variants. Grants the \"Galedart Hawk Hunter\" title and +2% XP & drops against the Galedart Hawk family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "galehollow_canopy"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_gilded_juggernaut",
+    "name": "Gilded Juggernaut Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Gilded Juggernaut Hunter\", granted upon completing the Gilded Juggernaut Bestiary page.",
+      "lore": "A complete Gilded Juggernaut family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Gilded Juggernaut size plus its Crimson and Gleaming variants. Grants the \"Gilded Juggernaut Hunter\" title and +2% XP & drops against the Gilded Juggernaut family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "dawnlit_sanctum",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_gilded_juggernaut",
+        "kind": "collection",
+        "name": "Codex Page: Gilded Juggernaut"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_gilded_juggernaut",
+      "displayName": "Gilded Juggernaut Hunter",
+      "howUnlocked": "Bestiary: Complete Gilded Juggernaut family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_gilded_juggernaut",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Gilded Juggernaut Hunter\", granted upon completing the Gilded Juggernaut Bestiary page.",
+        "lore": "A complete Gilded Juggernaut family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Gilded Juggernaut size plus its Crimson and Gleaming variants. Grants the \"Gilded Juggernaut Hunter\" title and +2% XP & drops against the Gilded Juggernaut family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "dawnlit_sanctum"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_glacier_tusk",
+    "name": "Glacier Tusk Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Glacier Tusk Hunter\", granted upon completing the Glacier Tusk Bestiary page.",
+      "lore": "A complete Glacier Tusk family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Glacier Tusk size plus its Crimson and Gleaming variants. Grants the \"Glacier Tusk Hunter\" title and +2% XP & drops against the Glacier Tusk family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "prism_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_glacier_tusk",
+        "kind": "collection",
+        "name": "Codex Page: Glacier Tusk"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_glacier_tusk",
+      "displayName": "Glacier Tusk Hunter",
+      "howUnlocked": "Bestiary: Complete Glacier Tusk family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_glacier_tusk",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Glacier Tusk Hunter\", granted upon completing the Glacier Tusk Bestiary page.",
+        "lore": "A complete Glacier Tusk family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Glacier Tusk size plus its Crimson and Gleaming variants. Grants the \"Glacier Tusk Hunter\" title and +2% XP & drops against the Glacier Tusk family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_glasswing_mantis",
+    "name": "Glasswing Mantis Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Glasswing Mantis Hunter\", granted upon completing the Glasswing Mantis Bestiary page.",
+      "lore": "A complete Glasswing Mantis family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Glasswing Mantis size plus its Crimson and Gleaming variants. Grants the \"Glasswing Mantis Hunter\" title and +2% XP & drops against the Glasswing Mantis family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "dawnlit_sanctum",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_glasswing_mantis",
+        "kind": "collection",
+        "name": "Codex Page: Glasswing Mantis"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_glasswing_mantis",
+      "displayName": "Glasswing Mantis Hunter",
+      "howUnlocked": "Bestiary: Complete Glasswing Mantis family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_glasswing_mantis",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Glasswing Mantis Hunter\", granted upon completing the Glasswing Mantis Bestiary page.",
+        "lore": "A complete Glasswing Mantis family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Glasswing Mantis size plus its Crimson and Gleaming variants. Grants the \"Glasswing Mantis Hunter\" title and +2% XP & drops against the Glasswing Mantis family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "dawnlit_sanctum"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_gloomwing_moth",
+    "name": "Gloomwing Moth Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Gloomwing Moth Hunter\", granted upon completing the Gloomwing Moth Bestiary page.",
+      "lore": "A complete Gloomwing Moth family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Gloomwing Moth size plus its Crimson and Gleaming variants. Grants the \"Gloomwing Moth Hunter\" title and +2% XP & drops against the Gloomwing Moth family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "ironspire_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_gloomwing_moth",
+        "kind": "collection",
+        "name": "Codex Page: Gloomwing Moth"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_gloomwing_moth",
+      "displayName": "Gloomwing Moth Hunter",
+      "howUnlocked": "Bestiary: Complete Gloomwing Moth family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_gloomwing_moth",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Gloomwing Moth Hunter\", granted upon completing the Gloomwing Moth Bestiary page.",
+        "lore": "A complete Gloomwing Moth family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Gloomwing Moth size plus its Crimson and Gleaming variants. Grants the \"Gloomwing Moth Hunter\" title and +2% XP & drops against the Gloomwing Moth family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "ironspire_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_glyph_hound",
+    "name": "Glyph Hound Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Glyph Hound Hunter\", granted upon completing the Glyph Hound Bestiary page.",
+      "lore": "A complete Glyph Hound family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Glyph Hound size plus its Crimson and Gleaming variants. Grants the \"Glyph Hound Hunter\" title and +2% XP & drops against the Glyph Hound family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "prism_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_glyph_hound",
+        "kind": "collection",
+        "name": "Codex Page: Glyph Hound"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_glyph_hound",
+      "displayName": "Glyph Hound Hunter",
+      "howUnlocked": "Bestiary: Complete Glyph Hound family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_glyph_hound",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Glyph Hound Hunter\", granted upon completing the Glyph Hound Bestiary page.",
+        "lore": "A complete Glyph Hound family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Glyph Hound size plus its Crimson and Gleaming variants. Grants the \"Glyph Hound Hunter\" title and +2% XP & drops against the Glyph Hound family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_helios_obelisk",
+    "name": "Helios Obelisk Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Helios Obelisk Hunter\", granted upon completing the Helios Obelisk Bestiary page.",
+      "lore": "A complete Helios Obelisk family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Helios Obelisk size plus its Crimson and Gleaming variants. Grants the \"Helios Obelisk Hunter\" title and +2% XP & drops against the Helios Obelisk family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "dawnlit_sanctum",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_helios_obelisk",
+        "kind": "collection",
+        "name": "Codex Page: Helios Obelisk"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_helios_obelisk",
+      "displayName": "Helios Obelisk Hunter",
+      "howUnlocked": "Bestiary: Complete Helios Obelisk family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_helios_obelisk",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Helios Obelisk Hunter\", granted upon completing the Helios Obelisk Bestiary page.",
+        "lore": "A complete Helios Obelisk family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Helios Obelisk size plus its Crimson and Gleaming variants. Grants the \"Helios Obelisk Hunter\" title and +2% XP & drops against the Helios Obelisk family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "dawnlit_sanctum"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_hoarfrost_weaver",
+    "name": "Hoarfrost Weaver Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Hoarfrost Weaver Hunter\", granted upon completing the Hoarfrost Weaver Bestiary page.",
+      "lore": "A complete Hoarfrost Weaver family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Hoarfrost Weaver size plus its Crimson and Gleaming variants. Grants the \"Hoarfrost Weaver Hunter\" title and +2% XP & drops against the Hoarfrost Weaver family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "prism_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_hoarfrost_weaver",
+        "kind": "collection",
+        "name": "Codex Page: Hoarfrost Weaver"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_hoarfrost_weaver",
+      "displayName": "Hoarfrost Weaver Hunter",
+      "howUnlocked": "Bestiary: Complete Hoarfrost Weaver family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_hoarfrost_weaver",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Hoarfrost Weaver Hunter\", granted upon completing the Hoarfrost Weaver Bestiary page.",
+        "lore": "A complete Hoarfrost Weaver family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Hoarfrost Weaver size plus its Crimson and Gleaming variants. Grants the \"Hoarfrost Weaver Hunter\" title and +2% XP & drops against the Hoarfrost Weaver family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_magma_tortoise",
+    "name": "Magma Tortoise Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Magma Tortoise Hunter\", granted upon completing the Magma Tortoise Bestiary page.",
+      "lore": "A complete Magma Tortoise family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Magma Tortoise size plus its Crimson and Gleaming variants. Grants the \"Magma Tortoise Hunter\" title and +2% XP & drops against the Magma Tortoise family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "emberroot_hollows",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_magma_tortoise",
+        "kind": "collection",
+        "name": "Codex Page: Magma Tortoise"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_magma_tortoise",
+      "displayName": "Magma Tortoise Hunter",
+      "howUnlocked": "Bestiary: Complete Magma Tortoise family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_magma_tortoise",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Magma Tortoise Hunter\", granted upon completing the Magma Tortoise Bestiary page.",
+        "lore": "A complete Magma Tortoise family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Magma Tortoise size plus its Crimson and Gleaming variants. Grants the \"Magma Tortoise Hunter\" title and +2% XP & drops against the Magma Tortoise family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "emberroot_hollows"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_mesa_howler",
+    "name": "Mesa Howler Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Mesa Howler Hunter\", granted upon completing the Mesa Howler Bestiary page.",
+      "lore": "A complete Mesa Howler family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Mesa Howler size plus its Crimson and Gleaming variants. Grants the \"Mesa Howler Hunter\" title and +2% XP & drops against the Mesa Howler family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "galehollow_canopy",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_mesa_howler",
+        "kind": "collection",
+        "name": "Codex Page: Mesa Howler"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_mesa_howler",
+      "displayName": "Mesa Howler Hunter",
+      "howUnlocked": "Bestiary: Complete Mesa Howler family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_mesa_howler",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Mesa Howler Hunter\", granted upon completing the Mesa Howler Bestiary page.",
+        "lore": "A complete Mesa Howler family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Mesa Howler size plus its Crimson and Gleaming variants. Grants the \"Mesa Howler Hunter\" title and +2% XP & drops against the Mesa Howler family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "galehollow_canopy"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_meteorite_golem",
+    "name": "Meteorite Golem Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Meteorite Golem Hunter\", granted upon completing the Meteorite Golem Bestiary page.",
+      "lore": "A complete Meteorite Golem family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Meteorite Golem size plus its Crimson and Gleaming variants. Grants the \"Meteorite Golem Hunter\" title and +2% XP & drops against the Meteorite Golem family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "shattered_lumenworks",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_meteorite_golem",
+        "kind": "collection",
+        "name": "Codex Page: Meteorite Golem"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_meteorite_golem",
+      "displayName": "Meteorite Golem Hunter",
+      "howUnlocked": "Bestiary: Complete Meteorite Golem family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_meteorite_golem",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Meteorite Golem Hunter\", granted upon completing the Meteorite Golem Bestiary page.",
+        "lore": "A complete Meteorite Golem family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Meteorite Golem size plus its Crimson and Gleaming variants. Grants the \"Meteorite Golem Hunter\" title and +2% XP & drops against the Meteorite Golem family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "shattered_lumenworks"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_mirage_seraph",
+    "name": "Mirage Seraph Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Mirage Seraph Hunter\", granted upon completing the Mirage Seraph Bestiary page.",
+      "lore": "A complete Mirage Seraph family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Mirage Seraph size plus its Crimson and Gleaming variants. Grants the \"Mirage Seraph Hunter\" title and +2% XP & drops against the Mirage Seraph family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "dawnlit_sanctum",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_mirage_seraph",
+        "kind": "collection",
+        "name": "Codex Page: Mirage Seraph"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_mirage_seraph",
+      "displayName": "Mirage Seraph Hunter",
+      "howUnlocked": "Bestiary: Complete Mirage Seraph family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_mirage_seraph",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Mirage Seraph Hunter\", granted upon completing the Mirage Seraph Bestiary page.",
+        "lore": "A complete Mirage Seraph family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Mirage Seraph size plus its Crimson and Gleaming variants. Grants the \"Mirage Seraph Hunter\" title and +2% XP & drops against the Mirage Seraph family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "dawnlit_sanctum"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_mire_newt",
+    "name": "Mire Newt Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Mire Newt Hunter\", granted upon completing the Mire Newt Bestiary page.",
+      "lore": "A complete Mire Newt family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Mire Newt size plus its Crimson and Gleaming variants. Grants the \"Mire Newt Hunter\" title and +2% XP & drops against the Mire Newt family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "sunken_causeway",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_mire_newt",
+        "kind": "collection",
+        "name": "Codex Page: Mire Newt"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_mire_newt",
+      "displayName": "Mire Newt Hunter",
+      "howUnlocked": "Bestiary: Complete Mire Newt family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_mire_newt",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Mire Newt Hunter\", granted upon completing the Mire Newt Bestiary page.",
+        "lore": "A complete Mire Newt family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Mire Newt size plus its Crimson and Gleaming variants. Grants the \"Mire Newt Hunter\" title and +2% XP & drops against the Mire Newt family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "sunken_causeway"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_mire_viper",
+    "name": "Mire Viper Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Mire Viper Hunter\", granted upon completing the Mire Viper Bestiary page.",
+      "lore": "A complete Mire Viper family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Mire Viper size plus its Crimson and Gleaming variants. Grants the \"Mire Viper Hunter\" title and +2% XP & drops against the Mire Viper family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "sunken_causeway",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_mire_viper",
+        "kind": "collection",
+        "name": "Codex Page: Mire Viper"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_mire_viper",
+      "displayName": "Mire Viper Hunter",
+      "howUnlocked": "Bestiary: Complete Mire Viper family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_mire_viper",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Mire Viper Hunter\", granted upon completing the Mire Viper Bestiary page.",
+        "lore": "A complete Mire Viper family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Mire Viper size plus its Crimson and Gleaming variants. Grants the \"Mire Viper Hunter\" title and +2% XP & drops against the Mire Viper family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "sunken_causeway"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_nebula_wyrm",
+    "name": "Nebula Wyrm Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Nebula Wyrm Hunter\", granted upon completing the Nebula Wyrm Bestiary page.",
+      "lore": "A complete Nebula Wyrm family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Nebula Wyrm size plus its Crimson and Gleaming variants. Grants the \"Nebula Wyrm Hunter\" title and +2% XP & drops against the Nebula Wyrm family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "shattered_lumenworks",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_nebula_wyrm",
+        "kind": "collection",
+        "name": "Codex Page: Nebula Wyrm"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_nebula_wyrm",
+      "displayName": "Nebula Wyrm Hunter",
+      "howUnlocked": "Bestiary: Complete Nebula Wyrm family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_nebula_wyrm",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Nebula Wyrm Hunter\", granted upon completing the Nebula Wyrm Bestiary page.",
+        "lore": "A complete Nebula Wyrm family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Nebula Wyrm size plus its Crimson and Gleaming variants. Grants the \"Nebula Wyrm Hunter\" title and +2% XP & drops against the Nebula Wyrm family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "shattered_lumenworks"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_nether_alchemist",
+    "name": "Nether Alchemist Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Nether Alchemist Hunter\", granted upon completing the Nether Alchemist Bestiary page.",
+      "lore": "A complete Nether Alchemist family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Nether Alchemist size plus its Crimson and Gleaming variants. Grants the \"Nether Alchemist Hunter\" title and +2% XP & drops against the Nether Alchemist family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "ironspire_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_nether_alchemist",
+        "kind": "collection",
+        "name": "Codex Page: Nether Alchemist"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_nether_alchemist",
+      "displayName": "Nether Alchemist Hunter",
+      "howUnlocked": "Bestiary: Complete Nether Alchemist family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_nether_alchemist",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Nether Alchemist Hunter\", granted upon completing the Nether Alchemist Bestiary page.",
+        "lore": "A complete Nether Alchemist family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Nether Alchemist size plus its Crimson and Gleaming variants. Grants the \"Nether Alchemist Hunter\" title and +2% XP & drops against the Nether Alchemist family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "ironspire_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_nullforged_executioner",
+    "name": "Nullforged Executioner Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Nullforged Executioner Hunter\", granted upon completing the Nullforged Executioner Bestiary page.",
+      "lore": "A complete Nullforged Executioner family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Nullforged Executioner size plus its Crimson and Gleaming variants. Grants the \"Nullforged Executioner Hunter\" title and +2% XP & drops against the Nullforged Executioner family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "prism_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_nullforged_executioner",
+        "kind": "collection",
+        "name": "Codex Page: Nullforged Executioner"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_nullforged_executioner",
+      "displayName": "Nullforged Executioner Hunter",
+      "howUnlocked": "Bestiary: Complete Nullforged Executioner family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_nullforged_executioner",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Nullforged Executioner Hunter\", granted upon completing the Nullforged Executioner Bestiary page.",
+        "lore": "A complete Nullforged Executioner family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Nullforged Executioner size plus its Crimson and Gleaming variants. Grants the \"Nullforged Executioner Hunter\" title and +2% XP & drops against the Nullforged Executioner family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_peat_lurker",
+    "name": "Peat Lurker Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Peat Lurker Hunter\", granted upon completing the Peat Lurker Bestiary page.",
+      "lore": "A complete Peat Lurker family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Peat Lurker size plus its Crimson and Gleaming variants. Grants the \"Peat Lurker Hunter\" title and +2% XP & drops against the Peat Lurker family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "sunken_causeway",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_peat_lurker",
+        "kind": "collection",
+        "name": "Codex Page: Peat Lurker"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_peat_lurker",
+      "displayName": "Peat Lurker Hunter",
+      "howUnlocked": "Bestiary: Complete Peat Lurker family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_peat_lurker",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Peat Lurker Hunter\", granted upon completing the Peat Lurker Bestiary page.",
+        "lore": "A complete Peat Lurker family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Peat Lurker size plus its Crimson and Gleaming variants. Grants the \"Peat Lurker Hunter\" title and +2% XP & drops against the Peat Lurker family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "sunken_causeway"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_quartz_weaver",
+    "name": "Quartz Weaver Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Quartz Weaver Hunter\", granted upon completing the Quartz Weaver Bestiary page.",
+      "lore": "A complete Quartz Weaver family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Quartz Weaver size plus its Crimson and Gleaming variants. Grants the \"Quartz Weaver Hunter\" title and +2% XP & drops against the Quartz Weaver family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "prism_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_quartz_weaver",
+        "kind": "collection",
+        "name": "Codex Page: Quartz Weaver"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_quartz_weaver",
+      "displayName": "Quartz Weaver Hunter",
+      "howUnlocked": "Bestiary: Complete Quartz Weaver family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_quartz_weaver",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Quartz Weaver Hunter\", granted upon completing the Quartz Weaver Bestiary page.",
+        "lore": "A complete Quartz Weaver family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Quartz Weaver size plus its Crimson and Gleaming variants. Grants the \"Quartz Weaver Hunter\" title and +2% XP & drops against the Quartz Weaver family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_refraction_wisp",
+    "name": "Refraction Wisp Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Refraction Wisp Hunter\", granted upon completing the Refraction Wisp Bestiary page.",
+      "lore": "A complete Refraction Wisp family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Refraction Wisp size plus its Crimson and Gleaming variants. Grants the \"Refraction Wisp Hunter\" title and +2% XP & drops against the Refraction Wisp family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "prism_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_refraction_wisp",
+        "kind": "collection",
+        "name": "Codex Page: Refraction Wisp"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_refraction_wisp",
+      "displayName": "Refraction Wisp Hunter",
+      "howUnlocked": "Bestiary: Complete Refraction Wisp family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_refraction_wisp",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Refraction Wisp Hunter\", granted upon completing the Refraction Wisp Bestiary page.",
+        "lore": "A complete Refraction Wisp family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Refraction Wisp size plus its Crimson and Gleaming variants. Grants the \"Refraction Wisp Hunter\" title and +2% XP & drops against the Refraction Wisp family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_riftglass_leviathan",
+    "name": "Riftglass Leviathan Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Riftglass Leviathan Hunter\", granted upon completing the Riftglass Leviathan Bestiary page.",
+      "lore": "A complete Riftglass Leviathan family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Riftglass Leviathan size plus its Crimson and Gleaming variants. Grants the \"Riftglass Leviathan Hunter\" title and +2% XP & drops against the Riftglass Leviathan family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "prism_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_riftglass_leviathan",
+        "kind": "collection",
+        "name": "Codex Page: Riftglass Leviathan"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_riftglass_leviathan",
+      "displayName": "Riftglass Leviathan Hunter",
+      "howUnlocked": "Bestiary: Complete Riftglass Leviathan family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_riftglass_leviathan",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Riftglass Leviathan Hunter\", granted upon completing the Riftglass Leviathan Bestiary page.",
+        "lore": "A complete Riftglass Leviathan family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Riftglass Leviathan size plus its Crimson and Gleaming variants. Grants the \"Riftglass Leviathan Hunter\" title and +2% XP & drops against the Riftglass Leviathan family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_rimefang_sabre",
+    "name": "Rimefang Sabre Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Rimefang Sabre Hunter\", granted upon completing the Rimefang Sabre Bestiary page.",
+      "lore": "A complete Rimefang Sabre family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Rimefang Sabre size plus its Crimson and Gleaming variants. Grants the \"Rimefang Sabre Hunter\" title and +2% XP & drops against the Rimefang Sabre family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "prism_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_rimefang_sabre",
+        "kind": "collection",
+        "name": "Codex Page: Rimefang Sabre"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_rimefang_sabre",
+      "displayName": "Rimefang Sabre Hunter",
+      "howUnlocked": "Bestiary: Complete Rimefang Sabre family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_rimefang_sabre",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Rimefang Sabre Hunter\", granted upon completing the Rimefang Sabre Bestiary page.",
+        "lore": "A complete Rimefang Sabre family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Rimefang Sabre size plus its Crimson and Gleaming variants. Grants the \"Rimefang Sabre Hunter\" title and +2% XP & drops against the Rimefang Sabre family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_rootcap_brute",
+    "name": "Rootcap Brute Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Rootcap Brute Hunter\", granted upon completing the Rootcap Brute Bestiary page.",
+      "lore": "A complete Rootcap Brute family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Rootcap Brute size plus its Crimson and Gleaming variants. Grants the \"Rootcap Brute Hunter\" title and +2% XP & drops against the Rootcap Brute family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "emberroot_hollows",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_rootcap_brute",
+        "kind": "collection",
+        "name": "Codex Page: Rootcap Brute"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_rootcap_brute",
+      "displayName": "Rootcap Brute Hunter",
+      "howUnlocked": "Bestiary: Complete Rootcap Brute family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_rootcap_brute",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Rootcap Brute Hunter\", granted upon completing the Rootcap Brute Bestiary page.",
+        "lore": "A complete Rootcap Brute family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Rootcap Brute size plus its Crimson and Gleaming variants. Grants the \"Rootcap Brute Hunter\" title and +2% XP & drops against the Rootcap Brute family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "emberroot_hollows"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_rotbloom_shambler",
+    "name": "Rotbloom Shambler Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Rotbloom Shambler Hunter\", granted upon completing the Rotbloom Shambler Bestiary page.",
+      "lore": "A complete Rotbloom Shambler family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Rotbloom Shambler size plus its Crimson and Gleaming variants. Grants the \"Rotbloom Shambler Hunter\" title and +2% XP & drops against the Rotbloom Shambler family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "sunken_causeway",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_rotbloom_shambler",
+        "kind": "collection",
+        "name": "Codex Page: Rotbloom Shambler"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_rotbloom_shambler",
+      "displayName": "Rotbloom Shambler Hunter",
+      "howUnlocked": "Bestiary: Complete Rotbloom Shambler family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_rotbloom_shambler",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Rotbloom Shambler Hunter\", granted upon completing the Rotbloom Shambler Bestiary page.",
+        "lore": "A complete Rotbloom Shambler family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Rotbloom Shambler size plus its Crimson and Gleaming variants. Grants the \"Rotbloom Shambler Hunter\" title and +2% XP & drops against the Rotbloom Shambler family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "sunken_causeway"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_sandstone_colossus",
+    "name": "Sandstone Colossus Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Sandstone Colossus Hunter\", granted upon completing the Sandstone Colossus Bestiary page.",
+      "lore": "A complete Sandstone Colossus family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Sandstone Colossus size plus its Crimson and Gleaming variants. Grants the \"Sandstone Colossus Hunter\" title and +2% XP & drops against the Sandstone Colossus family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "galehollow_canopy",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_sandstone_colossus",
+        "kind": "collection",
+        "name": "Codex Page: Sandstone Colossus"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_sandstone_colossus",
+      "displayName": "Sandstone Colossus Hunter",
+      "howUnlocked": "Bestiary: Complete Sandstone Colossus family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_sandstone_colossus",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Sandstone Colossus Hunter\", granted upon completing the Sandstone Colossus Bestiary page.",
+        "lore": "A complete Sandstone Colossus family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Sandstone Colossus size plus its Crimson and Gleaming variants. Grants the \"Sandstone Colossus Hunter\" title and +2% XP & drops against the Sandstone Colossus family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "galehollow_canopy"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_scorchhide_rhino",
+    "name": "Scorchhide Rhino Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Scorchhide Rhino Hunter\", granted upon completing the Scorchhide Rhino Bestiary page.",
+      "lore": "A complete Scorchhide Rhino family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Scorchhide Rhino size plus its Crimson and Gleaming variants. Grants the \"Scorchhide Rhino Hunter\" title and +2% XP & drops against the Scorchhide Rhino family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "emberroot_hollows",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_scorchhide_rhino",
+        "kind": "collection",
+        "name": "Codex Page: Scorchhide Rhino"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_scorchhide_rhino",
+      "displayName": "Scorchhide Rhino Hunter",
+      "howUnlocked": "Bestiary: Complete Scorchhide Rhino family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_scorchhide_rhino",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Scorchhide Rhino Hunter\", granted upon completing the Scorchhide Rhino Bestiary page.",
+        "lore": "A complete Scorchhide Rhino family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Scorchhide Rhino size plus its Crimson and Gleaming variants. Grants the \"Scorchhide Rhino Hunter\" title and +2% XP & drops against the Scorchhide Rhino family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "emberroot_hollows"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_scrap_skitter",
+    "name": "Scrap Skitter Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Scrap Skitter Hunter\", granted upon completing the Scrap Skitter Bestiary page.",
+      "lore": "A complete Scrap Skitter family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Scrap Skitter size plus its Crimson and Gleaming variants. Grants the \"Scrap Skitter Hunter\" title and +2% XP & drops against the Scrap Skitter family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "ironspire_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_scrap_skitter",
+        "kind": "collection",
+        "name": "Codex Page: Scrap Skitter"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_scrap_skitter",
+      "displayName": "Scrap Skitter Hunter",
+      "howUnlocked": "Bestiary: Complete Scrap Skitter family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_scrap_skitter",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Scrap Skitter Hunter\", granted upon completing the Scrap Skitter Bestiary page.",
+        "lore": "A complete Scrap Skitter family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Scrap Skitter size plus its Crimson and Gleaming variants. Grants the \"Scrap Skitter Hunter\" title and +2% XP & drops against the Scrap Skitter family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "ironspire_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_shadowblade_revenant",
+    "name": "Shadowblade Revenant Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Shadowblade Revenant Hunter\", granted upon completing the Shadowblade Revenant Bestiary page.",
+      "lore": "A complete Shadowblade Revenant family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Shadowblade Revenant size plus its Crimson and Gleaming variants. Grants the \"Shadowblade Revenant Hunter\" title and +2% XP & drops against the Shadowblade Revenant family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "ironspire_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_shadowblade_revenant",
+        "kind": "collection",
+        "name": "Codex Page: Shadowblade Revenant"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_shadowblade_revenant",
+      "displayName": "Shadowblade Revenant Hunter",
+      "howUnlocked": "Bestiary: Complete Shadowblade Revenant family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_shadowblade_revenant",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Shadowblade Revenant Hunter\", granted upon completing the Shadowblade Revenant Bestiary page.",
+        "lore": "A complete Shadowblade Revenant family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Shadowblade Revenant size plus its Crimson and Gleaming variants. Grants the \"Shadowblade Revenant Hunter\" title and +2% XP & drops against the Shadowblade Revenant family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "ironspire_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_shoal_snapper",
+    "name": "Shoal Snapper Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Shoal Snapper Hunter\", granted upon completing the Shoal Snapper Bestiary page.",
+      "lore": "A complete Shoal Snapper family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Shoal Snapper size plus its Crimson and Gleaming variants. Grants the \"Shoal Snapper Hunter\" title and +2% XP & drops against the Shoal Snapper family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "dawnlit_sanctum",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_shoal_snapper",
+        "kind": "collection",
+        "name": "Codex Page: Shoal Snapper"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_shoal_snapper",
+      "displayName": "Shoal Snapper Hunter",
+      "howUnlocked": "Bestiary: Complete Shoal Snapper family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_shoal_snapper",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Shoal Snapper Hunter\", granted upon completing the Shoal Snapper Bestiary page.",
+        "lore": "A complete Shoal Snapper family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Shoal Snapper size plus its Crimson and Gleaming variants. Grants the \"Shoal Snapper Hunter\" title and +2% XP & drops against the Shoal Snapper family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "dawnlit_sanctum"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_singularity_colossus",
+    "name": "Singularity Colossus Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Singularity Colossus Hunter\", granted upon completing the Singularity Colossus Bestiary page.",
+      "lore": "A complete Singularity Colossus family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Singularity Colossus size plus its Crimson and Gleaming variants. Grants the \"Singularity Colossus Hunter\" title and +2% XP & drops against the Singularity Colossus family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "prism_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_singularity_colossus",
+        "kind": "collection",
+        "name": "Codex Page: Singularity Colossus"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_singularity_colossus",
+      "displayName": "Singularity Colossus Hunter",
+      "howUnlocked": "Bestiary: Complete Singularity Colossus family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_singularity_colossus",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Singularity Colossus Hunter\", granted upon completing the Singularity Colossus Bestiary page.",
+        "lore": "A complete Singularity Colossus family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Singularity Colossus size plus its Crimson and Gleaming variants. Grants the \"Singularity Colossus Hunter\" title and +2% XP & drops against the Singularity Colossus family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_slag_hopper",
+    "name": "Slag Hopper Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Slag Hopper Hunter\", granted upon completing the Slag Hopper Bestiary page.",
+      "lore": "A complete Slag Hopper family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Slag Hopper size plus its Crimson and Gleaming variants. Grants the \"Slag Hopper Hunter\" title and +2% XP & drops against the Slag Hopper family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "ironspire_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_slag_hopper",
+        "kind": "collection",
+        "name": "Codex Page: Slag Hopper"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_slag_hopper",
+      "displayName": "Slag Hopper Hunter",
+      "howUnlocked": "Bestiary: Complete Slag Hopper family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_slag_hopper",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Slag Hopper Hunter\", granted upon completing the Slag Hopper Bestiary page.",
+        "lore": "A complete Slag Hopper family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Slag Hopper size plus its Crimson and Gleaming variants. Grants the \"Slag Hopper Hunter\" title and +2% XP & drops against the Slag Hopper family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "ironspire_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_squall_dancer",
+    "name": "Squall Dancer Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Squall Dancer Hunter\", granted upon completing the Squall Dancer Bestiary page.",
+      "lore": "A complete Squall Dancer family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Squall Dancer size plus its Crimson and Gleaming variants. Grants the \"Squall Dancer Hunter\" title and +2% XP & drops against the Squall Dancer family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "galehollow_canopy",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_squall_dancer",
+        "kind": "collection",
+        "name": "Codex Page: Squall Dancer"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_squall_dancer",
+      "displayName": "Squall Dancer Hunter",
+      "howUnlocked": "Bestiary: Complete Squall Dancer family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_squall_dancer",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Squall Dancer Hunter\", granted upon completing the Squall Dancer Bestiary page.",
+        "lore": "A complete Squall Dancer family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Squall Dancer size plus its Crimson and Gleaming variants. Grants the \"Squall Dancer Hunter\" title and +2% XP & drops against the Squall Dancer family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "galehollow_canopy"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_sunforged_praetor",
+    "name": "Sunforged Praetor Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Sunforged Praetor Hunter\", granted upon completing the Sunforged Praetor Bestiary page.",
+      "lore": "A complete Sunforged Praetor family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Sunforged Praetor size plus its Crimson and Gleaming variants. Grants the \"Sunforged Praetor Hunter\" title and +2% XP & drops against the Sunforged Praetor family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "dawnlit_sanctum",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_sunforged_praetor",
+        "kind": "collection",
+        "name": "Codex Page: Sunforged Praetor"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_sunforged_praetor",
+      "displayName": "Sunforged Praetor Hunter",
+      "howUnlocked": "Bestiary: Complete Sunforged Praetor family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_sunforged_praetor",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Sunforged Praetor Hunter\", granted upon completing the Sunforged Praetor Bestiary page.",
+        "lore": "A complete Sunforged Praetor family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Sunforged Praetor size plus its Crimson and Gleaming variants. Grants the \"Sunforged Praetor Hunter\" title and +2% XP & drops against the Sunforged Praetor family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "dawnlit_sanctum"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_umbral_chimera",
+    "name": "Umbral Chimera Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Umbral Chimera Hunter\", granted upon completing the Umbral Chimera Bestiary page.",
+      "lore": "A complete Umbral Chimera family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Umbral Chimera size plus its Crimson and Gleaming variants. Grants the \"Umbral Chimera Hunter\" title and +2% XP & drops against the Umbral Chimera family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "ironspire_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_umbral_chimera",
+        "kind": "collection",
+        "name": "Codex Page: Umbral Chimera"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_umbral_chimera",
+      "displayName": "Umbral Chimera Hunter",
+      "howUnlocked": "Bestiary: Complete Umbral Chimera family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_umbral_chimera",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Umbral Chimera Hunter\", granted upon completing the Umbral Chimera Bestiary page.",
+        "lore": "A complete Umbral Chimera family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Umbral Chimera size plus its Crimson and Gleaming variants. Grants the \"Umbral Chimera Hunter\" title and +2% XP & drops against the Umbral Chimera family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "ironspire_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_family_zephyr_manta",
+    "name": "Zephyr Manta Hunter",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Zephyr Manta Hunter\", granted upon completing the Zephyr Manta Bestiary page.",
+      "lore": "A complete Zephyr Manta family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+      "acquisitionSource": "Defeat every Zephyr Manta size plus its Crimson and Gleaming variants. Grants the \"Zephyr Manta Hunter\" title and +2% XP & drops against the Zephyr Manta family.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "galehollow_canopy",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_family_zephyr_manta",
+        "kind": "collection",
+        "name": "Codex Page: Zephyr Manta"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_family_zephyr_manta",
+      "displayName": "Zephyr Manta Hunter",
+      "howUnlocked": "Bestiary: Complete Zephyr Manta family page (all sizes & variants)",
+      "category": "bestiary_family",
+      "sourceId": "bst_family_zephyr_manta",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Zephyr Manta Hunter\", granted upon completing the Zephyr Manta Bestiary page.",
+        "lore": "A complete Zephyr Manta family sketch — every size and both rare colourings — pinned in one archivist's folio.",
+        "acquisitionSource": "Defeat every Zephyr Manta size plus its Crimson and Gleaming variants. Grants the \"Zephyr Manta Hunter\" title and +2% XP & drops against the Zephyr Manta family.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "galehollow_canopy"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_zone_dawnlit_sanctum",
+    "name": "Sanctum Beastwarden",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Sanctum Beastwarden\", granted upon completing the The Dawnlit Sanctum Bestiary page.",
+      "lore": "The city archivists bind a finished The Dawnlit Sanctum folio in gilt and enter the hunter's name in the margin.",
+      "acquisitionSource": "Defeat every The Dawnlit Sanctum monster, Crimson and Gleaming variant, and zone boss at least once. Grants the \"Sanctum Beastwarden\" title and +3% XP & drops against The Dawnlit Sanctum monsters.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "dawnlit_sanctum",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_zone_dawnlit_sanctum",
+        "kind": "collection",
+        "name": "Codex Page: The Dawnlit Sanctum"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_zone_dawnlit_sanctum",
+      "displayName": "Sanctum Beastwarden",
+      "howUnlocked": "Bestiary: Complete The Dawnlit Sanctum zone page (42 entries)",
+      "category": "bestiary_zone",
+      "sourceId": "bst_zone_dawnlit_sanctum",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Sanctum Beastwarden\", granted upon completing the The Dawnlit Sanctum Bestiary page.",
+        "lore": "The city archivists bind a finished The Dawnlit Sanctum folio in gilt and enter the hunter's name in the margin.",
+        "acquisitionSource": "Defeat every The Dawnlit Sanctum monster, Crimson and Gleaming variant, and zone boss at least once. Grants the \"Sanctum Beastwarden\" title and +3% XP & drops against The Dawnlit Sanctum monsters.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "dawnlit_sanctum"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_zone_emberroot_hollows",
+    "name": "Emberroot Stalker",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Emberroot Stalker\", granted upon completing the Emberroot Hollows Bestiary page.",
+      "lore": "The city archivists bind a finished Emberroot Hollows folio in gilt and enter the hunter's name in the margin.",
+      "acquisitionSource": "Defeat every Emberroot Hollows monster, Crimson and Gleaming variant, and zone boss at least once. Grants the \"Emberroot Stalker\" title and +3% XP & drops against Emberroot Hollows monsters.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "emberroot_hollows",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_zone_emberroot_hollows",
+        "kind": "collection",
+        "name": "Codex Page: Emberroot Hollows"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_zone_emberroot_hollows",
+      "displayName": "Emberroot Stalker",
+      "howUnlocked": "Bestiary: Complete Emberroot Hollows zone page (42 entries)",
+      "category": "bestiary_zone",
+      "sourceId": "bst_zone_emberroot_hollows",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Emberroot Stalker\", granted upon completing the Emberroot Hollows Bestiary page.",
+        "lore": "The city archivists bind a finished Emberroot Hollows folio in gilt and enter the hunter's name in the margin.",
+        "acquisitionSource": "Defeat every Emberroot Hollows monster, Crimson and Gleaming variant, and zone boss at least once. Grants the \"Emberroot Stalker\" title and +3% XP & drops against Emberroot Hollows monsters.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "emberroot_hollows"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_zone_galehollow_canopy",
+    "name": "Canopy Lorewarden",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Canopy Lorewarden\", granted upon completing the The Galehollow Canopy Bestiary page.",
+      "lore": "The city archivists bind a finished The Galehollow Canopy folio in gilt and enter the hunter's name in the margin.",
+      "acquisitionSource": "Defeat every The Galehollow Canopy monster, Crimson and Gleaming variant, and zone boss at least once. Grants the \"Canopy Lorewarden\" title and +3% XP & drops against The Galehollow Canopy monsters.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "galehollow_canopy",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_zone_galehollow_canopy",
+        "kind": "collection",
+        "name": "Codex Page: The Galehollow Canopy"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_zone_galehollow_canopy",
+      "displayName": "Canopy Lorewarden",
+      "howUnlocked": "Bestiary: Complete The Galehollow Canopy zone page (42 entries)",
+      "category": "bestiary_zone",
+      "sourceId": "bst_zone_galehollow_canopy",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Canopy Lorewarden\", granted upon completing the The Galehollow Canopy Bestiary page.",
+        "lore": "The city archivists bind a finished The Galehollow Canopy folio in gilt and enter the hunter's name in the margin.",
+        "acquisitionSource": "Defeat every The Galehollow Canopy monster, Crimson and Gleaming variant, and zone boss at least once. Grants the \"Canopy Lorewarden\" title and +3% XP & drops against The Galehollow Canopy monsters.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "galehollow_canopy"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_zone_ironspire_vaults",
+    "name": "Ironspire Beastwarden",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Ironspire Beastwarden\", granted upon completing the The Ironspire Vaults Bestiary page.",
+      "lore": "The city archivists bind a finished The Ironspire Vaults folio in gilt and enter the hunter's name in the margin.",
+      "acquisitionSource": "Defeat every The Ironspire Vaults monster, Crimson and Gleaming variant, and zone boss at least once. Grants the \"Ironspire Beastwarden\" title and +3% XP & drops against The Ironspire Vaults monsters.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "ironspire_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_zone_ironspire_vaults",
+        "kind": "collection",
+        "name": "Codex Page: The Ironspire Vaults"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_zone_ironspire_vaults",
+      "displayName": "Ironspire Beastwarden",
+      "howUnlocked": "Bestiary: Complete The Ironspire Vaults zone page (42 entries)",
+      "category": "bestiary_zone",
+      "sourceId": "bst_zone_ironspire_vaults",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Ironspire Beastwarden\", granted upon completing the The Ironspire Vaults Bestiary page.",
+        "lore": "The city archivists bind a finished The Ironspire Vaults folio in gilt and enter the hunter's name in the margin.",
+        "acquisitionSource": "Defeat every The Ironspire Vaults monster, Crimson and Gleaming variant, and zone boss at least once. Grants the \"Ironspire Beastwarden\" title and +3% XP & drops against The Ironspire Vaults monsters.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "ironspire_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_zone_prism_vaults",
+    "name": "Prism Bestiarist",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Prism Bestiarist\", granted upon completing the The Prism Vaults Bestiary page.",
+      "lore": "The city archivists bind a finished The Prism Vaults folio in gilt and enter the hunter's name in the margin.",
+      "acquisitionSource": "Defeat every The Prism Vaults monster, Crimson and Gleaming variant, and zone boss at least once. Grants the \"Prism Bestiarist\" title and +3% XP & drops against The Prism Vaults monsters.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "prism_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_zone_prism_vaults",
+        "kind": "collection",
+        "name": "Codex Page: The Prism Vaults"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_zone_prism_vaults",
+      "displayName": "Prism Bestiarist",
+      "howUnlocked": "Bestiary: Complete The Prism Vaults zone page (68 entries)",
+      "category": "bestiary_zone",
+      "sourceId": "bst_zone_prism_vaults",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Prism Bestiarist\", granted upon completing the The Prism Vaults Bestiary page.",
+        "lore": "The city archivists bind a finished The Prism Vaults folio in gilt and enter the hunter's name in the margin.",
+        "acquisitionSource": "Defeat every The Prism Vaults monster, Crimson and Gleaming variant, and zone boss at least once. Grants the \"Prism Bestiarist\" title and +3% XP & drops against The Prism Vaults monsters.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_zone_shattered_lumenworks",
+    "name": "Lumenworks Beastlord",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Lumenworks Beastlord\", granted upon completing the Shattered Lumenworks Bestiary page.",
+      "lore": "The city archivists bind a finished Shattered Lumenworks folio in gilt and enter the hunter's name in the margin.",
+      "acquisitionSource": "Defeat every Shattered Lumenworks monster, Crimson and Gleaming variant, and zone boss at least once. Grants the \"Lumenworks Beastlord\" title and +3% XP & drops against Shattered Lumenworks monsters.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "shattered_lumenworks",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_zone_shattered_lumenworks",
+        "kind": "collection",
+        "name": "Codex Page: Shattered Lumenworks"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_zone_shattered_lumenworks",
+      "displayName": "Lumenworks Beastlord",
+      "howUnlocked": "Bestiary: Complete Shattered Lumenworks zone page (42 entries)",
+      "category": "bestiary_zone",
+      "sourceId": "bst_zone_shattered_lumenworks",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Lumenworks Beastlord\", granted upon completing the Shattered Lumenworks Bestiary page.",
+        "lore": "The city archivists bind a finished Shattered Lumenworks folio in gilt and enter the hunter's name in the margin.",
+        "acquisitionSource": "Defeat every Shattered Lumenworks monster, Crimson and Gleaming variant, and zone boss at least once. Grants the \"Lumenworks Beastlord\" title and +3% XP & drops against Shattered Lumenworks monsters.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "shattered_lumenworks"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_bst_zone_sunken_causeway",
+    "name": "Causeway Huntmaster",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Causeway Huntmaster\", granted upon completing the Sunken Causeway Bestiary page.",
+      "lore": "The city archivists bind a finished Sunken Causeway folio in gilt and enter the hunter's name in the margin.",
+      "acquisitionSource": "Defeat every Sunken Causeway monster, Crimson and Gleaming variant, and zone boss at least once. Grants the \"Causeway Huntmaster\" title and +3% XP & drops against Sunken Causeway monsters.",
+      "tags": [
+        "bestiary",
+        "cosmetic",
+        "sunken_causeway",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bst_zone_sunken_causeway",
+        "kind": "collection",
+        "name": "Codex Page: Sunken Causeway"
+      }
+    ],
+    "data": {
+      "titleId": "title_bst_zone_sunken_causeway",
+      "displayName": "Causeway Huntmaster",
+      "howUnlocked": "Bestiary: Complete Sunken Causeway zone page (42 entries)",
+      "category": "bestiary_zone",
+      "sourceId": "bst_zone_sunken_causeway",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Causeway Huntmaster\", granted upon completing the Sunken Causeway Bestiary page.",
+        "lore": "The city archivists bind a finished Sunken Causeway folio in gilt and enter the hunter's name in the margin.",
+        "acquisitionSource": "Defeat every Sunken Causeway monster, Crimson and Gleaming variant, and zone boss at least once. Grants the \"Causeway Huntmaster\" title and +3% XP & drops against Sunken Causeway monsters.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "bestiary",
+          "sunken_causeway"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_circuit_breaker",
+    "name": "Circuit Breaker",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Circuit Breaker\", unlocked by claiming the Architect Unmade achievement.",
+      "lore": "Commemorates silencing the runaway central conduit.",
+      "acquisitionSource": "Achievement (Architect Unmade): Shattered Lumenworks Boss Clear.",
+      "tags": [
+        "achievement",
+        "combat",
+        "cosmetic",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_lumenworks_architect",
+        "kind": "achievement",
+        "name": "Architect Unmade"
+      }
+    ],
+    "data": {
+      "titleId": "title_circuit_breaker",
+      "displayName": "Circuit Breaker",
+      "howUnlocked": "Achievement: Architect Unmade (Shattered Lumenworks Boss Clear.)",
+      "category": "achievement",
+      "sourceId": "ach_lumenworks_architect",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Circuit Breaker\", unlocked by claiming the Architect Unmade achievement.",
+        "lore": "Commemorates silencing the runaway central conduit.",
+        "acquisitionSource": "Achievement (Architect Unmade): Shattered Lumenworks Boss Clear.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "combat"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_col_dawnlit_sanctum",
+    "name": "Sanctum Cantor",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Sanctum Cantor\", awarded for charting half of The Dawnlit Sanctum's Collection Log.",
+      "lore": "Catalogers of the The Dawnlit Sanctum ledger mark their seals with the \"Sanctum Cantor\" honorific.",
+      "acquisitionSource": "Claim the 50% Collection Log milestone in The Dawnlit Sanctum.",
+      "tags": [
+        "collection",
+        "cosmetic",
+        "dawnlit_sanctum",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "dawnlit_sanctum",
+        "kind": "zone",
+        "name": "The Dawnlit Sanctum"
+      }
+    ],
+    "data": {
+      "titleId": "title_col_dawnlit_sanctum",
+      "displayName": "Sanctum Cantor",
+      "howUnlocked": "Reach 50% Collection Log in The Dawnlit Sanctum",
+      "category": "collection_zone",
+      "sourceId": "dawnlit_sanctum",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Sanctum Cantor\", awarded for charting half of The Dawnlit Sanctum's Collection Log.",
+        "lore": "Catalogers of the The Dawnlit Sanctum ledger mark their seals with the \"Sanctum Cantor\" honorific.",
+        "acquisitionSource": "Claim the 50% Collection Log milestone in The Dawnlit Sanctum.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "collection",
+          "dawnlit_sanctum"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_col_emberroot_hollows",
+    "name": "Emberroot Chronicler",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Emberroot Chronicler\", awarded for charting half of Emberroot Hollows's Collection Log.",
+      "lore": "Catalogers of the Emberroot Hollows ledger mark their seals with the \"Emberroot Chronicler\" honorific.",
+      "acquisitionSource": "Claim the 50% Collection Log milestone in Emberroot Hollows.",
+      "tags": [
+        "collection",
+        "cosmetic",
+        "emberroot_hollows",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "emberroot_hollows",
+        "kind": "zone",
+        "name": "Emberroot Hollows"
+      }
+    ],
+    "data": {
+      "titleId": "title_col_emberroot_hollows",
+      "displayName": "Emberroot Chronicler",
+      "howUnlocked": "Reach 50% Collection Log in Emberroot Hollows",
+      "category": "collection_zone",
+      "sourceId": "emberroot_hollows",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Emberroot Chronicler\", awarded for charting half of Emberroot Hollows's Collection Log.",
+        "lore": "Catalogers of the Emberroot Hollows ledger mark their seals with the \"Emberroot Chronicler\" honorific.",
+        "acquisitionSource": "Claim the 50% Collection Log milestone in Emberroot Hollows.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "collection",
+          "emberroot_hollows"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_col_galehollow_canopy",
+    "name": "Galehollow Tracker",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Galehollow Tracker\", awarded for charting half of The Galehollow Canopy's Collection Log.",
+      "lore": "Catalogers of the The Galehollow Canopy ledger mark their seals with the \"Galehollow Tracker\" honorific.",
+      "acquisitionSource": "Claim the 50% Collection Log milestone in The Galehollow Canopy.",
+      "tags": [
+        "collection",
+        "cosmetic",
+        "galehollow_canopy",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "galehollow_canopy",
+        "kind": "zone",
+        "name": "The Galehollow Canopy"
+      }
+    ],
+    "data": {
+      "titleId": "title_col_galehollow_canopy",
+      "displayName": "Galehollow Tracker",
+      "howUnlocked": "Reach 50% Collection Log in The Galehollow Canopy",
+      "category": "collection_zone",
+      "sourceId": "galehollow_canopy",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Galehollow Tracker\", awarded for charting half of The Galehollow Canopy's Collection Log.",
+        "lore": "Catalogers of the The Galehollow Canopy ledger mark their seals with the \"Galehollow Tracker\" honorific.",
+        "acquisitionSource": "Claim the 50% Collection Log milestone in The Galehollow Canopy.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "collection",
+          "galehollow_canopy"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_col_ironspire_vaults",
+    "name": "Ironspire Archivist",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Ironspire Archivist\", awarded for charting half of The Ironspire Vaults's Collection Log.",
+      "lore": "Catalogers of the The Ironspire Vaults ledger mark their seals with the \"Ironspire Archivist\" honorific.",
+      "acquisitionSource": "Claim the 50% Collection Log milestone in The Ironspire Vaults.",
+      "tags": [
+        "collection",
+        "cosmetic",
+        "ironspire_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ironspire_vaults",
+        "kind": "zone",
+        "name": "The Ironspire Vaults"
+      }
+    ],
+    "data": {
+      "titleId": "title_col_ironspire_vaults",
+      "displayName": "Ironspire Archivist",
+      "howUnlocked": "Reach 50% Collection Log in The Ironspire Vaults",
+      "category": "collection_zone",
+      "sourceId": "ironspire_vaults",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Ironspire Archivist\", awarded for charting half of The Ironspire Vaults's Collection Log.",
+        "lore": "Catalogers of the The Ironspire Vaults ledger mark their seals with the \"Ironspire Archivist\" honorific.",
+        "acquisitionSource": "Claim the 50% Collection Log milestone in The Ironspire Vaults.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "collection",
+          "ironspire_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_col_prism_vaults",
+    "name": "Prism Cataloger",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Prism Cataloger\", awarded for charting half of The Prism Vaults's Collection Log.",
+      "lore": "Catalogers of the The Prism Vaults ledger mark their seals with the \"Prism Cataloger\" honorific.",
+      "acquisitionSource": "Claim the 50% Collection Log milestone in The Prism Vaults.",
+      "tags": [
+        "collection",
+        "cosmetic",
+        "prism_vaults",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "prism_vaults",
+        "kind": "zone",
+        "name": "The Prism Vaults"
+      }
+    ],
+    "data": {
+      "titleId": "title_col_prism_vaults",
+      "displayName": "Prism Cataloger",
+      "howUnlocked": "Reach 50% Collection Log in The Prism Vaults",
+      "category": "collection_zone",
+      "sourceId": "prism_vaults",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Prism Cataloger\", awarded for charting half of The Prism Vaults's Collection Log.",
+        "lore": "Catalogers of the The Prism Vaults ledger mark their seals with the \"Prism Cataloger\" honorific.",
+        "acquisitionSource": "Claim the 50% Collection Log milestone in The Prism Vaults.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "collection",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_col_shattered_lumenworks",
+    "name": "Lumenworks Curator",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Lumenworks Curator\", awarded for charting half of Shattered Lumenworks's Collection Log.",
+      "lore": "Catalogers of the Shattered Lumenworks ledger mark their seals with the \"Lumenworks Curator\" honorific.",
+      "acquisitionSource": "Claim the 50% Collection Log milestone in Shattered Lumenworks.",
+      "tags": [
+        "collection",
+        "cosmetic",
+        "shattered_lumenworks",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "shattered_lumenworks",
+        "kind": "zone",
+        "name": "Shattered Lumenworks"
+      }
+    ],
+    "data": {
+      "titleId": "title_col_shattered_lumenworks",
+      "displayName": "Lumenworks Curator",
+      "howUnlocked": "Reach 50% Collection Log in Shattered Lumenworks",
+      "category": "collection_zone",
+      "sourceId": "shattered_lumenworks",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Lumenworks Curator\", awarded for charting half of Shattered Lumenworks's Collection Log.",
+        "lore": "Catalogers of the Shattered Lumenworks ledger mark their seals with the \"Lumenworks Curator\" honorific.",
+        "acquisitionSource": "Claim the 50% Collection Log milestone in Shattered Lumenworks.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "collection",
+          "shattered_lumenworks"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_col_sunken_causeway",
+    "name": "Causeway Surveyor",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Causeway Surveyor\", awarded for charting half of Sunken Causeway's Collection Log.",
+      "lore": "Catalogers of the Sunken Causeway ledger mark their seals with the \"Causeway Surveyor\" honorific.",
+      "acquisitionSource": "Claim the 50% Collection Log milestone in Sunken Causeway.",
+      "tags": [
+        "collection",
+        "cosmetic",
+        "sunken_causeway",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "sunken_causeway",
+        "kind": "zone",
+        "name": "Sunken Causeway"
+      }
+    ],
+    "data": {
+      "titleId": "title_col_sunken_causeway",
+      "displayName": "Causeway Surveyor",
+      "howUnlocked": "Reach 50% Collection Log in Sunken Causeway",
+      "category": "collection_zone",
+      "sourceId": "sunken_causeway",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Causeway Surveyor\", awarded for charting half of Sunken Causeway's Collection Log.",
+        "lore": "Catalogers of the Sunken Causeway ledger mark their seals with the \"Causeway Surveyor\" honorific.",
+        "acquisitionSource": "Claim the 50% Collection Log milestone in Sunken Causeway.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "collection",
+          "sunken_causeway"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_flawless_tactician",
+    "name": "Flawless Tactician",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Flawless Tactician\", unlocked by claiming the Flawless Clear achievement.",
+      "lore": "Fast turns, clean defense, and full exploration earn top marks.",
+      "acquisitionSource": "Achievement (Flawless Clear): Delve: finish with Run Grade S.",
+      "tags": [
+        "achievement",
+        "combat",
+        "cosmetic",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_s_grade_run",
+        "kind": "achievement",
+        "name": "Flawless Clear"
+      }
+    ],
+    "data": {
+      "titleId": "title_flawless_tactician",
+      "displayName": "Flawless Tactician",
+      "howUnlocked": "Achievement: Flawless Clear (Delve: finish with Run Grade S.)",
+      "category": "achievement",
+      "sourceId": "ach_s_grade_run",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Flawless Tactician\", unlocked by claiming the Flawless Clear achievement.",
+        "lore": "Fast turns, clean defense, and full exploration earn top marks.",
+        "acquisitionSource": "Achievement (Flawless Clear): Delve: finish with Run Grade S.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "combat"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_gather_apprentice_foraging",
+    "name": "Apprentice Forager",
+    "wiki": {
+      "wikiDescription": "Gathering title earned at foraging level 30.",
+      "lore": "Recognized across the five cities as a Apprentice Forager.",
+      "acquisitionSource": "Gathering (foraging Lv 30)",
+      "tags": [
+        "foraging",
+        "gathering",
+        "title"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "titleId": "title_gather_apprentice_foraging",
+      "displayName": "Apprentice Forager",
+      "howUnlocked": "Reach Foraging Lv 30.",
+      "category": "gathering",
+      "sourceId": "foraging_30",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Gathering title earned at foraging level 30.",
+        "lore": "Recognized across the five cities as a Apprentice Forager.",
+        "acquisitionSource": "Gathering (foraging Lv 30)",
+        "tags": [
+          "title",
+          "gathering",
+          "foraging"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_gather_apprentice_mining",
+    "name": "Apprentice Miner",
+    "wiki": {
+      "wikiDescription": "Gathering title earned at mining level 30.",
+      "lore": "Recognized across the five cities as a Apprentice Miner.",
+      "acquisitionSource": "Gathering (mining Lv 30)",
+      "tags": [
+        "gathering",
+        "mining",
+        "title"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "titleId": "title_gather_apprentice_mining",
+      "displayName": "Apprentice Miner",
+      "howUnlocked": "Reach Mining Lv 30.",
+      "category": "gathering",
+      "sourceId": "mining_30",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Gathering title earned at mining level 30.",
+        "lore": "Recognized across the five cities as a Apprentice Miner.",
+        "acquisitionSource": "Gathering (mining Lv 30)",
+        "tags": [
+          "title",
+          "gathering",
+          "mining"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_gather_apprentice_woodcutting",
+    "name": "Apprentice Woodcutter",
+    "wiki": {
+      "wikiDescription": "Gathering title earned at woodcutting level 30.",
+      "lore": "Recognized across the five cities as a Apprentice Woodcutter.",
+      "acquisitionSource": "Gathering (woodcutting Lv 30)",
+      "tags": [
+        "gathering",
+        "title",
+        "woodcutting"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "titleId": "title_gather_apprentice_woodcutting",
+      "displayName": "Apprentice Woodcutter",
+      "howUnlocked": "Reach Woodcutting Lv 30.",
+      "category": "gathering",
+      "sourceId": "woodcutting_30",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Gathering title earned at woodcutting level 30.",
+        "lore": "Recognized across the five cities as a Apprentice Woodcutter.",
+        "acquisitionSource": "Gathering (woodcutting Lv 30)",
+        "tags": [
+          "title",
+          "gathering",
+          "woodcutting"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_gather_journeyman_foraging",
+    "name": "Journeyman Forager",
+    "wiki": {
+      "wikiDescription": "Gathering title earned at foraging level 50.",
+      "lore": "Recognized across the five cities as a Journeyman Forager.",
+      "acquisitionSource": "Gathering (foraging Lv 50)",
+      "tags": [
+        "foraging",
+        "gathering",
+        "title"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "titleId": "title_gather_journeyman_foraging",
+      "displayName": "Journeyman Forager",
+      "howUnlocked": "Reach Foraging Lv 50.",
+      "category": "gathering",
+      "sourceId": "foraging_50",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Gathering title earned at foraging level 50.",
+        "lore": "Recognized across the five cities as a Journeyman Forager.",
+        "acquisitionSource": "Gathering (foraging Lv 50)",
+        "tags": [
+          "title",
+          "gathering",
+          "foraging"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_gather_journeyman_mining",
+    "name": "Journeyman Miner",
+    "wiki": {
+      "wikiDescription": "Gathering title earned at mining level 50.",
+      "lore": "Recognized across the five cities as a Journeyman Miner.",
+      "acquisitionSource": "Gathering (mining Lv 50)",
+      "tags": [
+        "gathering",
+        "mining",
+        "title"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "titleId": "title_gather_journeyman_mining",
+      "displayName": "Journeyman Miner",
+      "howUnlocked": "Reach Mining Lv 50.",
+      "category": "gathering",
+      "sourceId": "mining_50",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Gathering title earned at mining level 50.",
+        "lore": "Recognized across the five cities as a Journeyman Miner.",
+        "acquisitionSource": "Gathering (mining Lv 50)",
+        "tags": [
+          "title",
+          "gathering",
+          "mining"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_gather_journeyman_woodcutting",
+    "name": "Journeyman Woodcutter",
+    "wiki": {
+      "wikiDescription": "Gathering title earned at woodcutting level 50.",
+      "lore": "Recognized across the five cities as a Journeyman Woodcutter.",
+      "acquisitionSource": "Gathering (woodcutting Lv 50)",
+      "tags": [
+        "gathering",
+        "title",
+        "woodcutting"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "titleId": "title_gather_journeyman_woodcutting",
+      "displayName": "Journeyman Woodcutter",
+      "howUnlocked": "Reach Woodcutting Lv 50.",
+      "category": "gathering",
+      "sourceId": "woodcutting_50",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Gathering title earned at woodcutting level 50.",
+        "lore": "Recognized across the five cities as a Journeyman Woodcutter.",
+        "acquisitionSource": "Gathering (woodcutting Lv 50)",
+        "tags": [
+          "title",
+          "gathering",
+          "woodcutting"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_gather_master_foraging",
+    "name": "Master Forager",
+    "wiki": {
+      "wikiDescription": "Gathering title earned at foraging level 100.",
+      "lore": "Recognized across the five cities as a Master Forager.",
+      "acquisitionSource": "Gathering (foraging Lv 100)",
+      "tags": [
+        "foraging",
+        "gathering",
+        "title"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "titleId": "title_gather_master_foraging",
+      "displayName": "Master Forager",
+      "howUnlocked": "Reach Foraging Lv 100.",
+      "category": "gathering",
+      "sourceId": "foraging_100",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Gathering title earned at foraging level 100.",
+        "lore": "Recognized across the five cities as a Master Forager.",
+        "acquisitionSource": "Gathering (foraging Lv 100)",
+        "tags": [
+          "title",
+          "gathering",
+          "foraging"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_gather_master_mining",
+    "name": "Master Miner",
+    "wiki": {
+      "wikiDescription": "Gathering title earned at mining level 100.",
+      "lore": "Recognized across the five cities as a Master Miner.",
+      "acquisitionSource": "Gathering (mining Lv 100)",
+      "tags": [
+        "gathering",
+        "mining",
+        "title"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "titleId": "title_gather_master_mining",
+      "displayName": "Master Miner",
+      "howUnlocked": "Reach Mining Lv 100.",
+      "category": "gathering",
+      "sourceId": "mining_100",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Gathering title earned at mining level 100.",
+        "lore": "Recognized across the five cities as a Master Miner.",
+        "acquisitionSource": "Gathering (mining Lv 100)",
+        "tags": [
+          "title",
+          "gathering",
+          "mining"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_gather_master_woodcutting",
+    "name": "Master Woodcutter",
+    "wiki": {
+      "wikiDescription": "Gathering title earned at woodcutting level 100.",
+      "lore": "Recognized across the five cities as a Master Woodcutter.",
+      "acquisitionSource": "Gathering (woodcutting Lv 100)",
+      "tags": [
+        "gathering",
+        "title",
+        "woodcutting"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "titleId": "title_gather_master_woodcutting",
+      "displayName": "Master Woodcutter",
+      "howUnlocked": "Reach Woodcutting Lv 100.",
+      "category": "gathering",
+      "sourceId": "woodcutting_100",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Gathering title earned at woodcutting level 100.",
+        "lore": "Recognized across the five cities as a Master Woodcutter.",
+        "acquisitionSource": "Gathering (woodcutting Lv 100)",
+        "tags": [
+          "title",
+          "gathering",
+          "woodcutting"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_grand_archivist",
+    "name": "Grand Archivist",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Grand Archivist\", unlocked by claiming the Grand Archivist achievement.",
+      "lore": "Curators in Solstice consult your notes on rare Rift relics.",
+      "acquisitionSource": "Achievement (Grand Archivist): Collection: 75 discovered entries.",
+      "tags": [
+        "achievement",
+        "collection",
+        "cosmetic",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_collection_75",
+        "kind": "achievement",
+        "name": "Grand Archivist"
+      }
+    ],
+    "data": {
+      "titleId": "title_grand_archivist",
+      "displayName": "Grand Archivist",
+      "howUnlocked": "Achievement: Grand Archivist (Collection: 75 discovered entries.)",
+      "category": "achievement",
+      "sourceId": "ach_collection_75",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Grand Archivist\", unlocked by claiming the Grand Archivist achievement.",
+        "lore": "Curators in Solstice consult your notes on rare Rift relics.",
+        "acquisitionSource": "Achievement (Grand Archivist): Collection: 75 discovered entries.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "collection"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_iron_reflex",
+    "name": "Iron Reflex",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Iron Reflex\", unlocked by claiming the Iron Reflex achievement.",
+      "lore": "Calm breath and steady steel blunt even telegraphed slams.",
+      "acquisitionSource": "Achievement (Iron Reflex): Combat: execute 25 Perfect Blocks.",
+      "tags": [
+        "achievement",
+        "combat",
+        "cosmetic",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_perfect_block_25",
+        "kind": "achievement",
+        "name": "Iron Reflex"
+      }
+    ],
+    "data": {
+      "titleId": "title_iron_reflex",
+      "displayName": "Iron Reflex",
+      "howUnlocked": "Achievement: Iron Reflex (Combat: execute 25 Perfect Blocks.)",
+      "category": "achievement",
+      "sourceId": "ach_perfect_block_25",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Iron Reflex\", unlocked by claiming the Iron Reflex achievement.",
+        "lore": "Calm breath and steady steel blunt even telegraphed slams.",
+        "acquisitionSource": "Achievement (Iron Reflex): Combat: execute 25 Perfect Blocks.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "combat"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_lantern_initiate",
+    "name": "Lantern Initiate",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Lantern Initiate\", unlocked by claiming the Lantern Initiate achievement.",
+      "lore": "Even seasoned delvers still trace the chalk arrows outside Ironwood Gate before crossing deeper rifts.",
+      "acquisitionSource": "Achievement (Lantern Initiate): Starter city and Ironwood Outskirts field orientation.",
+      "tags": [
+        "achievement",
+        "cosmetic",
+        "exploration",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_tutorial_graduate",
+        "kind": "achievement",
+        "name": "Lantern Initiate"
+      }
+    ],
+    "data": {
+      "titleId": "title_lantern_initiate",
+      "displayName": "Lantern Initiate",
+      "howUnlocked": "Achievement: Lantern Initiate (Starter city and Ironwood Outskirts field orientation.)",
+      "category": "achievement",
+      "sourceId": "ach_tutorial_graduate",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Lantern Initiate\", unlocked by claiming the Lantern Initiate achievement.",
+        "lore": "Even seasoned delvers still trace the chalk arrows outside Ironwood Gate before crossing deeper rifts.",
+        "acquisitionSource": "Achievement (Lantern Initiate): Starter city and Ironwood Outskirts field orientation.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "exploration"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_loose_thread",
+    "name": "Loose Thread",
+    "wiki": {
+      "wikiDescription": "Equippable hero title for finding every loose thread hidden in Glaris, Steel Watch, Vesperwood, Runewick, Sunhaven and Solstice.",
+      "lore": "You read everything. Everything has been noted.",
+      "acquisitionSource": "Read each city's plaque, book and sign, and hear its motto spoken (4 per city, 24 in total).",
+      "tags": [
+        "cosmetic",
+        "discovery",
+        "title"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "titleId": "title_loose_thread",
+      "displayName": "Loose Thread",
+      "howUnlocked": "Find all 24 loose threads in the six cities.",
+      "category": "discovery",
+      "sourceId": "city_secrets",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title for finding every loose thread hidden in Glaris, Steel Watch, Vesperwood, Runewick, Sunhaven and Solstice.",
+        "lore": "You read everything. Everything has been noted.",
+        "acquisitionSource": "Read each city's plaque, book and sign, and hear its motto spoken (4 per city, 24 in total).",
+        "tags": [
+          "cosmetic",
+          "title",
+          "discovery"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_lorekeeper",
+    "name": "Lorekeeper",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Lorekeeper\", unlocked by claiming the Lorekeeper of Beasts achievement.",
+      "lore": "Every weakness, element, and telegraph committed to memory.",
+      "acquisitionSource": "Achievement (Lorekeeper of Beasts): Bestiary: 20 enemies at Tier 3+.",
+      "tags": [
+        "achievement",
+        "collection",
+        "cosmetic",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_bestiary_master_20",
+        "kind": "achievement",
+        "name": "Lorekeeper of Beasts"
+      }
+    ],
+    "data": {
+      "titleId": "title_lorekeeper",
+      "displayName": "Lorekeeper",
+      "howUnlocked": "Achievement: Lorekeeper of Beasts (Bestiary: 20 enemies at Tier 3+.)",
+      "category": "achievement",
+      "sourceId": "ach_bestiary_master_20",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Lorekeeper\", unlocked by claiming the Lorekeeper of Beasts achievement.",
+        "lore": "Every weakness, element, and telegraph committed to memory.",
+        "acquisitionSource": "Achievement (Lorekeeper of Beasts): Bestiary: 20 enemies at Tier 3+.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "collection"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_master_cartographer",
+    "name": "Master Cartographer",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Master Cartographer\", unlocked by claiming the Master Cartographer achievement.",
+      "lore": "Your survey ink maps corridors even the old guilds forgot.",
+      "acquisitionSource": "Achievement (Master Cartographer): Delve: reach 100% map completion 10 times.",
+      "tags": [
+        "achievement",
+        "cosmetic",
+        "exploration",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_map_100_10",
+        "kind": "achievement",
+        "name": "Master Cartographer"
+      }
+    ],
+    "data": {
+      "titleId": "title_master_cartographer",
+      "displayName": "Master Cartographer",
+      "howUnlocked": "Achievement: Master Cartographer (Delve: reach 100% map completion 10 times.)",
+      "category": "achievement",
+      "sourceId": "ach_map_100_10",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Master Cartographer\", unlocked by claiming the Master Cartographer achievement.",
+        "lore": "Your survey ink maps corridors even the old guilds forgot.",
+        "acquisitionSource": "Achievement (Master Cartographer): Delve: reach 100% map completion 10 times.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "exploration"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_quest_fen_warden",
+    "name": "Fen-Warden",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Fen-Warden\", awarded for completing Quest 2.2 — Tidegate Reclamation.",
+      "lore": "Secures the eastern Tidegate pass into Emberroot Thicket and grants the Fen-Warden title.",
+      "acquisitionSource": "Complete \"Quest 2.2 — Tidegate Reclamation\" from Warden-Mayor Sylvan Reed (Lv 28+).",
+      "tags": [
+        "cosmetic",
+        "quest",
+        "title",
+        "vesperwood"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "quest_vesperwood_2_2",
+        "kind": "quest",
+        "name": "Quest 2.2 — Tidegate Reclamation"
+      }
+    ],
+    "data": {
+      "titleId": "title_quest_fen_warden",
+      "displayName": "Fen-Warden",
+      "howUnlocked": "Quest: Quest 2.2 — Tidegate Reclamation (Warden-Mayor Sylvan Reed, Lv 28+)",
+      "category": "quest",
+      "sourceId": "quest_vesperwood_2_2",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Fen-Warden\", awarded for completing Quest 2.2 — Tidegate Reclamation.",
+        "lore": "Secures the eastern Tidegate pass into Emberroot Thicket and grants the Fen-Warden title.",
+        "acquisitionSource": "Complete \"Quest 2.2 — Tidegate Reclamation\" from Warden-Mayor Sylvan Reed (Lv 28+).",
+        "tags": [
+          "cosmetic",
+          "title",
+          "quest",
+          "vesperwood"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_quest_loomsunderer",
+    "name": "Loom-Sunderer",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Loom-Sunderer\", awarded for completing Act IV — The Opacian Finale.",
+      "lore": "Act IV capstone: Vaelithor, Shattered Crown holds the final echo of the Opacian.",
+      "acquisitionSource": "Complete \"Act IV — The Opacian Finale\" from Lord Chancellor Aurelius Vance (Lv 100+).",
+      "tags": [
+        "cosmetic",
+        "quest",
+        "solstice",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "quest_solstice_4_1",
+        "kind": "quest",
+        "name": "Act IV — The Opacian Finale"
+      }
+    ],
+    "data": {
+      "titleId": "title_quest_loomsunderer",
+      "displayName": "Loom-Sunderer",
+      "howUnlocked": "Quest: Act IV — The Opacian Finale (Lord Chancellor Aurelius Vance, Lv 100+)",
+      "category": "quest",
+      "sourceId": "quest_solstice_4_1",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Loom-Sunderer\", awarded for completing Act IV — The Opacian Finale.",
+        "lore": "Act IV capstone: Vaelithor, Shattered Crown holds the final echo of the Opacian.",
+        "acquisitionSource": "Complete \"Act IV — The Opacian Finale\" from Lord Chancellor Aurelius Vance (Lv 100+).",
+        "tags": [
+          "cosmetic",
+          "title",
+          "quest",
+          "solstice"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_quest_oathsworn",
+    "name": "Oathsworn",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Oathsworn\", awarded for completing Quest 2.3 — Seek Your Calling.",
+      "lore": "Guides Lv 48-50 veterans to their canonical Class Specialization Trainer ahead of Lv 50 Specialization and the Sunhaven campaign.",
+      "acquisitionSource": "Complete \"Quest 2.3 — Seek Your Calling\" from Forge-Mayor Hilda Ironheart (Lv 48+).",
+      "tags": [
+        "cosmetic",
+        "quest",
+        "steel_watch",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "quest_steel_watch_2_5",
+        "kind": "quest",
+        "name": "Quest 2.3 — Seek Your Calling"
+      }
+    ],
+    "data": {
+      "titleId": "title_quest_oathsworn",
+      "displayName": "Oathsworn",
+      "howUnlocked": "Quest: Quest 2.3 — Seek Your Calling (Forge-Mayor Hilda Ironheart, Lv 48+)",
+      "category": "quest",
+      "sourceId": "quest_steel_watch_2_5",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Oathsworn\", awarded for completing Quest 2.3 — Seek Your Calling.",
+        "lore": "Guides Lv 48-50 veterans to their canonical Class Specialization Trainer ahead of Lv 50 Specialization and the Sunhaven campaign.",
+        "acquisitionSource": "Complete \"Quest 2.3 — Seek Your Calling\" from Forge-Mayor Hilda Ironheart (Lv 48+).",
+        "tags": [
+          "cosmetic",
+          "title",
+          "quest",
+          "steel_watch"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_quest_steppe_breaker",
+    "name": "Steppe-Breaker",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Steppe-Breaker\", awarded for completing Quest 2.2 — Crucible of Tempest Bluff.",
+      "lore": "Final Steel Watch field and rift proving trial before Lv 50 class specialization.",
+      "acquisitionSource": "Complete \"Quest 2.2 — Crucible of Tempest Bluff\" from Forge-Mayor Hilda Ironheart (Lv 45+).",
+      "tags": [
+        "cosmetic",
+        "quest",
+        "steel_watch",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "quest_steel_watch_2_4",
+        "kind": "quest",
+        "name": "Quest 2.2 — Crucible of Tempest Bluff"
+      }
+    ],
+    "data": {
+      "titleId": "title_quest_steppe_breaker",
+      "displayName": "Steppe-Breaker",
+      "howUnlocked": "Quest: Quest 2.2 — Crucible of Tempest Bluff (Forge-Mayor Hilda Ironheart, Lv 45+)",
+      "category": "quest",
+      "sourceId": "quest_steel_watch_2_4",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Steppe-Breaker\", awarded for completing Quest 2.2 — Crucible of Tempest Bluff.",
+        "lore": "Final Steel Watch field and rift proving trial before Lv 50 class specialization.",
+        "acquisitionSource": "Complete \"Quest 2.2 — Crucible of Tempest Bluff\" from Forge-Mayor Hilda Ironheart (Lv 45+).",
+        "tags": [
+          "cosmetic",
+          "title",
+          "quest",
+          "steel_watch"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_rift_slayer",
+    "name": "Rift Slayer",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Rift Slayer\", unlocked by claiming the Rift Hunter achievement.",
+      "lore": "A hundred notches along the blade keep the corridors open.",
+      "acquisitionSource": "Achievement (Rift Hunter): Combat: defeat 100 enemies.",
+      "tags": [
+        "achievement",
+        "combat",
+        "cosmetic",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_slayer_100",
+        "kind": "achievement",
+        "name": "Rift Hunter"
+      }
+    ],
+    "data": {
+      "titleId": "title_rift_slayer",
+      "displayName": "Rift Slayer",
+      "howUnlocked": "Achievement: Rift Hunter (Combat: defeat 100 enemies.)",
+      "category": "achievement",
+      "sourceId": "ach_slayer_100",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Rift Slayer\", unlocked by claiming the Rift Hunter achievement.",
+        "lore": "A hundred notches along the blade keep the corridors open.",
+        "acquisitionSource": "Achievement (Rift Hunter): Combat: defeat 100 enemies.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "combat"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_runesmith",
+    "name": "Runesmith",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Runesmith\", unlocked by claiming the Runesmith achievement.",
+      "lore": "Mastery of rune inlays turns good steel into bespoke armaments.",
+      "acquisitionSource": "Achievement (Runesmith): Forge: reroll 15 affixes.",
+      "tags": [
+        "achievement",
+        "cosmetic",
+        "forge",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_reroll_15",
+        "kind": "achievement",
+        "name": "Runesmith"
+      }
+    ],
+    "data": {
+      "titleId": "title_runesmith",
+      "displayName": "Runesmith",
+      "howUnlocked": "Achievement: Runesmith (Forge: reroll 15 affixes.)",
+      "category": "achievement",
+      "sourceId": "ach_reroll_15",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Runesmith\", unlocked by claiming the Runesmith achievement.",
+        "lore": "Mastery of rune inlays turns good steel into bespoke armaments.",
+        "acquisitionSource": "Achievement (Runesmith): Forge: reroll 15 affixes.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "forge"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_setbearer",
+    "name": "Setbearer",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Setbearer\", unlocked by claiming the Complete Regalia achievement.",
+      "lore": "All five pieces aligned hum with resonant set magic.",
+      "acquisitionSource": "Achievement (Complete Regalia): Collection: complete any 5-piece zone set.",
+      "tags": [
+        "achievement",
+        "collection",
+        "cosmetic",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_full_zone_set",
+        "kind": "achievement",
+        "name": "Complete Regalia"
+      }
+    ],
+    "data": {
+      "titleId": "title_setbearer",
+      "displayName": "Setbearer",
+      "howUnlocked": "Achievement: Complete Regalia (Collection: complete any 5-piece zone set.)",
+      "category": "achievement",
+      "sourceId": "ach_full_zone_set",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Setbearer\", unlocked by claiming the Complete Regalia achievement.",
+        "lore": "All five pieces aligned hum with resonant set magic.",
+        "acquisitionSource": "Achievement (Complete Regalia): Collection: complete any 5-piece zone set.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "collection"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_solstice_herald",
+    "name": "Solstice Herald",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Solstice Herald\", unlocked by claiming the Solstice Herald achievement.",
+      "lore": "Seven daily surges mastered under shifting Rift rules.",
+      "acquisitionSource": "Achievement (Solstice Herald): Delve: clear 7 Featured Rifts.",
+      "tags": [
+        "achievement",
+        "cosmetic",
+        "exploration",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_featured_rift_7",
+        "kind": "achievement",
+        "name": "Solstice Herald"
+      }
+    ],
+    "data": {
+      "titleId": "title_solstice_herald",
+      "displayName": "Solstice Herald",
+      "howUnlocked": "Achievement: Solstice Herald (Delve: clear 7 Featured Rifts.)",
+      "category": "achievement",
+      "sourceId": "ach_featured_rift_7",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Solstice Herald\", unlocked by claiming the Solstice Herald achievement.",
+        "lore": "Seven daily surges mastered under shifting Rift rules.",
+        "acquisitionSource": "Achievement (Solstice Herald): Delve: clear 7 Featured Rifts.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "exploration"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_sovereign_champion",
+    "name": "Sovereign Champion",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Sovereign Champion\", unlocked by claiming the Sovereign Champion achievement.",
+      "lore": "Standing at the pinnacle of Lv 20 mastery across all realms.",
+      "acquisitionSource": "Achievement (Sovereign Champion): Progression: reach Lv 20.",
+      "tags": [
+        "achievement",
+        "collection",
+        "cosmetic",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_hero_lv20",
+        "kind": "achievement",
+        "name": "Sovereign Champion"
+      }
+    ],
+    "data": {
+      "titleId": "title_sovereign_champion",
+      "displayName": "Sovereign Champion",
+      "howUnlocked": "Achievement: Sovereign Champion (Progression: reach Lv 20.)",
+      "category": "achievement",
+      "sourceId": "ach_hero_lv20",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Sovereign Champion\", unlocked by claiming the Sovereign Champion achievement.",
+        "lore": "Standing at the pinnacle of Lv 20 mastery across all realms.",
+        "acquisitionSource": "Achievement (Sovereign Champion): Progression: reach Lv 20.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "collection"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_swift_delver",
+    "name": "Swift Delver",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Swift Delver\", unlocked by claiming the Swift Delver achievement.",
+      "lore": "Those who move cleanly between lantern rooms deny the rift time to mend its seals.",
+      "acquisitionSource": "Achievement (Swift Delver): Complete any Rift Delve before its tier par clock expires.",
+      "tags": [
+        "achievement",
+        "cosmetic",
+        "exploration",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_delve_under_par",
+        "kind": "achievement",
+        "name": "Swift Delver"
+      }
+    ],
+    "data": {
+      "titleId": "title_swift_delver",
+      "displayName": "Swift Delver",
+      "howUnlocked": "Achievement: Swift Delver (Complete any Rift Delve before its tier par clock expires.)",
+      "category": "achievement",
+      "sourceId": "ach_delve_under_par",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Swift Delver\", unlocked by claiming the Swift Delver achievement.",
+        "lore": "Those who move cleanly between lantern rooms deny the rift time to mend its seals.",
+        "acquisitionSource": "Achievement (Swift Delver): Complete any Rift Delve before its tier par clock expires.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "exploration"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_unbreakable_aegis",
+    "name": "Unbreakable Aegis",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Unbreakable Aegis\", unlocked by claiming the Unbreakable Aegis achievement.",
+      "lore": "Legend speaks of guards who walked through storms unscratched.",
+      "acquisitionSource": "Achievement (Unbreakable Aegis): Combat: execute 100 Perfect Blocks.",
+      "tags": [
+        "achievement",
+        "combat",
+        "cosmetic",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_perfect_block_100",
+        "kind": "achievement",
+        "name": "Unbreakable Aegis"
+      }
+    ],
+    "data": {
+      "titleId": "title_unbreakable_aegis",
+      "displayName": "Unbreakable Aegis",
+      "howUnlocked": "Achievement: Unbreakable Aegis (Combat: execute 100 Perfect Blocks.)",
+      "category": "achievement",
+      "sourceId": "ach_perfect_block_100",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Unbreakable Aegis\", unlocked by claiming the Unbreakable Aegis achievement.",
+        "lore": "Legend speaks of guards who walked through storms unscratched.",
+        "acquisitionSource": "Achievement (Unbreakable Aegis): Combat: execute 100 Perfect Blocks.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "combat"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_vault_scourge",
+    "name": "Scourge of the Vaults",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Scourge of the Vaults\", unlocked by claiming the Scourge of the Vaults achievement.",
+      "lore": "Even abyssal wardens retreat when your banner enters the hall.",
+      "acquisitionSource": "Achievement (Scourge of the Vaults): Combat: defeat 500 enemies.",
+      "tags": [
+        "achievement",
+        "combat",
+        "cosmetic",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_slayer_500",
+        "kind": "achievement",
+        "name": "Scourge of the Vaults"
+      }
+    ],
+    "data": {
+      "titleId": "title_vault_scourge",
+      "displayName": "Scourge of the Vaults",
+      "howUnlocked": "Achievement: Scourge of the Vaults (Combat: defeat 500 enemies.)",
+      "category": "achievement",
+      "sourceId": "ach_slayer_500",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Scourge of the Vaults\", unlocked by claiming the Scourge of the Vaults achievement.",
+        "lore": "Even abyssal wardens retreat when your banner enters the hall.",
+        "acquisitionSource": "Achievement (Scourge of the Vaults): Combat: defeat 500 enemies.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "combat"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_vaultbreaker",
+    "name": "Vaultbreaker",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Vaultbreaker\", unlocked by claiming the Vaultbreaker achievement.",
+      "lore": "Ten ancient strongboxes stripped of their guarded treasure.",
+      "acquisitionSource": "Achievement (Vaultbreaker): Delve: open 10 Sealed Vaults.",
+      "tags": [
+        "achievement",
+        "cosmetic",
+        "exploration",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_vault_breaker_10",
+        "kind": "achievement",
+        "name": "Vaultbreaker"
+      }
+    ],
+    "data": {
+      "titleId": "title_vaultbreaker",
+      "displayName": "Vaultbreaker",
+      "howUnlocked": "Achievement: Vaultbreaker (Delve: open 10 Sealed Vaults.)",
+      "category": "achievement",
+      "sourceId": "ach_vault_breaker_10",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Vaultbreaker\", unlocked by claiming the Vaultbreaker achievement.",
+        "lore": "Ten ancient strongboxes stripped of their guarded treasure.",
+        "acquisitionSource": "Achievement (Vaultbreaker): Delve: open 10 Sealed Vaults.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "exploration"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_wardrobe_master",
+    "name": "Wardrobe Master",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"Wardrobe Master\", unlocked by claiming the Keeper of a Thousand Cloaks achievement.",
+      "lore": "Few adventurers have sacrificed so much steel for so much style.",
+      "acquisitionSource": "Achievement (Keeper of a Thousand Cloaks): Wardrobe: Transmute items at the Forge to unlock 250 looks.",
+      "tags": [
+        "achievement",
+        "collection",
+        "cosmetic",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_wardrobe_250",
+        "kind": "achievement",
+        "name": "Keeper of a Thousand Cloaks"
+      }
+    ],
+    "data": {
+      "titleId": "title_wardrobe_master",
+      "displayName": "Wardrobe Master",
+      "howUnlocked": "Achievement: Keeper of a Thousand Cloaks (Wardrobe: Transmute items at the Forge to unlock 250 looks.)",
+      "category": "achievement",
+      "sourceId": "ach_wardrobe_250",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"Wardrobe Master\", unlocked by claiming the Keeper of a Thousand Cloaks achievement.",
+        "lore": "Few adventurers have sacrificed so much steel for so much style.",
+        "acquisitionSource": "Achievement (Keeper of a Thousand Cloaks): Wardrobe: Transmute items at the Forge to unlock 250 looks.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "collection"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "title",
+    "id": "title_well_dressed",
+    "name": "the Well Dressed",
+    "wiki": {
+      "wikiDescription": "Equippable hero title \"the Well Dressed\", unlocked by claiming the Well Dressed achievement.",
+      "lore": "Tailors in every city know your measurements by heart.",
+      "acquisitionSource": "Achievement (Well Dressed): Wardrobe: Transmute items at the Forge to unlock 100 looks.",
+      "tags": [
+        "achievement",
+        "collection",
+        "cosmetic",
+        "title"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ach_wardrobe_100",
+        "kind": "achievement",
+        "name": "Well Dressed"
+      }
+    ],
+    "data": {
+      "titleId": "title_well_dressed",
+      "displayName": "the Well Dressed",
+      "howUnlocked": "Achievement: Well Dressed (Wardrobe: Transmute items at the Forge to unlock 100 looks.)",
+      "category": "achievement",
+      "sourceId": "ach_wardrobe_100",
+      "grantsCombatStats": false,
+      "wiki": {
+        "wikiDescription": "Equippable hero title \"the Well Dressed\", unlocked by claiming the Well Dressed achievement.",
+        "lore": "Tailors in every city know your measurements by heart.",
+        "acquisitionSource": "Achievement (Well Dressed): Wardrobe: Transmute items at the Forge to unlock 100 looks.",
+        "tags": [
+          "cosmetic",
+          "title",
+          "achievement",
+          "collection"
+        ]
+      }
+    }
+  }
+]

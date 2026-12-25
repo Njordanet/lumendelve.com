@@ -32,7 +32,7 @@
       "elemDef": 95,
       "specAtk": 115,
       "specDef": 110,
-      "statTotal": 660,
+      "statTotal": 680,
       "wiki": {
         "wikiDescription": "Devoted conduit of celestial light and restorative tides protecting Sunhaven and supporting allies.",
         "lore": "Guardians of Sunhaven dawnlit sanctum, acolytes bridge radiant energy and restorative surges to mend wounds and purge shadows.",
@@ -128,7 +128,7 @@
       "elemDef": 80,
       "specAtk": 65,
       "specDef": 85,
-      "statTotal": 635,
+      "statTotal": 615,
       "wiki": {
         "wikiDescription": "Agile skirmisher and marksman navigating the high canopies of Vesperwood with unmatched swiftness.",
         "lore": "Trained among the whispering boughs of Vesperwood, scouts harness wind currents and swift strikes to fell enemies before being seen.",
@@ -176,7 +176,7 @@
       "elemDef": 80,
       "specAtk": 60,
       "specDef": 90,
-      "statTotal": 600,
+      "statTotal": 655,
       "wiki": {
         "wikiDescription": "Stalwart frontline combatant defending Steel Watch with heavy armor and commanding physical prowess.",
         "lore": "Forged in the shadow of the Ironspire Vaults, squires endure grueling discipline to hold the vanguard against rift horrors.",

@@ -370,198 +370,198 @@
   },
   {
     "kind": "merchant_stock",
-    "id": "stock_glyph_ember_bolt",
-    "name": "Glyph Ember Bolt",
+    "id": "stock_skill_ember_bolt",
+    "name": "Skill Ember Bolt",
     "wiki": {
-      "wikiDescription": "NPC merchant listing offering ember_bolt (common glyph) for 40 gold in runewick.",
+      "wikiDescription": "NPC merchant listing offering ember_bolt (common skill) for 40 gold in runewick.",
       "lore": "Stocked by local merchants across runewick to support adventurers venturing into rifts.",
       "acquisitionSource": "Purchasable from NPC merchants in runewick for 40 gold.",
       "tags": [
         "common",
-        "glyph",
         "merchant_stock",
-        "runewick"
+        "runewick",
+        "skill"
       ]
     },
     "resolvedLinks": [
       {
         "id": "ember_bolt",
-        "kind": "glyph",
+        "kind": "skill",
         "name": "Ember Bolt"
       }
     ],
     "data": {
-      "listingId": "stock_glyph_ember_bolt",
+      "listingId": "stock_skill_ember_bolt",
       "cityId": "runewick",
       "definitionId": "ember_bolt",
-      "category": "glyph",
+      "category": "skill",
       "rarity": "common",
-      "glyphRank": 1,
+      "skillRank": 1,
       "unitPriceGold": 40,
       "usableOffline": true
     }
   },
   {
     "kind": "merchant_stock",
-    "id": "stock_glyph_heavy_slash",
-    "name": "Glyph Heavy Slash",
+    "id": "stock_skill_heavy_slash",
+    "name": "Skill Heavy Slash",
     "wiki": {
-      "wikiDescription": "NPC merchant listing offering heavy_slash (common glyph) for 40 gold in steel_watch.",
+      "wikiDescription": "NPC merchant listing offering heavy_slash (common skill) for 40 gold in steel_watch.",
       "lore": "Stocked by local merchants across steel_watch to support adventurers venturing into rifts.",
       "acquisitionSource": "Purchasable from NPC merchants in steel_watch for 40 gold.",
       "tags": [
         "common",
-        "glyph",
         "merchant_stock",
+        "skill",
         "steel_watch"
       ]
     },
     "resolvedLinks": [
       {
         "id": "heavy_slash",
-        "kind": "glyph",
+        "kind": "skill",
         "name": "Heavy Slash"
       }
     ],
     "data": {
-      "listingId": "stock_glyph_heavy_slash",
+      "listingId": "stock_skill_heavy_slash",
       "cityId": "steel_watch",
       "definitionId": "heavy_slash",
-      "category": "glyph",
+      "category": "skill",
       "rarity": "common",
-      "glyphRank": 1,
+      "skillRank": 1,
       "unitPriceGold": 40,
       "usableOffline": true
     }
   },
   {
     "kind": "merchant_stock",
-    "id": "stock_glyph_light_smite",
-    "name": "Glyph Light Smite",
+    "id": "stock_skill_light_smite",
+    "name": "Skill Light Smite",
     "wiki": {
-      "wikiDescription": "NPC merchant listing offering light_smite (common glyph) for 40 gold in sunhaven.",
+      "wikiDescription": "NPC merchant listing offering light_smite (common skill) for 40 gold in sunhaven.",
       "lore": "Stocked by local merchants across sunhaven to support adventurers venturing into rifts.",
       "acquisitionSource": "Purchasable from NPC merchants in sunhaven for 40 gold.",
       "tags": [
         "common",
-        "glyph",
         "merchant_stock",
+        "skill",
         "sunhaven"
       ]
     },
     "resolvedLinks": [
       {
         "id": "light_smite",
-        "kind": "glyph",
+        "kind": "skill",
         "name": "Light Smite"
       }
     ],
     "data": {
-      "listingId": "stock_glyph_light_smite",
+      "listingId": "stock_skill_light_smite",
       "cityId": "sunhaven",
       "definitionId": "light_smite",
-      "category": "glyph",
+      "category": "skill",
       "rarity": "common",
-      "glyphRank": 1,
+      "skillRank": 1,
       "unitPriceGold": 40,
       "usableOffline": true
     }
   },
   {
     "kind": "merchant_stock",
-    "id": "stock_glyph_quick_cut",
-    "name": "Glyph Quick Cut",
+    "id": "stock_skill_quick_cut",
+    "name": "Skill Quick Cut",
     "wiki": {
-      "wikiDescription": "NPC merchant listing offering quick_cut (common glyph) for 40 gold in vesperwood.",
+      "wikiDescription": "NPC merchant listing offering quick_cut (common skill) for 40 gold in vesperwood.",
       "lore": "Stocked by local merchants across vesperwood to support adventurers venturing into rifts.",
       "acquisitionSource": "Purchasable from NPC merchants in vesperwood for 40 gold.",
       "tags": [
         "common",
-        "glyph",
         "merchant_stock",
+        "skill",
         "vesperwood"
       ]
     },
     "resolvedLinks": [
       {
         "id": "quick_cut",
-        "kind": "glyph",
+        "kind": "skill",
         "name": "Quick Cut"
       }
     ],
     "data": {
-      "listingId": "stock_glyph_quick_cut",
+      "listingId": "stock_skill_quick_cut",
       "cityId": "vesperwood",
       "definitionId": "quick_cut",
-      "category": "glyph",
+      "category": "skill",
       "rarity": "common",
-      "glyphRank": 1,
+      "skillRank": 1,
       "unitPriceGold": 40,
       "usableOffline": true
     }
   },
   {
     "kind": "merchant_stock",
-    "id": "stock_glyph_spark_jolt",
-    "name": "Glyph Spark Jolt",
+    "id": "stock_skill_spark_jolt",
+    "name": "Skill Spark Jolt",
     "wiki": {
-      "wikiDescription": "NPC merchant listing offering spark_jolt (common glyph) for 40 gold in all_cities.",
+      "wikiDescription": "NPC merchant listing offering spark_jolt (common skill) for 40 gold in all_cities.",
       "lore": "Stocked by local merchants across all major cities to support adventurers venturing into rifts.",
       "acquisitionSource": "Purchasable from NPC merchants in all_cities for 40 gold.",
       "tags": [
         "all_cities",
         "common",
-        "glyph",
-        "merchant_stock"
+        "merchant_stock",
+        "skill"
       ]
     },
     "resolvedLinks": [
       {
         "id": "spark_jolt",
-        "kind": "glyph",
+        "kind": "skill",
         "name": "Spark Jolt"
       }
     ],
     "data": {
-      "listingId": "stock_glyph_spark_jolt",
+      "listingId": "stock_skill_spark_jolt",
       "cityId": "all_cities",
       "definitionId": "spark_jolt",
-      "category": "glyph",
+      "category": "skill",
       "rarity": "common",
-      "glyphRank": 1,
+      "skillRank": 1,
       "unitPriceGold": 40,
       "usableOffline": true
     }
   },
   {
     "kind": "merchant_stock",
-    "id": "stock_glyph_stone_piercer",
-    "name": "Glyph Stone Piercer",
+    "id": "stock_skill_stone_piercer",
+    "name": "Skill Stone Piercer",
     "wiki": {
-      "wikiDescription": "NPC merchant listing offering stone_piercer (uncommon glyph) for 75 gold in all_cities.",
+      "wikiDescription": "NPC merchant listing offering stone_piercer (uncommon skill) for 75 gold in all_cities.",
       "lore": "Stocked by local merchants across all major cities to support adventurers venturing into rifts.",
       "acquisitionSource": "Purchasable from NPC merchants in all_cities for 75 gold.",
       "tags": [
         "all_cities",
-        "glyph",
         "merchant_stock",
+        "skill",
         "uncommon"
       ]
     },
     "resolvedLinks": [
       {
         "id": "stone_piercer",
-        "kind": "glyph",
+        "kind": "skill",
         "name": "Stone Piercer"
       }
     ],
     "data": {
-      "listingId": "stock_glyph_stone_piercer",
+      "listingId": "stock_skill_stone_piercer",
       "cityId": "all_cities",
       "definitionId": "stone_piercer",
-      "category": "glyph",
+      "category": "skill",
       "rarity": "uncommon",
-      "glyphRank": 1,
+      "skillRank": 1,
       "unitPriceGold": 75,
       "usableOffline": true
     }

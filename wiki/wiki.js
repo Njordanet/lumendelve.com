@@ -5,7 +5,7 @@
 
   var FEATURED_KINDS = [
     { kind: 'class', accent: 'sky', icon: 'shield', blurb: 'Starter hero classes, roles, branches, and base stat spreads.' },
-    { kind: 'glyph', accent: 'amber', icon: 'spark', blurb: 'Combat moves, heals, blocks, elemental scaling, and class locks.' },
+    { kind: 'skill', accent: 'amber', icon: 'spark', blurb: 'Combat skills, passive abilities, elemental scaling, and class locks.' },
     { kind: 'enemy', accent: 'rose', icon: 'skull', blurb: 'Rift foes, elites, realm bosses, movesets, and weakness tables.' },
     { kind: 'zone', accent: 'teal', icon: 'compass', blurb: 'Explorable delve biomes, unlock paths, and encounter rosters.' },
     { kind: 'mechanics', accent: 'violet', icon: 'gear', blurb: 'Deterministic rift loot rates, rarity weights, and chest tiers.' },
@@ -13,7 +13,7 @@
   ];
 
   var CATEGORY_FILTERS = {
-    glyph: [
+    skill: [
       { key: 'classLock', label: 'Class Lock', path: 'data.classLock' },
       { key: 'slotType', label: 'Slot Type', path: 'data.slotType' },
       { key: 'element', label: 'Element', path: 'data.element' },
@@ -484,7 +484,7 @@
     var d = entry.data || {};
     var wiki = entry.wiki || {};
     var summary = wiki.wikiDescription || entry.summary || '';
-    var hasIcon = kind === 'glyph' && entry.hasIcon === true;
+    var hasIcon = (kind === 'skill' || kind === 'glyph') && entry.hasIcon === true;
 
     var badges = [];
     if (showKindBadge) {
@@ -560,7 +560,7 @@
      ------------------------------------------------------------------------ */
   var QUICK_JUMP_PILLS = [
     { label: 'Classes', hash: '#/class' },
-    { label: 'Glyphs', hash: '#/glyph' },
+    { label: 'Skills', hash: '#/skill' },
     { label: 'Enemies', hash: '#/enemy' },
     { label: 'Zones', hash: '#/zone' },
     { label: 'Quests', hash: '#/quest' },
@@ -614,7 +614,7 @@
           '</div>' +
           '<h1 id="wiki-hero-title" class="wiki-hero-title">THE LUMENDELVE CODEX</h1>' +
           '<p class="wiki-hero-sub">' +
-            'Search every class, glyph, rift enemy, piece of gear, quest dialogue, and deterministic drop table straight from the game data.' +
+            'Search every class, skill, rift enemy, piece of gear, quest dialogue, and deterministic drop table straight from the game data.' +
           '</p>' +
           '<div class="hero-search-wrap">' +
             '<form id="hero-search-form" class="hero-search-form" role="search">' +
@@ -625,7 +625,7 @@
                     '<path d="m20 20-3.5-3.5" />' +
                   '</svg>' +
                 '</span>' +
-                '<input id="hero-search-input" class="hero-search-input" type="search" placeholder="Search classes, glyphs, enemies, gear, quests… (press /)" autocomplete="off" spellcheck="false" aria-label="Search the Lumendelve Codex" />' +
+                '<input id="hero-search-input" class="hero-search-input" type="search" placeholder="Search classes, skills, enemies, gear, quests… (press /)" autocomplete="off" spellcheck="false" aria-label="Search the Lumendelve Codex" />' +
                 '<button id="hero-search-clear" class="header-search-clear" type="button" aria-label="Clear hero search" hidden>&times;</button>' +
                 '<kbd class="search-kbd" aria-hidden="true">/</kbd>' +
               '</div>' +
@@ -1128,7 +1128,7 @@
             { label: 'Stat Total', value: formatNumber(d.statTotal) }
           ]) +
           '<div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;">' +
-            '<a class="btn" href="' + esc(makeHash('/glyph', { classLock: entry.id })) + '">Browse ' + esc(entry.name) + ' Glyphs &rarr;</a>' +
+            '<a class="btn" href="' + esc(makeHash('/skill', { classLock: entry.id })) + '">Browse ' + esc(entry.name) + ' Skills &rarr;</a>' +
           '</div>' +
         '</section>' +
         '<section class="detail-panel ink-card">' +
@@ -1160,7 +1160,7 @@
     return (
       '<div class="detail-grid-2">' +
         '<section class="detail-panel ink-card">' +
-          '<h2 class="panel-title"><span>Glyph Parameters</span></h2>' +
+          '<h2 class="panel-title"><span>Skill Parameters</span></h2>' +
           renderKvGrid([
             { label: 'Class Lock', value: formatLabel(d.classLock) },
             { label: 'Spec Lock', value: d.specLock ? formatLabel(d.specLock) : 'None' },
@@ -1202,7 +1202,7 @@
     var moves = Array.isArray(d.moves) ? d.moves : [];
     var linkedGlyphs = {};
     (entry.resolvedLinks || []).forEach(function (lk) {
-      if (lk.kind === 'glyph') linkedGlyphs[lk.id] = true;
+      if (lk.kind === 'skill' || lk.kind === 'glyph') linkedGlyphs[lk.id] = true;
     });
 
     var combatHtml =
@@ -1281,10 +1281,12 @@
           '<div class="subcard-list">' +
             moves
               .map(function (m) {
-                var canLink = Boolean(m.glyphId && linkedGlyphs[m.glyphId]);
+                var targetSkillKind = state.manifestMap.skill ? 'skill' : 'glyph';
+                var skillRef = m.skillId || m.glyphId;
+                var canLink = Boolean(skillRef && linkedGlyphs[skillRef]);
                 var titleNode = canLink
-                  ? '<a class="subcard-title" href="' + esc(entryUrl('glyph', m.glyphId)) + '">' + esc(m.name || m.glyphId) + ' &rarr;</a>'
-                  : '<span class="subcard-title">' + esc(m.name || m.glyphId) + '</span>';
+                  ? '<a class="subcard-title" href="' + esc(entryUrl(targetSkillKind, skillRef)) + '">' + esc(m.name || skillRef) + ' &rarr;</a>'
+                  : '<span class="subcard-title">' + esc(m.name || skillRef) + '</span>';
                 return (
                   '<div class="subcard">' +
                     '<div class="subcard-head">' +
@@ -1433,7 +1435,7 @@
             '<th>Gold</th>' +
             '<th>Dust</th>' +
             '<th>Materials</th>' +
-            '<th>Glyph Drop</th>' +
+            '<th>Skill Drop</th>' +
             '<th>Gear Drop</th>' +
             '<th>Sealed Cache</th>' +
             '<th>Gear Rarity Weights</th>' +
@@ -1688,6 +1690,7 @@
     switch (entry.kind) {
       case 'class':
         return renderClassDomain(entry);
+      case 'skill':
       case 'glyph':
         return renderGlyphDomain(entry);
       case 'enemy':
@@ -1731,7 +1734,7 @@
         document.title = entry.name + ' — ' + meta.title + ' — Lumendelve Codex';
         var wiki = entry.wiki || {};
         var d = entry.data || {};
-        var hasIcon = kind === 'glyph' && entry.hasIcon === true;
+        var hasIcon = (kind === 'skill' || kind === 'glyph') && entry.hasIcon === true;
 
         var badges = ['<span class="badge badge-gold">' + esc(meta.title) + '</span>'];
         if (d.rarity) badges.push('<span class="badge ' + badgeClassForRarity(d.rarity) + '">' + esc(formatLabel(d.rarity)) + '</span>');

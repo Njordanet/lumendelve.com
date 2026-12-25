@@ -3,51 +3,93 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-  <meta http-equiv="Pragma" content="no-cache" />
-  <meta http-equiv="Expires" content="0" />
-  <title>Lumendelve — Co-op Fantasy Action RPG</title>
+  <title>Lumendelve — Painterly Co-Op Fantasy MMO</title>
   <meta
     name="description"
-    content="Lumendelve is a cel-shaded co-op fantasy action RPG for macOS and iOS. Unite in five strongholds, master four hero classes, and brave seven subterranean delve biomes."
+    content="Explore six sunlit cities, climb thirteen untamed frontiers, and brave co-op delves in Lumendelve — a painterly cross-play fantasy MMO coming soon to iOS, Android, macOS, and Windows."
   />
-  <meta name="theme-color" content="#0c0a09" />
-  <meta property="og:title" content="Lumendelve — Co-op Fantasy Action RPG" />
+  <meta name="theme-color" content="#0B1020" />
+  <link rel="canonical" href="https://lumendelve.com/" />
+
+  <meta property="og:title" content="Lumendelve — Painterly Co-Op Fantasy MMO" />
   <meta
     property="og:description"
-    content="Descend into radiant subterranean ruins in 1–4 player co-op. Master Squire, Scout, Arcanist, and Acolyte across five strongholds and seven delve biomes."
+    content="Six walkable cities, thirteen climbable frontiers, four classes with eight Level 50 specializations, and 1–4 player co-op delves. Coming soon to iOS, Android, macOS, and Windows."
   />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://lumendelve.com/" />
+  <meta property="og:image" content="https://lumendelve.com/assets/og-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Lumendelve sunlit citadel vista with floating sky-islands and glowing Lumen lantern" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lumendelve — Painterly Co-Op Fantasy MMO" />
+  <meta
+    name="twitter:description"
+    content="A painterly co-op fantasy MMO across six cities, thirteen climbable frontiers, and fifteen delves. Coming soon on iOS, Android, macOS, and Windows."
+  />
+  <meta name="twitter:image" content="https://lumendelve.com/assets/og-card.jpg" />
+
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Fira+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
   />
-  <link rel="stylesheet" href="styles.css?v=20261130" />
+
+  <link rel="stylesheet" href="css/tokens.css?v=20261225" />
+  <link rel="stylesheet" href="css/base.css?v=20261225" />
+  <link rel="stylesheet" href="css/sections.css?v=20261225" />
 </head>
 <body id="top">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
+  <!-- ====================================================================
+       Sticky Header Navigation
+       ==================================================================== -->
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="header-inner">
       <a class="brand" href="#top" aria-label="Lumendelve home">
-        <span class="brand-mark" aria-hidden="true">
-          <img src="favicon.svg" alt="" width="32" height="32" />
-        </span>
+        <img
+          class="brand-crest"
+          src="assets/brand/crest.svg"
+          alt=""
+          width="34"
+          height="34"
+        />
         <span class="brand-text">LUMENDELVE</span>
       </a>
 
       <nav class="site-nav" aria-label="Primary navigation">
-        <a class="nav-link" href="#classes">Classes</a>
         <a class="nav-link" href="#world">World</a>
-        <a class="nav-link" href="#features">Features</a>
+        <a class="nav-link" href="#classes">Classes</a>
+        <a class="nav-link" href="#gameplay">Gameplay</a>
+        <a class="nav-link" href="#gallery">Gallery</a>
         <a class="nav-link" href="wiki/">Codex</a>
-        <a class="nav-cta" href="downloads/">Download</a>
+        <a class="nav-link" href="releases/">Releases</a>
       </nav>
+
+      <div class="header-actions">
+        <a
+          class="nav-discord"
+          data-discord-link
+          href="https://discord.gg/JygmYR4Qb"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.11 13.11 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028ZM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z" />
+          </svg>
+          <span>Discord</span>
+        </a>
+        <button type="button" class="nav-cta" data-open-platforms-modal>
+          Coming Soon
+        </button>
+      </div>
 
       <button
         id="nav-toggle"
@@ -66,603 +108,1217 @@
     </div>
   </header>
 
+  <!-- Mobile Navigation Drawer -->
   <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
     <div class="mobile-drawer-backdrop" data-drawer-close></div>
     <nav class="mobile-drawer-panel" aria-label="Mobile navigation">
-      <a class="mobile-nav-link" href="#classes" data-drawer-close>Classes</a>
-      <a class="mobile-nav-link" href="#world" data-drawer-close>World</a>
-      <a class="mobile-nav-link" href="#features" data-drawer-close>Features</a>
-      <a class="mobile-nav-link" href="wiki/">Codex</a>
-      <a class="btn btn-primary mobile-nav-cta" href="downloads/">Download for macOS</a>
+      <div class="mobile-drawer-head">
+        <span class="brand-text">LUMENDELVE</span>
+        <button class="mobile-drawer-close" type="button" aria-label="Close navigation menu" data-drawer-close>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <a class="mobile-nav-link" href="#world" data-drawer-close>World Atlas</a>
+      <a class="mobile-nav-link" href="#classes" data-drawer-close>Classes &amp; Specs</a>
+      <a class="mobile-nav-link" href="#gameplay" data-drawer-close>Living World</a>
+      <a class="mobile-nav-link" href="#gallery" data-drawer-close>Media Gallery</a>
+      <a class="mobile-nav-link" href="#faq" data-drawer-close>FAQ</a>
+      <a class="mobile-nav-link" href="wiki/">Codex Wiki</a>
+      <a class="mobile-nav-link" href="releases/">Release Notes</a>
+      <div class="mobile-drawer-sep"></div>
+      <a class="mobile-nav-link" href="support/">Support Center</a>
+      <a class="mobile-nav-link" href="privacy/">Privacy Policy</a>
+      <a class="mobile-nav-link" href="terms/">Terms of Service</a>
+      <div class="mobile-drawer-actions">
+        <a
+          class="btn btn-midnight"
+          data-discord-link
+          href="https://discord.gg/JygmYR4Qb"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Join the Discord
+        </a>
+        <button type="button" class="btn btn-gold" data-drawer-close data-open-platforms-modal>
+          Coming Soon Platforms
+        </button>
+      </div>
     </nav>
   </div>
 
   <main id="main-content">
-    <!-- Hero Section -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-backdrop" aria-hidden="true">
-        <img
-          class="hero-bg-img"
-          src="assets/hero-bg.jpg"
-          alt=""
-          width="768"
-          height="1376"
-          fetchpriority="high"
-        />
-        <div class="hero-vignette"></div>
+    <!-- ==================================================================
+         SECTION 1 — Full-Viewport Sunlit Hero Vista
+         ================================================================== -->
+    <section class="hero" data-mood="sunlit" aria-labelledby="hero-title">
+      <div class="hero-stage" aria-hidden="true">
+        <picture class="hero-vista hero-vista-sunlit is-active">
+          <source media="(max-width: 767px)" srcset="assets/hero/sunlit-solstice-mobile.webp" />
+          <img
+            src="assets/hero/sunlit-solstice.webp"
+            alt=""
+            width="1344"
+            height="756"
+            fetchpriority="high"
+          />
+        </picture>
+        <picture class="hero-vista hero-vista-starry">
+          <source media="(max-width: 767px)" srcset="assets/hero/starry-gate-mobile.webp" />
+          <img
+            src="assets/hero/starry-gate.webp"
+            alt=""
+            width="1248"
+            height="780"
+            loading="eager"
+          />
+        </picture>
       </div>
-      <div class="hero-pointer-glow" aria-hidden="true"></div>
-      <canvas id="lumen-embers" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <canvas id="hero-motes" class="hero-motes" aria-hidden="true"></canvas>
 
-      <div class="container">
-        <div class="hero-content">
-          <div class="hero-crest-frame">
-            <img
-              class="hero-crest-img"
-              src="assets/emblem.png"
-              alt="Lumendelve crystal lantern emblem"
-              width="92"
-              height="92"
-              fetchpriority="high"
-            />
-          </div>
-
-          <div class="hero-eyebrow">
-            <span class="hero-eyebrow-dot" aria-hidden="true"></span>
-            <span>FOUNDER'S ACCESS • MACOS</span>
-          </div>
-
-          <h1 id="hero-title" class="hero-title">DESCEND INTO LUMENDELVE</h1>
-
-          <p class="hero-pitch">
-            Brave radiant subterranean ruins in a cel-shaded co-op fantasy action RPG for squads of
-            one to four delvers. Master blade, bow, and arcane craft from ironclad strongholds to
-            shattered astral depths.
-          </p>
-
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="downloads/">
-              <span>Download for macOS</span>
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 3v12" />
-                <path d="m7 10 5 5 5-5" />
-                <path d="M5 21h14" />
-              </svg>
-            </a>
-            <a class="btn btn-secondary" href="#classes">
-              <span>Explore Classes</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" />
-              </svg>
-            </a>
-          </div>
-
-          <div class="platform-strip" aria-label="Supported platforms and party size">
-            <span>macOS Founder's Access</span>
-            <span class="platform-sep" aria-hidden="true">•</span>
-            <span>1–4 Player Co-op</span>
-            <span class="platform-sep" aria-hidden="true">•</span>
-            <span>iOS Coming Soon</span>
-          </div>
+      <!-- Sunlit Solstice <-> Starry Gate Vista Switcher -->
+      <div class="hero-mood-wrap">
+        <div class="mood-toggle" role="group" aria-label="Switch hero vista lighting">
+          <button type="button" class="mood-btn is-active" data-vista="sunlit" aria-pressed="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+            <span>Sunlit Day</span>
+          </button>
+          <button type="button" class="mood-btn" data-vista="starry" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+            <span>Starry Gate</span>
+          </button>
         </div>
       </div>
-    </section>
 
-    <!-- Classes Section -->
-    <section id="classes" class="section" aria-labelledby="classes-heading">
-      <div class="container">
-        <header class="section-header section-header-centered">
-          <span class="section-eyebrow">Champions of the Rift</span>
-          <h2 id="classes-heading" class="section-title">Four Classes, Eight Specializations</h2>
-          <p class="section-lead">
-            Every hero begins their oath inside a home stronghold before forging their discipline
-            into one of two signature paths.
-          </p>
-        </header>
+      <div class="hero-content">
+        <div class="hero-crest-badge" aria-hidden="true">
+          <img src="assets/brand/crest.svg" alt="" width="82" height="82" fetchpriority="high" />
+        </div>
 
-        <div class="classes-showcase">
-          <div class="class-tabs" role="tablist" aria-label="Playable hero classes">
-            <button
-              class="class-tab is-active"
-              type="button"
-              role="tab"
-              id="tab-squire"
-              aria-selected="true"
-              aria-controls="class-dossier"
-              data-class="squire"
-            >
-              <span class="class-tab-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                  <path d="M12 8v8" />
-                  <path d="M9 11h6" />
-                </svg>
-              </span>
-              <span class="class-tab-meta">
-                <strong>Squire</strong>
-                <span>Frontline Melee</span>
-              </span>
-            </button>
+        <h1 id="hero-title" class="hero-wordmark-wrap">
+          <img
+            class="hero-wordmark"
+            src="assets/brand/wordmark.svg"
+            alt="Lumendelve"
+            width="780"
+            height="124"
+            fetchpriority="high"
+          />
+        </h1>
 
-            <button
-              class="class-tab"
-              type="button"
-              role="tab"
-              id="tab-scout"
-              aria-selected="false"
-              aria-controls="class-dossier"
-              data-class="scout"
-            >
-              <span class="class-tab-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M20 4 4 20" />
-                  <path d="M15 4h5v5" />
-                  <path d="M6 10c2-4 6-6 10-6" />
-                  <path d="M14 18c4-2 6-6 6-10" />
-                </svg>
-              </span>
-              <span class="class-tab-meta">
-                <strong>Scout</strong>
-                <span>Agility Skirmisher</span>
-              </span>
-            </button>
+        <p class="hero-hook">
+          A painterly co-op fantasy MMO across six sunlit cities, thirteen climbable frontiers, and the flickering Lumen Gates standing between the realm and the Opacian.
+        </p>
 
-            <button
-              class="class-tab"
-              type="button"
-              role="tab"
-              id="tab-arcanist"
-              aria-selected="false"
-              aria-controls="class-dossier"
-              data-class="arcanist"
-            >
-              <span class="class-tab-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon points="12 2 19 9 12 22 5 9 12 2" />
-                  <path d="M5 9h14" />
-                  <path d="M12 2v20" />
-                </svg>
-              </span>
-              <span class="class-tab-meta">
-                <strong>Arcanist</strong>
-                <span>Magic &amp; Psychic</span>
-              </span>
-            </button>
+        <p id="hero-mood-note" class="hero-mood-note">
+          Vista · Solstice Citadel under High Daylight
+        </p>
 
-            <button
-              class="class-tab"
-              type="button"
-              role="tab"
-              id="tab-acolyte"
-              aria-selected="false"
-              aria-controls="class-dossier"
-              data-class="acolyte"
-            >
-              <span class="class-tab-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="4" />
-                  <path d="M12 2v3" />
-                  <path d="M12 19v3" />
-                  <path d="M4.93 4.93l2.12 2.12" />
-                  <path d="M16.95 16.95l2.12 2.12" />
-                  <path d="M2 12h3" />
-                  <path d="M19 12h3" />
-                  <path d="M4.93 19.07l2.12-2.12" />
-                  <path d="M16.95 7.05l2.12-2.12" />
-                </svg>
-              </span>
-              <span class="class-tab-meta">
-                <strong>Acolyte</strong>
-                <span>Light &amp; Support</span>
-              </span>
-            </button>
-          </div>
-
-          <div id="lineup-stage" class="lineup-stage">
-            <div class="lineup-media">
-              <img
-                class="lineup-img"
-                src="assets/classes-lineup.png"
-                alt="Cel-shaded lineup of the four Lumendelve classes: Squire, Scout, Arcanist, and Acolyte"
-                width="1376"
-                height="768"
-              />
-              <div class="lineup-spotlight" aria-hidden="true"></div>
-              <div class="lineup-hotspots">
-                <button class="lineup-hotspot is-active" type="button" data-class="squire" aria-label="Select Squire class">
-                  <span class="lineup-hotspot-label">Squire</span>
-                </button>
-                <button class="lineup-hotspot" type="button" data-class="scout" aria-label="Select Scout class">
-                  <span class="lineup-hotspot-label">Scout</span>
-                </button>
-                <button class="lineup-hotspot" type="button" data-class="arcanist" aria-label="Select Arcanist class">
-                  <span class="lineup-hotspot-label">Arcanist</span>
-                </button>
-                <button class="lineup-hotspot" type="button" data-class="acolyte" aria-label="Select Acolyte class">
-                  <span class="lineup-hotspot-label">Acolyte</span>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <article
-            id="class-dossier"
-            class="surface-card class-dossier"
-            role="tabpanel"
-            aria-labelledby="tab-squire"
-            aria-live="polite"
+        <div class="hero-ctas">
+          <a
+            class="btn btn-gold"
+            data-discord-link
+            href="https://discord.gg/JygmYR4Qb"
+            target="_blank"
+            rel="noopener noreferrer"
           >
-            <div>
-              <div class="class-dossier-top">
-                <span id="dossier-role" class="dossier-role-pill">Frontline Melee</span>
-                <span id="dossier-stronghold" class="dossier-stronghold-pill">Stronghold: Steel Watch</span>
-              </div>
-              <h3 id="dossier-name" class="class-dossier-name">Squire</h3>
-              <p id="dossier-desc" class="class-dossier-desc">
-                Stalwart vanguard forged beneath the Ironspire smelters. Squires anchor every
-                expedition with heavy armor, disciplined guard stances, and sweeping cleaves that
-                break enemy lines.
-              </p>
-            </div>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.11 13.11 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028ZM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z" />
+            </svg>
+            <span>Join the Discord</span>
+          </a>
+          <a class="btn btn-midnight" href="#world">
+            <span>Explore the World</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v14M5 12l7 7 7-7" />
+            </svg>
+          </a>
+        </div>
 
-            <div class="spec-grid">
-              <div class="spec-card">
-                <span class="spec-eyebrow">Specialization I</span>
-                <h4 id="spec-1-name" class="spec-title">Aegis</h4>
-                <span id="spec-1-focus" class="spec-focus">Shield &amp; Barrier</span>
-                <p id="spec-1-desc" class="spec-desc">
-                  Command radiant wards, intercept lethal strikes, and hold the line while your
-                  squad turns the tide.
-                </p>
-              </div>
+        <button type="button" class="hero-platform-trigger" data-open-platforms-modal>
+          <span class="hero-platform-pill">Coming Soon</span>
+          <span>iOS · Android · macOS · Windows</span>
+        </button>
+      </div>
 
-              <div class="spec-card">
-                <span class="spec-eyebrow">Specialization II</span>
-                <h4 id="spec-2-name" class="spec-title">Reaver</h4>
-                <span id="spec-2-focus" class="spec-focus">Heavy Cleave</span>
-                <p id="spec-2-desc" class="spec-desc">
-                  Channel raw iron fury into crushing overhead arcs that shatter armor and stagger
-                  elite guardians.
-                </p>
-              </div>
-            </div>
-          </article>
+      <div class="hero-strip" aria-label="Realm highlights">
+        <div class="hero-strip-inner">
+          <span class="hero-stat"><strong>6</strong> Walkable Cities</span>
+          <span class="hero-stat-sep" aria-hidden="true"></span>
+          <span class="hero-stat"><strong>13</strong> Climbable Frontiers</span>
+          <span class="hero-stat-sep" aria-hidden="true"></span>
+          <span class="hero-stat"><strong>4</strong> Classes · <strong>8</strong> Lv 50 Specs</span>
+          <span class="hero-stat-sep" aria-hidden="true"></span>
+          <span class="hero-stat"><strong>15</strong> Co-Op Delves</span>
+          <span class="hero-stat-sep" aria-hidden="true"></span>
+          <span class="hero-stat"><strong>88</strong> Combat Skills</span>
         </div>
       </div>
     </section>
 
-    <!-- World & Realms Section -->
-    <section id="world" class="section section-surface" aria-labelledby="world-heading">
+    <!-- ==================================================================
+         SECTION 2 — Full-Stage Class & Lv 50 Specialization Showcase (Midnight)
+         ================================================================== -->
+    <section id="classes" class="band band-midnight band-classes" aria-labelledby="classes-heading">
       <div class="container">
-        <header class="section-header">
-          <span class="section-eyebrow">From Steel Watch to Solstice</span>
-          <h2 id="world-heading" class="section-title">Five Strongholds, Seven Delve Biomes</h2>
+        <header class="section-header reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-gem" aria-hidden="true"></span>
+            <span>Four Academies · Eight Ascensions</span>
+          </div>
+          <h2 id="classes-heading" class="section-title">Forge Your Discipline</h2>
           <p class="section-lead">
-            Rally in handcrafted frontier cities bustling with crafters, guilds, and marketplaces—then
-            step through the Lumen Gate into untamed subterranean vaults.
+            Choose from four distinct combat classes, master dual weapon paths across 88 unlockable Skills, and ascend at Level 50 into one of eight specialized disciplines.
           </p>
+          <div class="brass-divider" aria-hidden="true">
+            <span class="brass-divider-gem"></span>
+          </div>
         </header>
 
-        <div class="world-split">
-          <div class="map-column">
-            <figure class="map-frame">
+        <!-- 4 Beveled Coin Medallion Selectors -->
+        <div id="class-medallions" class="class-medallions reveal" role="tablist" aria-label="Choose a base class"></div>
+
+        <!-- Full Theatrical Stage -->
+        <div class="class-stage reveal">
+          <div class="class-portrait-col">
+            <div class="portrait-frame">
+              <span class="portrait-corner portrait-corner-tl" aria-hidden="true"></span>
+              <span class="portrait-corner portrait-corner-tr" aria-hidden="true"></span>
+              <span class="portrait-corner portrait-corner-bl" aria-hidden="true"></span>
+              <span class="portrait-corner portrait-corner-br" aria-hidden="true"></span>
+              <div class="portrait-inner">
+                <img
+                  id="class-portrait-img"
+                  class="portrait-img"
+                  src="assets/classes/squire.webp?v=20261225"
+                  alt="Squire in-engine 3D gear showcase in Steel Watch"
+                  width="768"
+                  height="1024"
+                />
+              </div>
+            </div>
+
+            <div class="portrait-gear-plaque" aria-live="polite">
+              <div class="gear-plaque-top">
+                <span class="gear-plaque-badge">In-Engine 3D Gear</span>
+                <span id="gear-plaque-backdrop" class="gear-plaque-backdrop">Steel Watch · Day</span>
+              </div>
+              <div id="gear-plaque-set" class="gear-plaque-set">Rampar Set (Lv 75) · Relic Vanguard Mantle</div>
+              <div id="gear-plaque-weapons" class="gear-plaque-weapons">Seraphic Choirblade &amp; Seraphic Sanctuary</div>
+            </div>
+          </div>
+
+          <div class="class-detail-col">
+            <!-- Base Class / Lv 50 Spec A / Lv 50 Spec B Switcher -->
+            <div id="branch-switcher" class="branch-switcher" role="tablist" aria-label="Choose class progression branch"></div>
+
+            <div class="class-heading-block">
+              <div id="class-badges" class="class-badges-row"></div>
+              <div class="class-title-row">
+                <img
+                  id="class-stage-symbol"
+                  class="class-stage-symbol"
+                  src="assets/symbols/squire.webp?v=20261225"
+                  alt="Squire official emblem"
+                  width="48"
+                  height="48"
+                />
+                <h3 id="class-stage-title" class="class-stage-title">Squire</h3>
+              </div>
+              <p id="class-stage-weapons" class="class-stage-weapons">Weapons · Sword &amp; Shield · Dual 1H Blades · Greatsword</p>
+              <p id="class-stage-desc" class="class-stage-desc"></p>
+            </div>
+
+            <div class="class-passive-box">
+              <div id="class-passive-kicker" class="class-passive-kicker">Lv 50 Ascension Path</div>
+              <div id="class-passive-title" class="class-passive-title">Aegis or Reaver</div>
+              <p id="class-passive-text" class="class-passive-text"></p>
+            </div>
+
+            <div class="skills-showcase">
+              <div class="skills-label">
+                <span>Signature Painted Skills</span>
+                <span>Select or hover to inspect</span>
+              </div>
+              <div id="class-skill-sockets" class="skills-sockets"></div>
+              <div class="skill-inspect-plate" aria-live="polite">
+                <div class="skill-inspect-head">
+                  <span id="skill-inspect-name" class="skill-inspect-name">Heavy Slash</span>
+                  <span id="skill-inspect-tag" class="skill-inspect-tag">Physical</span>
+                </div>
+                <p id="skill-inspect-desc" class="skill-inspect-desc"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Painterly Dry-Brush Edge: Midnight -> Sunlit Parchment -->
+    <div class="brush-transition brush-to-parchment" aria-hidden="true">
+      <svg viewBox="0 0 1440 56" preserveAspectRatio="none">
+        <path fill="rgba(246,236,213,0.28)" d="M0,36 C95,18 190,42 300,26 C420,10 530,38 660,22 C790,8 920,38 1060,20 C1190,6 1315,34 1440,18 L1440,56 L0,56 Z" />
+        <path fill="#F6ECD5" d="M0,44 C70,32 145,48 235,34 C325,20 415,44 510,30 C605,16 695,42 795,28 C895,14 985,42 1090,28 C1195,14 1320,40 1440,26 L1440,56 L0,56 Z" />
+      </svg>
+    </div>
+
+    <!-- ==================================================================
+         SECTION 3 — Interactive Parchment World Atlas (Sunlit Parchment)
+         ================================================================== -->
+    <section id="world" class="band band-parchment" aria-labelledby="world-heading">
+      <div class="container-wide">
+        <header class="section-header reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-gem" aria-hidden="true"></span>
+            <span>The Cartographer's Chronicle</span>
+          </div>
+          <h2 id="world-heading" class="section-title">Chart Nineteen Living Lands</h2>
+          <p class="section-lead">
+            Select any beacon on the realm chart to inspect six bustling walkable cities and thirteen climbable open-field frontiers stretching from Level 1 to Level 110.
+          </p>
+          <div class="brass-divider" aria-hidden="true">
+            <span class="brass-divider-gem"></span>
+          </div>
+        </header>
+
+        <div class="atlas-controls reveal" role="group" aria-label="Filter world atlas landmarks">
+          <button type="button" class="parchment-filter is-active" data-atlas-filter="all" aria-pressed="true">
+            All Landmarks (19)
+          </button>
+          <button type="button" class="parchment-filter" data-atlas-filter="city" aria-pressed="false">
+            6 Walkable Cities
+          </button>
+          <button type="button" class="parchment-filter" data-atlas-filter="zone" aria-pressed="false">
+            13 Frontier Zones (Lv 1–110)
+          </button>
+        </div>
+
+        <div class="atlas-layout reveal">
+          <div class="atlas-map-frame">
+            <div id="atlas-map-stage" class="atlas-map-stage">
               <img
-                class="map-img"
-                src="assets/world-map.png"
-                alt="Illustrated cartographer map of the realms of Lumendelve"
+                class="atlas-map-img"
+                src="assets/map/world-map.webp"
+                alt="Illustrated parchment world map of Lumendelve showing all six cities and thirteen frontier zones"
                 width="1024"
                 height="1024"
+                loading="lazy"
               />
-              <figcaption class="map-caption-bar" aria-live="polite">
-                <div>
-                  <span id="map-caption-eyebrow" class="map-caption-eyebrow">Starter Stronghold • Squire</span>
-                  <h3 id="map-caption-title" class="map-caption-title">Steel Watch</h3>
-                  <p id="map-caption-sub" class="map-caption-sub">Gateway to Ironspire Vaults (Lv 1–5)</p>
-                </div>
-              </figcaption>
-            </figure>
+              <div class="atlas-map-legend" aria-hidden="true">
+                <span class="legend-item">
+                  <span class="legend-dot legend-dot-city"></span>
+                  <span>6 Cities</span>
+                </span>
+                <span class="legend-item">
+                  <span class="legend-dot legend-dot-zone"></span>
+                  <span>13 Frontiers</span>
+                </span>
+              </div>
+            </div>
           </div>
 
-          <div class="realm-list" role="list" aria-label="Strongholds and delve biomes">
-            <button class="realm-card is-selected" type="button" data-realm="steel_watch" aria-pressed="true">
-              <div class="realm-card-head">
-                <div class="realm-title-group">
-                  <span class="realm-index">01</span>
-                  <h3 class="realm-name">Steel Watch</h3>
-                </div>
-                <span class="realm-tier">Squire Stronghold</span>
-              </div>
-              <p class="realm-desc">
-                An ironclad forge bastion carved into volcanic basalt, where ember-lit smelters
-                temper steel for expeditions into the vaults below.
-              </p>
-              <div class="realm-biomes">
-                <div class="biome-item">
-                  <div class="biome-item-head">
-                    <span class="biome-item-name">Ironspire Vaults</span>
-                    <span class="biome-level-tag">Lv 1–5</span>
-                  </div>
-                  <p class="biome-item-desc">
-                    Smelting halls and riveted slag tunnels guarded by forgeborn sentinels.
-                  </p>
-                  <div class="elem-tags">
-                    <span class="elem-chip" data-el="physical">Physical</span>
-                    <span class="elem-chip" data-el="earth">Earth</span>
-                    <span class="elem-chip" data-el="fire">Fire</span>
-                  </div>
-                </div>
-              </div>
-            </button>
+          <aside id="atlas-chronicle" class="chronicle-card" aria-live="polite" aria-label="Selected landmark chronicle"></aside>
+        </div>
 
-            <button class="realm-card" type="button" data-realm="vesperwood" aria-pressed="false">
-              <div class="realm-card-head">
-                <div class="realm-title-group">
-                  <span class="realm-index">02</span>
-                  <h3 class="realm-name">Vesperwood</h3>
-                </div>
-                <span class="realm-tier">Scout Stronghold</span>
-              </div>
-              <p class="realm-desc">
-                A soaring timber sanctuary woven across emerald treetops, alive with wind-chimes,
-                guild outposts, and swift courier paths.
-              </p>
-              <div class="realm-biomes">
-                <div class="biome-item">
-                  <div class="biome-item-head">
-                    <span class="biome-item-name">Galehollow Canopy</span>
-                    <span class="biome-level-tag">Lv 1–5</span>
-                  </div>
-                  <p class="biome-item-desc">
-                    Elevated sky-bridges and wind-carved hollows swept by swift aerial ambushers.
-                  </p>
-                  <div class="elem-tags">
-                    <span class="elem-chip" data-el="wind">Wind</span>
-                    <span class="elem-chip" data-el="earth">Earth</span>
-                  </div>
-                </div>
-              </div>
-            </button>
-
-            <button class="realm-card" type="button" data-realm="runewick" aria-pressed="false">
-              <div class="realm-card-head">
-                <div class="realm-title-group">
-                  <span class="realm-index">03</span>
-                  <h3 class="realm-name">Runewick</h3>
-                </div>
-                <span class="realm-tier">Arcanist Stronghold</span>
-              </div>
-              <p class="realm-desc">
-                A towering quartz spire library where scholars decode crystalline ley-lines and
-                channel volatile elemental energy.
-              </p>
-              <div class="realm-biomes">
-                <div class="biome-item">
-                  <div class="biome-item-head">
-                    <span class="biome-item-name">Prism Vaults</span>
-                    <span class="biome-level-tag">Lv 1–5</span>
-                  </div>
-                  <p class="biome-item-desc">
-                    Refracted crystal catacombs humming with unstable Fire, Ice, and arcane constructs.
-                  </p>
-                  <div class="elem-tags">
-                    <span class="elem-chip" data-el="fire">Fire</span>
-                    <span class="elem-chip" data-el="ice">Ice</span>
-                  </div>
-                </div>
-              </div>
-            </button>
-
-            <button class="realm-card" type="button" data-realm="sunhaven" aria-pressed="false">
-              <div class="realm-card-head">
-                <div class="realm-title-group">
-                  <span class="realm-index">04</span>
-                  <h3 class="realm-name">Sunhaven</h3>
-                </div>
-                <span class="realm-tier">Acolyte Stronghold</span>
-              </div>
-              <p class="realm-desc">
-                A dawnlit harbor cloister rising beside golden tides, sheltering pilgrims and
-                sanctum keepers returning from drowned ruins.
-              </p>
-              <div class="realm-biomes">
-                <div class="biome-item">
-                  <div class="biome-item-head">
-                    <span class="biome-item-name">Dawnlit Sanctum</span>
-                    <span class="biome-level-tag">Lv 1–5</span>
-                  </div>
-                  <p class="biome-item-desc">
-                    Flooded bell-cloisters where golden radiance clashes against encroaching shadow fissures.
-                  </p>
-                  <div class="elem-tags">
-                    <span class="elem-chip" data-el="light">Light</span>
-                    <span class="elem-chip" data-el="water">Water</span>
-                    <span class="elem-chip" data-el="dark">Dark</span>
-                  </div>
-                </div>
-              </div>
-            </button>
-
-            <button class="realm-card" type="button" data-realm="solstice" aria-pressed="false">
-              <div class="realm-card-head">
-                <div class="realm-title-group">
-                  <span class="realm-index">05</span>
-                  <h3 class="realm-name">Solstice</h3>
-                </div>
-                <span class="realm-tier">Grand Convergence • Lv 6–100</span>
-              </div>
-              <p class="realm-desc">
-                The central Lumen Gate nexus where delvers from every stronghold unite to brave
-                three escalating realms leading into the deepest astral rifts.
-              </p>
-              <div class="realm-biomes">
-                <div class="biome-item">
-                  <div class="biome-item-head">
-                    <span class="biome-item-name">Sunken Causeway</span>
-                    <span class="biome-level-tag">Lv 6–10</span>
-                  </div>
-                  <p class="biome-item-desc">
-                    Breached aqueducts and submerged sluiceways patrolled by tidal bell-guardians.
-                  </p>
-                  <div class="elem-tags">
-                    <span class="elem-chip" data-el="water">Water</span>
-                    <span class="elem-chip" data-el="earth">Earth</span>
-                  </div>
-                </div>
-
-                <div class="biome-item">
-                  <div class="biome-item-head">
-                    <span class="biome-item-name">Emberroot Hollows</span>
-                    <span class="biome-level-tag">Lv 11–15</span>
-                  </div>
-                  <p class="biome-item-desc">
-                    Smoldering subterranean root-altars and volcanic vents beneath Solstice Ridge.
-                  </p>
-                  <div class="elem-tags">
-                    <span class="elem-chip" data-el="fire">Fire</span>
-                    <span class="elem-chip" data-el="earth">Earth</span>
-                    <span class="elem-chip" data-el="dark">Dark</span>
-                  </div>
-                </div>
-
-                <div class="biome-item">
-                  <div class="biome-item-head">
-                    <span class="biome-item-name">Shattered Lumenworks</span>
-                    <span class="biome-level-tag">Lv 16–100</span>
-                  </div>
-                  <p class="biome-item-desc">
-                    Fractured astral machinery at the heart of the convergence, unlocking endgame
-                    rifts all the way to Level 100.
-                  </p>
-                  <div class="elem-tags">
-                    <span class="elem-chip" data-el="light">Light</span>
-                    <span class="elem-chip" data-el="dark">Dark</span>
-                    <span class="elem-chip" data-el="ice">Ice</span>
-                  </div>
-                </div>
-              </div>
-            </button>
-          </div>
+        <!-- Quick-Jump Strip for Mobile & Keyboard Explorers -->
+        <div class="atlas-index reveal" aria-label="Quick-jump atlas index">
+          <div id="atlas-jump-cities" class="atlas-index-group"></div>
+          <div id="atlas-jump-zones" class="atlas-index-group"></div>
         </div>
       </div>
     </section>
 
-    <!-- Core Pillars Section -->
-    <section id="features" class="section" aria-labelledby="features-heading">
+    <!-- Painterly Dry-Brush Edge: Sunlit Parchment -> Midnight -->
+    <div class="brush-transition brush-to-midnight" aria-hidden="true">
+      <svg viewBox="0 0 1440 56" preserveAspectRatio="none">
+        <path fill="rgba(18,24,43,0.32)" d="M0,22 C110,40 230,12 365,30 C495,46 615,14 750,30 C885,46 1010,16 1150,32 C1270,46 1365,20 1440,28 L1440,56 L0,56 Z" />
+        <path fill="#12182B" d="M0,30 C95,46 210,18 335,36 C455,50 580,22 715,38 C850,52 975,24 1110,38 C1235,50 1350,26 1440,34 L1440,56 L0,56 Z" />
+      </svg>
+    </div>
+
+    <!-- ==================================================================
+         SECTION 4 — Living World In-Engine Showcase: Day / Dusk / Night & Climbing
+         ================================================================== -->
+    <section id="gameplay" class="band band-midnight" aria-labelledby="gameplay-heading">
       <div class="container">
-        <header class="section-header section-header-centered">
-          <span class="section-eyebrow">The Delver's Craft</span>
-          <h2 id="features-heading" class="section-title">A World Built for Co-op Adventure</h2>
+        <header class="section-header reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-gem" aria-hidden="true"></span>
+            <span>Captured Directly In-Engine</span>
+          </div>
+          <h2 id="gameplay-heading" class="section-title">A Living 3D World From Dawn to Starlight</h2>
           <p class="section-lead">
-            Fluid action, thriving player hubs, and seamless party expeditions come together in a
-            vivid fantasy world.
+            Every frontier cycles seamlessly across daylight, golden dusk, and starlit night—and every mountain ridge is built to be climbed.
           </p>
+          <div class="brass-divider" aria-hidden="true">
+            <span class="brass-divider-gem"></span>
+          </div>
         </header>
 
-        <div class="pillars-grid">
-          <article class="surface-card pillar-card">
-            <div class="pillar-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M14.5 17.5 3 6V3h3l11.5 11.5" />
-                <path d="M13 19l6-6" />
-                <path d="M16 16l4 4" />
-                <path d="M19 21l2-2" />
-              </svg>
+        <!-- Interactive Day / Dusk / Night Stage -->
+        <div class="reveal">
+          <div class="tod-toolbar">
+            <div id="tod-zone-tabs" class="tod-zone-tabs" role="group" aria-label="Choose frontier zone"></div>
+
+            <div class="tod-time-switch" role="group" aria-label="Choose time of day">
+              <button type="button" class="tod-time-btn is-active" data-time="day" aria-pressed="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="4" />
+                  <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2" />
+                </svg>
+                <span>Sunlit Day</span>
+              </button>
+              <button type="button" class="tod-time-btn" data-time="dusk" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                  <path d="M12 10V2M4.93 10.93l1.41 1.41M2 18h2M20 18h2M19.07 10.93l-1.41 1.41M22 22H2M16 18a4 4 0 0 0-8 0" />
+                </svg>
+                <span>Golden Dusk</span>
+              </button>
+              <button type="button" class="tod-time-btn" data-time="night" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                </svg>
+                <span>Starlit Night</span>
+              </button>
             </div>
-            <h3>Tactical Co-op Combat</h3>
+          </div>
+
+          <div class="tod-stage-frame">
+            <div class="tod-stage-viewport">
+              <img
+                id="tod-stage-img"
+                class="tod-stage-img"
+                src="assets/ingame/tod/crossroads_basin_day.webp"
+                alt="Crossroads Basin in sunlit daylight"
+                width="1280"
+                height="720"
+                loading="lazy"
+              />
+            </div>
+            <div class="tod-caption-bar">
+              <div>
+                <div id="tod-caption-title" class="tod-caption-title">Crossroads Basin · The Great Cistern (Sunlit Day)</div>
+                <p id="tod-caption-text" class="tod-caption-text"></p>
+              </div>
+              <span class="tod-engine-badge">Real-Time 3D Capture · Zero HUD</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Auto-Climb & Open-World Vertical Exploration Highlight -->
+        <div class="climb-showcase reveal">
+          <div class="climb-video-frame">
+            <video
+              id="climb-video"
+              class="climb-video"
+              autoplay
+              loop
+              muted
+              playsinline
+              poster="assets/video/climb-poster.webp"
+              width="1040"
+              height="780"
+            >
+              <source src="assets/video/climb.webm" type="video/webm" />
+              <source src="assets/video/climb.mp4" type="video/mp4" />
+            </video>
+            <button
+              id="climb-video-toggle"
+              class="video-toggle-btn"
+              type="button"
+              aria-pressed="false"
+            >
+              Pause Clip
+            </button>
+          </div>
+
+          <div class="climb-copy">
+            <div class="eyebrow">
+              <span class="eyebrow-gem" aria-hidden="true"></span>
+              <span>Vertical Open-Field Exploration</span>
+            </div>
+            <h3>See a Peak? Climb Straight to the Summit.</h3>
             <p>
-              Read crisp enemy windups to land decisive <strong>Perfect Parries</strong>, weave
-              elemental counters across eight affinities, and coordinate timed shields, staggers,
-              and burst windows with your squad.
+              Walk straight onto cliff faces and crags with seamless auto-climb across all thirteen frontiers. Every horizon hides vantage vistas, tucked-away summit packs, and roaming Notorious Monsters waiting above the treeline.
             </p>
-            <ul class="pillar-list">
-              <li>Seamless 1–4 player dungeon expeditions</li>
-              <li>Skill-driven dodges and Perfect Parries</li>
-              <li>Unlockable combat Glyphs and class synergies</li>
+            <ul class="climb-facts">
+              <li>
+                <span class="fact-diamond" aria-hidden="true"></span>
+                <span><strong>Climbable Peaks &amp; Summit Packs</strong> rewarded on high ridges in every open-field zone.</span>
+              </li>
+              <li>
+                <span class="fact-diamond" aria-hidden="true"></span>
+                <span><strong>Two Scenic Vistas &amp; Campfires</strong> per region for resting, cooking feasts, and spotting rare spawns.</span>
+              </li>
+              <li>
+                <span class="fact-diamond" aria-hidden="true"></span>
+                <span><strong>Failure-Free Dynamic Events</strong> rally passing adventurers around zone landmarks without rigid queues.</span>
+              </li>
             </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Painterly Dry-Brush Edge: Midnight -> Sunlit Parchment -->
+    <div class="brush-transition brush-to-parchment" aria-hidden="true">
+      <svg viewBox="0 0 1440 56" preserveAspectRatio="none">
+        <path fill="rgba(246,236,213,0.28)" d="M0,32 C125,14 250,40 390,22 C520,6 645,38 785,20 C915,6 1055,36 1200,20 C1310,8 1390,32 1440,22 L1440,56 L0,56 Z" />
+        <path fill="#F6ECD5" d="M0,42 C110,24 225,48 355,32 C485,16 610,44 745,28 C880,14 1015,44 1155,28 C1280,14 1370,38 1440,28 L1440,56 L0,56 Z" />
+      </svg>
+    </div>
+
+    <!-- ==================================================================
+         SECTION 5 — Tactile Gameplay Pillars (Alternating Editorial Showcase)
+         ================================================================== -->
+    <section class="band band-parchment" aria-labelledby="pillars-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-gem" aria-hidden="true"></span>
+            <span>Co-Op Depth · Living Towns · Craft &amp; Hearth</span>
+          </div>
+          <h2 id="pillars-heading" class="section-title">Adventure At Your Own Cadence</h2>
+          <p class="section-lead">
+            Push Ascended Tier 6 delves with a four-player squad, trade forged gear at Solstice's Grand Bazaar, or spend a sunlit afternoon fishing beside a crackling campfire.
+          </p>
+          <div class="brass-divider" aria-hidden="true">
+            <span class="brass-divider-gem"></span>
+          </div>
+        </header>
+
+        <div class="editorial-rows">
+          <!-- Row 1: Live-Action Co-op Combat & Perfect Parry -->
+          <article class="editorial-row reveal">
+            <div class="editorial-media">
+              <div class="brass-photo-frame">
+                <div class="brass-photo-inner">
+                  <img
+                    src="assets/ingame/live/ironspire_delve_hud.webp"
+                    alt="Live Ironspire Vaults delve gameplay showing forged-gold HUD and six-slot skill bar"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                  />
+                  <span class="photo-caption-pill">Live Delve · The Ironspire Vaults</span>
+                </div>
+              </div>
+
+              <div class="delve-strip-wrap">
+                <div class="delve-strip-head">
+                  <span>7 Delve Biomes · Click Any Painting</span>
+                  <span id="delve-strip-active">The Ironspire Vaults</span>
+                </div>
+                <div id="delve-biome-strip" class="delve-strip"></div>
+              </div>
+            </div>
+
+            <div class="editorial-copy">
+              <div class="editorial-kicker">Pillar I · Real-Time Action</div>
+              <h3 class="editorial-title">Live-Action Co-Op Combat &amp; Perfect Parry</h3>
+              <p class="editorial-text">
+                Step solo or in 1–4 player parties into crisp 20Hz live-action combat. Read golden boss windups to trigger timed Perfect Parries, slot six active abilities from 88 Skills, and stack elemental affinities through fifteen delves across seven handcrafted biomes.
+              </p>
+              <ul class="pillar-facts">
+                <li class="pillar-fact">
+                  <span class="pillar-fact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+                  </span>
+                  <div>
+                    <strong>Timed Perfect Parry &amp; Evade Counters</strong>
+                    <span>Turn heavy enemy telegraphs into barriers, staggers, and burst openings.</span>
+                  </div>
+                </li>
+                <li class="pillar-fact">
+                  <span class="pillar-fact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
+                  </span>
+                  <div>
+                    <strong>88 Skills &amp; Elemental Affinities</strong>
+                    <span>Rank up skills from 1 to 10 and exploit 1.5× elemental matchups across 6 slots.</span>
+                  </div>
+                </li>
+                <li class="pillar-fact">
+                  <span class="pillar-fact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg>
+                  </span>
+                  <div>
+                    <strong>Ascended Tier 6 &amp; Enlightenment 1–1,000</strong>
+                    <span>15 Delves, daily featured rotations, 8 Lumenbound Relics, and endless mastery.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
           </article>
 
-          <article class="surface-card pillar-card">
-            <div class="pillar-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 21h18" />
-                <path d="M5 21V7l7-4 7 4v14" />
-                <path d="M9 21v-6h6v6" />
-                <path d="M9 10h.01" />
-                <path d="M15 10h.01" />
-              </svg>
+          <!-- Row 2 (Reversed): Six Bustling Cities & Player-Driven Economy -->
+          <article class="editorial-row is-reversed reveal">
+            <div class="editorial-media">
+              <div class="brass-photo-frame">
+                <div class="brass-photo-inner">
+                  <img
+                    id="pillar-cities-img"
+                    src="assets/ingame/live/solstice_plaza.webp"
+                    alt="Solstice central plaza bustling with townsfolk and glowing crystal banners"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                  />
+                  <span id="pillar-cities-cap" class="photo-caption-pill">Solstice · Grand Crossroads Plaza</span>
+                </div>
+              </div>
+
+              <div
+                class="media-subtabs"
+                data-photo-switcher
+                data-target-img="pillar-cities-img"
+                data-target-cap="pillar-cities-cap"
+                role="group"
+                aria-label="Preview live city plazas"
+              >
+                <button
+                  type="button"
+                  class="media-subtab is-active"
+                  aria-pressed="true"
+                  data-src="assets/ingame/live/solstice_plaza.webp"
+                  data-caption="Solstice · Grand Crossroads Plaza"
+                  data-alt="Solstice central plaza bustling with townsfolk"
+                >
+                  Solstice
+                </button>
+                <button
+                  type="button"
+                  class="media-subtab"
+                  aria-pressed="false"
+                  data-src="assets/ingame/live/glaris_village.webp"
+                  data-caption="Glaris · Starter Hearth Village"
+                  data-alt="Glaris sunlit frontier starter village"
+                >
+                  Glaris
+                </button>
+                <button
+                  type="button"
+                  class="media-subtab"
+                  aria-pressed="false"
+                  data-src="assets/ingame/live/runewick_observatory.webp"
+                  data-caption="Runewick · Observatory Plazas"
+                  data-alt="Runewick crystalline observatory plaza"
+                >
+                  Runewick
+                </button>
+                <button
+                  type="button"
+                  class="media-subtab"
+                  aria-pressed="false"
+                  data-src="assets/ingame/live/sunhaven_courtyard.webp"
+                  data-caption="Sunhaven · Dawn Courtyard"
+                  data-alt="Sunhaven sunlit coastal villas and courtyard"
+                >
+                  Sunhaven
+                </button>
+              </div>
             </div>
-            <h3>Living Strongholds &amp; Economy</h3>
-            <p>
-              Every expedition begins in bustling frontier plazas. Temper new gear at the Forge,
-              trade rare loot on the player Marketplace, refresh your style, and rally inside the
-              Guild Hall.
-            </p>
-            <ul class="pillar-list">
-              <li>Five distinct walkable strongholds</li>
-              <li>Player-driven Marketplace &amp; gear crafting</li>
-              <li>Guild halls, trainers, and cosmetic stylists</li>
-            </ul>
+
+            <div class="editorial-copy">
+              <div class="editorial-kicker">Pillar II · Social Strongholds</div>
+              <h3 class="editorial-title">Six Bustling Cities &amp; Player-Driven Economy</h3>
+              <p class="editorial-text">
+                Every stronghold is a full walkable 3D town alive with townsfolk, guild halls, and craftspeople. Trade drops directly with other adventurers at the Marketplace, pool treasures in your Shared Bank, and temper prized weapons at the Forge.
+              </p>
+              <ul class="pillar-facts">
+                <li class="pillar-fact">
+                  <span class="pillar-fact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+                  </span>
+                  <div>
+                    <strong>Guild Halls, Parties &amp; Shared Bank</strong>
+                    <span>Build guilds, share XP and Camaraderie bonuses in 2–4 player parties, and transfer loot across heroes.</span>
+                  </div>
+                </li>
+                <li class="pillar-fact">
+                  <span class="pillar-fact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>
+                  </span>
+                  <div>
+                    <strong>The Forge (+1 to +10 &amp; Affix Reforging)</strong>
+                    <span>Upgrade weapons and armor with Forge Cubes, Affix Cubes, and earned Lumen Dust.</span>
+                  </div>
+                </li>
+                <li class="pillar-fact">
+                  <span class="pillar-fact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9 10h4.5a1.5 1.5 0 0 1 0 3H9m0 0h5a1.5 1.5 0 0 1 0 3H9"/></svg>
+                  </span>
+                  <div>
+                    <strong>Player-to-Player Marketplace</strong>
+                    <span>List gear, skill tomes, harvested reagents, and fresh catches across one shared realm economy.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
           </article>
 
-          <article class="surface-card pillar-card">
-            <div class="pillar-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10" />
-                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
-              </svg>
+          <!-- Row 3: Life Beyond the Blade — Gathering, Fishing, Hearth & Pets -->
+          <article class="editorial-row reveal">
+            <div class="editorial-media">
+              <div class="brass-photo-frame">
+                <div class="brass-photo-inner">
+                  <img
+                    id="pillar-life-img"
+                    src="assets/ingame/live/steel_watch_crucible.webp"
+                    alt="Steel Watch Great Crucible plaza showing townsfolk and a companion pick-up pet"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                  />
+                  <span id="pillar-life-cap" class="photo-caption-pill">Steel Watch · Great Crucible &amp; Companion Pet</span>
+                </div>
+              </div>
+
+              <div
+                class="media-subtabs"
+                data-photo-switcher
+                data-target-img="pillar-life-img"
+                data-target-cap="pillar-life-cap"
+                role="group"
+                aria-label="Preview town craft and companions"
+              >
+                <button
+                  type="button"
+                  class="media-subtab is-active"
+                  aria-pressed="true"
+                  data-src="assets/ingame/live/steel_watch_crucible.webp"
+                  data-caption="Steel Watch · Great Crucible & Companion Pet"
+                  data-alt="Steel Watch Great Crucible plaza with companion pet"
+                >
+                  Steel Watch &amp; Pet
+                </button>
+                <button
+                  type="button"
+                  class="media-subtab"
+                  aria-pressed="false"
+                  data-src="assets/ingame/live/vesperwood_canopy.webp"
+                  data-caption="Vesperwood · High Boughs Skybridges"
+                  data-alt="Vesperwood elevated timber skybridges"
+                >
+                  Vesperwood Canopy
+                </button>
+              </div>
             </div>
-            <h3>Cross-Platform Adventure</h3>
-            <p>
-              Designed from the ground up for responsive, atmospheric play wherever your party
-              gathers. Step into Founder's Access on macOS today with keyboard, mouse, or
-              controller—and prepare for iOS cross-play ahead.
-            </p>
-            <ul class="pillar-list">
-              <li>Native macOS Universal Launcher</li>
-              <li>Full keyboard, mouse &amp; gamepad support</li>
-              <li>Shared account progression across devices</li>
-            </ul>
+
+            <div class="editorial-copy">
+              <div class="editorial-kicker">Pillar III · Hearth &amp; Companions</div>
+              <h3 class="editorial-title">Life Beyond the Blade: Gathering, Fishing, Hearth &amp; Pets</h3>
+              <p class="editorial-text">
+                Step off the dungeon trail whenever the mood strikes. Mine rare ore veins, chop timber, cast lines into player-instanced fishing holes, cook shared campfire feasts, dye every outfit freely, and adopt a loyal Pick-Up Pet to gather your spoils.
+              </p>
+              <ul class="pillar-facts">
+                <li class="pillar-fact">
+                  <span class="pillar-fact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z"/><path d="M18 12v.5M2 9l4 3-4 3"/></svg>
+                  </span>
+                  <div>
+                    <strong>Four Gathering Disciplines &amp; Perfect-Hook Fishing</strong>
+                    <span>Level Mining, Woodcutting, Foraging, and Fishing (Lv 1–100) across instanced ponds in every zone.</span>
+                  </div>
+                </li>
+                <li class="pillar-fact">
+                  <span class="pillar-fact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/></svg>
+                  </span>
+                  <div>
+                    <strong>Hearth Cooking, Campfire Feasts &amp; Free Wardrobe Dyeing</strong>
+                    <span>Share buffing feasts with allies and customize outfits, back pieces, titles, and per-slot dyes freely.</span>
+                  </div>
+                </li>
+                <li class="pillar-fact">
+                  <span class="pillar-fact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg>
+                  </span>
+                  <div>
+                    <strong>Five Dyeable Auto-Loot Pick-Up Pets</strong>
+                    <span>Unlock Hound Pup, Maine Coon, Drake Lizard, Woolly Sheep, or Eagle-Owl at Lv 25+ to collect loot up to 15m.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Bottom CTA Banner -->
-    <section class="cta-section" aria-labelledby="cta-heading">
-      <div class="container">
-        <div class="cta-banner">
-          <span class="section-eyebrow">Founder's Access</span>
-          <h2 id="cta-heading">Enter the Delve</h2>
-          <p>
-            Download the macOS Launcher with your Founder Access Code and step through the Lumen
-            Gate today.
+    <!-- Painterly Dry-Brush Edge: Sunlit Parchment -> Midnight -->
+    <div class="brush-transition brush-to-midnight" aria-hidden="true">
+      <svg viewBox="0 0 1440 56" preserveAspectRatio="none">
+        <path fill="rgba(18,24,43,0.32)" d="M0,26 C115,42 225,14 350,32 C475,48 610,16 740,34 C875,48 1000,18 1135,34 C1265,48 1365,22 1440,30 L1440,56 L0,56 Z" />
+        <path fill="#12182B" d="M0,34 C105,48 215,20 340,38 C465,52 595,24 730,40 C865,54 990,26 1125,40 C1255,52 1355,28 1440,36 L1440,56 L0,56 Z" />
+      </svg>
+    </div>
+
+    <!-- ==================================================================
+         SECTION 6 — Filterable Media Gallery & Lightbox (Midnight)
+         ================================================================== -->
+    <section id="gallery" class="band band-midnight" aria-labelledby="gallery-heading">
+      <div class="container-wide">
+        <header class="section-header reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-gem" aria-hidden="true"></span>
+            <span>Illustrated Vistas &amp; Live Engine Captures</span>
+          </div>
+          <h2 id="gallery-heading" class="section-title">The Illuminated Gallery</h2>
+          <p class="section-lead">
+            Inspect live 3D captures and in-engine hero gear showcases alongside hand-painted frontiers, strongholds, and subterranean delve biomes. Select any plate to view fullscreen.
           </p>
-          <div class="cta-actions">
-            <a class="btn btn-primary" href="downloads/">Download for macOS</a>
-            <a class="btn btn-secondary" href="wiki/">Explore the Codex</a>
+          <div class="brass-divider" aria-hidden="true">
+            <span class="brass-divider-gem"></span>
+          </div>
+        </header>
+
+        <div class="gallery-filters reveal" role="tablist" aria-label="Filter gallery category">
+          <button type="button" class="gallery-filter-btn is-active" data-gallery-filter="all" role="tab" aria-selected="true">
+            All Highlights (16)
+          </button>
+          <button type="button" class="gallery-filter-btn" data-gallery-filter="ingame" role="tab" aria-selected="false">
+            In-Engine 3D (15)
+          </button>
+          <button type="button" class="gallery-filter-btn" data-gallery-filter="frontiers" role="tab" aria-selected="false">
+            13 Frontiers (13)
+          </button>
+          <button type="button" class="gallery-filter-btn" data-gallery-filter="cities_delves" role="tab" aria-selected="false">
+            Cities &amp; Delves (13)
+          </button>
+          <button type="button" class="gallery-filter-btn" data-gallery-filter="classes" role="tab" aria-selected="false">
+            Classes &amp; Specs (12)
+          </button>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid is-masonry reveal"></div>
+      </div>
+    </section>
+
+    <!-- Painterly Dry-Brush Edge: Midnight -> Sunlit Parchment -->
+    <div class="brush-transition brush-to-parchment" aria-hidden="true">
+      <svg viewBox="0 0 1440 56" preserveAspectRatio="none">
+        <path fill="rgba(246,236,213,0.28)" d="M0,34 C120,16 245,42 380,24 C510,8 640,38 775,22 C910,8 1045,38 1190,22 C1305,10 1385,34 1440,24 L1440,56 L0,56 Z" />
+        <path fill="#F6ECD5" d="M0,44 C105,26 225,50 355,34 C485,18 615,46 750,30 C885,16 1020,46 1160,30 C1285,16 1375,40 1440,30 L1440,56 L0,56 Z" />
+      </svg>
+    </div>
+
+    <!-- ==================================================================
+         SECTION 7 — Cross-Play, Controls & Coming Soon FAQ (Sunlit Parchment)
+         ================================================================== -->
+    <section id="faq" class="band band-parchment" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-intro reveal">
+            <div class="section-header section-header-left">
+              <div class="eyebrow">
+                <span class="eyebrow-gem" aria-hidden="true"></span>
+                <span>Before You Step Through</span>
+              </div>
+              <h2 id="faq-heading" class="section-title">Traveler's Briefing</h2>
+              <p class="section-lead">
+                Essential details on upcoming platform launches, true cross-progression, input parity, solo and party play, and where to track live development.
+              </p>
+              <div class="brass-divider" aria-hidden="true">
+                <span class="brass-divider-gem"></span>
+              </div>
+            </div>
+
+            <div class="faq-quick-links">
+              <a class="btn btn-parchment btn-sm" href="wiki/">Codex Wiki (6,085 Entries)</a>
+              <a class="btn btn-parchment btn-sm" href="releases/">202 Release Notes</a>
+              <a class="btn btn-parchment btn-sm" href="support/">Support Center</a>
+            </div>
+          </div>
+
+          <div class="faq-list reveal">
+            <details class="faq-item" open>
+              <summary>
+                <span>When does Lumendelve release and on what platforms?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Lumendelve is <strong>Coming Soon</strong> on <strong>iOS, Android, macOS, and Windows</strong>. Join the
+                  <a data-discord-link href="https://discord.gg/JygmYR4Qb" target="_blank" rel="noopener noreferrer">official Lumendelve Discord</a>
+                  for launch announcements, community playtest waves, and live developer dispatches.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Does Lumendelve support cross-play and cross-progression?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Yes. Every adventurer plays in <strong>one shared realm</strong> across iOS, Android, macOS, and Windows with unified account progression, hero slots, guild membership, Shared Bank, and Marketplace listings. Start a delve on desktop and gather by the campfire on mobile seamlessly.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>How do controls work across mobile and desktop?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Lumendelve is engineered for full control parity across <strong>Touch</strong> (supporting both portrait and landscape layouts), <strong>Keyboard &amp; Mouse</strong>, and <strong>fully remappable Gamepads/Controllers</strong>—including complete menu navigation, map cursors, and an LT Quick Wheel.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Can I play solo, or do I need a full party?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Play comfortably solo at your own pace across all thirteen frontiers, quests, gathering skills, and delves—or join seamlessly with <strong>2 to 4 players</strong> for Camaraderie bonuses, shared XP and loot, roaming Notorious Monsters, and high-tier Co-op Delves.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>What sets the Lumen Gates and the six cities apart?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Ancient Lumen Gates link Lumendelve's sunlit realms to subterranean vaults and rifts threatened by <strong>the Opacian</strong>, while each of the four academy cities preserves its own fierce civic pride and rival chronicle of how the old alliance fractured—even if Solstice's official charters insist every account agrees.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Where can I follow updates and browse complete game data?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Explore all 202 chronological updates in the <a href="releases/">Release Notes Archive</a>, search 6,085 live skills, gear sets, zones, and drop tables in the <a href="wiki/">Official Codex Wiki</a>, or join the conversation directly on <a data-discord-link href="https://discord.gg/JygmYR4Qb" target="_blank" rel="noopener noreferrer">Discord</a>.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Painterly Dry-Brush Edge: Sunlit Parchment -> Starry Gate Band -->
+    <div class="brush-transition brush-to-midnight" aria-hidden="true">
+      <svg viewBox="0 0 1440 56" preserveAspectRatio="none">
+        <path fill="rgba(11,16,32,0.34)" d="M0,24 C120,42 235,14 365,30 C495,46 625,14 760,30 C895,46 1025,16 1165,32 C1285,46 1375,20 1440,28 L1440,56 L0,56 Z" />
+        <path fill="#0B1020" d="M0,32 C110,48 225,20 355,36 C485,52 615,22 750,38 C885,54 1015,24 1150,38 C1275,52 1365,26 1440,34 L1440,56 L0,56 Z" />
+      </svg>
+    </div>
+
+    <!-- ==================================================================
+         SECTION 8 — Starry Lumen Gate "Coming Soon" Enlistment Band (#platforms)
+         ================================================================== -->
+    <section id="platforms" class="band-gate" aria-labelledby="gate-heading">
+      <div class="gate-backdrop" aria-hidden="true">
+        <img
+          src="assets/hero/starry-gate.webp"
+          alt=""
+          width="1248"
+          height="780"
+          loading="lazy"
+        />
+      </div>
+      <div class="gate-scrim" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="gate-inner reveal">
+          <img
+            class="gate-crest"
+            src="assets/brand/crest.svg"
+            alt=""
+            width="68"
+            height="68"
+            loading="lazy"
+          />
+          <div class="eyebrow">
+            <span class="eyebrow-gem" aria-hidden="true"></span>
+            <span>Cross-Play · Four Platforms</span>
+          </div>
+          <h2 id="gate-heading" class="section-title">The Lumen Gate Awaits</h2>
+          <p class="section-lead">
+            Gather your lantern, choose your academy, and be among the first to step through when the gates open across desktop and mobile.
+          </p>
+
+          <div class="platform-plaques" aria-label="Upcoming platforms">
+            <div class="platform-plaque">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                <path d="M10.5 5h3M12 18h.01" />
+              </svg>
+              <span class="platform-plaque-name">iOS</span>
+              <span class="platform-plaque-badge">Coming Soon</span>
+            </div>
+
+            <div class="platform-plaque">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="3" width="14" height="18" rx="2" />
+                <path d="M9 17h6" />
+              </svg>
+              <span class="platform-plaque-name">Android</span>
+              <span class="platform-plaque-badge">Coming Soon</span>
+            </div>
+
+            <div class="platform-plaque">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="12" rx="2" />
+                <path d="M2 20h20" />
+              </svg>
+              <span class="platform-plaque-name">macOS</span>
+              <span class="platform-plaque-badge">Coming Soon</span>
+            </div>
+
+            <div class="platform-plaque">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="12" rx="2" />
+                <path d="M8 20h8M12 16v4" />
+              </svg>
+              <span class="platform-plaque-name">Windows</span>
+              <span class="platform-plaque-badge">Coming Soon</span>
+            </div>
+          </div>
+
+          <p class="gate-parity-note">
+            One Realm · Full Cross-Play · Touch, Keyboard &amp; Controller Parity
+          </p>
+
+          <div class="gate-actions">
+            <a
+              class="btn btn-gold"
+              data-discord-link
+              href="https://discord.gg/JygmYR4Qb"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.11 13.11 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028ZM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z" />
+              </svg>
+              <span>Join the Lumendelve Discord</span>
+            </a>
+            <a class="btn btn-midnight" href="wiki/">Browse the Codex</a>
+            <a class="btn btn-midnight" href="releases/">View All 202 Release Notes</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- ====================================================================
+       Unified Multi-Column Footer
+       ==================================================================== -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <a class="footer-brand" href="#top" aria-label="Back to top of Lumendelve">
-        <img src="favicon.svg" alt="" width="24" height="24" aria-hidden="true" />
-        <span class="footer-title">LUMENDELVE</span>
-      </a>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="footer-brand-row" href="#top" aria-label="Back to top">
+            <img src="assets/brand/crest.svg" alt="" width="32" height="32" loading="lazy" />
+            <span class="brand-text">LUMENDELVE</span>
+          </a>
+          <p class="footer-blurb">
+            A painterly co-op fantasy MMO across six walkable cities, thirteen climbable frontiers, and fifteen subterranean delves. Coming soon to iOS, Android, macOS, and Windows.
+          </p>
+        </div>
 
-      <div class="footer-links">
-        <a class="footer-link" href="downloads/">Downloads</a>
-        <a class="footer-link" href="wiki/">Codex Wiki</a>
+        <div>
+          <h2 class="footer-col-title">Explore</h2>
+          <ul class="footer-links">
+            <li><a href="#world">World Atlas</a></li>
+            <li><a href="#classes">Classes &amp; Specs</a></li>
+            <li><a href="#gameplay">Living World</a></li>
+            <li><a href="#gallery">Media Gallery</a></li>
+            <li><a href="wiki/">Codex Wiki</a></li>
+            <li><a href="releases/">Release Notes</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-col-title">Community</h2>
+          <ul class="footer-links">
+            <li>
+              <a
+                data-discord-link
+                href="https://discord.gg/JygmYR4Qb"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Official Discord
+              </a>
+            </li>
+            <li><a href="support/">Support Center</a></li>
+            <li><a href="#faq">Traveler's FAQ</a></li>
+            <li><a href="#platforms">Coming Soon Platforms</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-col-title">Legal &amp; Store</h2>
+          <ul class="footer-links">
+            <li><a href="privacy/">Privacy Policy</a></li>
+            <li><a href="terms/">Terms of Service</a></li>
+            <li><a href="account-deletion/">Account Deletion</a></li>
+            <li><a data-support-email data-support-email-text href="mailto:dev@njorda.net">dev@njorda.net</a></li>
+          </ul>
+        </div>
       </div>
 
-      <p class="copyright">© 2026 Lumendelve</p>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lumendelve. All rights reserved.</span>
+        <span>Latest Chronicle · v0.104.5 · Coming Soon on iOS, Android, macOS &amp; Windows</span>
+      </div>
     </div>
   </footer>
 
-  <script src="app.js?v=20261130" defer></script>
+  <!-- ====================================================================
+       Coming Soon Cross-Play & Platforms Modal
+       ==================================================================== -->
+  <div
+    id="platforms-modal"
+    class="modal-shell"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="platforms-modal-title"
+    aria-hidden="true"
+  >
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog">
+      <button
+        id="platforms-modal-close"
+        class="modal-close"
+        type="button"
+        aria-label="Close Coming Soon dialog"
+        data-modal-close
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+
+      <div class="modal-head">
+        <img class="modal-crest" src="assets/brand/crest.svg" alt="" width="58" height="58" loading="lazy" />
+        <h2 id="platforms-modal-title" class="modal-title">Coming Soon to Four Platforms</h2>
+        <p class="modal-lead">
+          One shared sunlit realm across mobile and desktop—with seamless cross-progression and full input parity from day one.
+        </p>
+      </div>
+
+      <div class="modal-platforms-grid">
+        <div class="modal-platform-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 5h3M12 18h.01"/></svg>
+          <span class="modal-platform-name">iOS</span>
+          <span class="modal-platform-status">Coming Soon</span>
+        </div>
+        <div class="modal-platform-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 17h6"/></svg>
+          <span class="modal-platform-name">Android</span>
+          <span class="modal-platform-status">Coming Soon</span>
+        </div>
+        <div class="modal-platform-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+          <span class="modal-platform-name">macOS</span>
+          <span class="modal-platform-status">Coming Soon</span>
+        </div>
+        <div class="modal-platform-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+          <span class="modal-platform-name">Windows</span>
+          <span class="modal-platform-status">Coming Soon</span>
+        </div>
+      </div>
+
+      <div class="modal-highlights">
+        <div><strong>Unified Cross-Play:</strong> Party up across phones, tablets, Macs, and PCs in the same persistent cities and delves.</div>
+        <div><strong>Complete Input Parity:</strong> Touch (portrait &amp; landscape), Keyboard &amp; Mouse, and fully remappable Controllers with LT Quick Wheel.</div>
+        <div><strong>Live Updates:</strong> Join Discord to receive playtest invitations and follow our 202-version development chronicle.</div>
+      </div>
+
+      <div class="modal-actions">
+        <a
+          class="btn btn-gold"
+          data-discord-link
+          href="https://discord.gg/JygmYR4Qb"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Join the Discord
+        </a>
+        <a class="btn btn-midnight" href="releases/">Release Notes</a>
+        <a class="btn btn-midnight" href="wiki/">Codex Wiki</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       Fullscreen Media Gallery Lightbox
+       ==================================================================== -->
+  <div
+    id="lightbox"
+    class="lightbox-shell"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Media preview"
+    aria-hidden="true"
+  >
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-stage">
+      <div class="lightbox-toolbar">
+        <span id="lightbox-counter" class="lightbox-counter">1 / 16</span>
+        <button
+          id="lightbox-close"
+          class="modal-close"
+          style="position: static;"
+          type="button"
+          aria-label="Close fullscreen preview"
+          data-lightbox-close
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox-frame">
+        <button id="lightbox-prev" class="lightbox-nav lightbox-prev" type="button" aria-label="Previous image">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <img id="lightbox-img" class="lightbox-img" alt="" />
+        <button id="lightbox-next" class="lightbox-nav lightbox-next" type="button" aria-label="Next image">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+
+      <div class="lightbox-caption-bar">
+        <span id="lightbox-cat" class="lightbox-cat"></span>
+        <h3 id="lightbox-title" class="lightbox-title"></h3>
+        <p id="lightbox-desc" class="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (ordered cleanly, zero external runtime dependencies) -->
+  <script src="js/site-config.js?v=20261225" defer></script>
+  <script src="js/data-classes.js?v=20261225" defer></script>
+  <script src="js/data-world.js?v=20261225" defer></script>
+  <script src="js/app.js?v=20261225" defer></script>
 </body>
 </html>

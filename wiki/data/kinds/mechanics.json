@@ -1,11 +1,352 @@
 [
   {
     "kind": "mechanics",
+    "id": "gather_milestone_1_tier_1_unlock",
+    "name": "Gathering Lv 1: Gather Anything",
+    "wiki": {
+      "wikiDescription": "Gather any node in the world. Nodes above your level gather slower.",
+      "lore": "The first step on the path of mastery.",
+      "acquisitionSource": "Reach level 1 in any gathering skill.",
+      "tags": [
+        "gathering",
+        "milestone"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "level": 1,
+      "effectId": "tier_1_unlock",
+      "iconId": "tier_1",
+      "label": "Gather Anything",
+      "summary": "Gather any node in the world. Nodes above your level gather slower.",
+      "wiki": {
+        "wikiDescription": "Gather any node in the world. Nodes above your level gather slower.",
+        "lore": "The first step on the path of mastery.",
+        "acquisitionSource": "Reach level 1 in any gathering skill.",
+        "tags": [
+          "gathering",
+          "milestone"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "gather_milestone_10_speed_10",
+    "name": "Gathering Lv 10: +10% Gathering Speed",
+    "wiki": {
+      "wikiDescription": "Swing 10% faster across all nodes.",
+      "lore": "Efficiency through practice.",
+      "acquisitionSource": "Reach level 10 in any gathering skill.",
+      "tags": [
+        "gathering",
+        "milestone"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "level": 10,
+      "effectId": "speed_10",
+      "iconId": "speed",
+      "label": "+10% Gathering Speed",
+      "summary": "Swing 10% faster across all nodes.",
+      "wiki": {
+        "wikiDescription": "Swing 10% faster across all nodes.",
+        "lore": "Efficiency through practice.",
+        "acquisitionSource": "Reach level 10 in any gathering skill.",
+        "tags": [
+          "gathering",
+          "milestone"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "gather_milestone_100_capstone_triple",
+    "name": "Gathering Lv 100: Master Capstone",
+    "wiki": {
+      "wikiDescription": "3% triple-yield chance, Skill Backpack cosmetic, and Master title.",
+      "lore": "The pinnacle of gathering mastery.",
+      "acquisitionSource": "Reach level 100 in any gathering skill.",
+      "tags": [
+        "gathering",
+        "milestone"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "level": 100,
+      "effectId": "capstone_triple",
+      "iconId": "capstone",
+      "label": "Master Capstone",
+      "summary": "3% triple-yield chance, Skill Backpack cosmetic, and Master title.",
+      "wiki": {
+        "wikiDescription": "3% triple-yield chance, Skill Backpack cosmetic, and Master title.",
+        "lore": "The pinnacle of gathering mastery.",
+        "acquisitionSource": "Reach level 100 in any gathering skill.",
+        "tags": [
+          "gathering",
+          "milestone"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "gather_milestone_25_charges_1_tier_2",
+    "name": "Gathering Lv 25: +1 Charge & Iron Tools",
+    "wiki": {
+      "wikiDescription": "+1 charge per node; Tier 2 nodes become full speed and Iron tools go on sale at the Lodge.",
+      "lore": "A deeper connection to the land.",
+      "acquisitionSource": "Reach level 25 in any gathering skill.",
+      "tags": [
+        "gathering",
+        "milestone"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "level": 25,
+      "effectId": "charges_1_tier_2",
+      "iconId": "charges",
+      "label": "+1 Charge & Iron Tools",
+      "summary": "+1 charge per node; Tier 2 nodes become full speed and Iron tools go on sale at the Lodge.",
+      "wiki": {
+        "wikiDescription": "+1 charge per node; Tier 2 nodes become full speed and Iron tools go on sale at the Lodge.",
+        "lore": "A deeper connection to the land.",
+        "acquisitionSource": "Reach level 25 in any gathering skill.",
+        "tags": [
+          "gathering",
+          "milestone"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "gather_milestone_30_double_5_apprentice",
+    "name": "Gathering Lv 30: 5% Double Yield",
+    "wiki": {
+      "wikiDescription": "5% chance for double yield and unlocks Apprentice title.",
+      "lore": "Fortune favors the diligent.",
+      "acquisitionSource": "Reach level 30 in any gathering skill.",
+      "tags": [
+        "gathering",
+        "milestone"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "level": 30,
+      "effectId": "double_5_apprentice",
+      "iconId": "double",
+      "label": "5% Double Yield",
+      "summary": "5% chance for double yield and unlocks Apprentice title.",
+      "wiki": {
+        "wikiDescription": "5% chance for double yield and unlocks Apprentice title.",
+        "lore": "Fortune favors the diligent.",
+        "acquisitionSource": "Reach level 30 in any gathering skill.",
+        "tags": [
+          "gathering",
+          "milestone"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "gather_milestone_40_quiet_work",
+    "name": "Gathering Lv 40: Quiet Work",
+    "wiki": {
+      "wikiDescription": "Mobs notice you 30% less while gathering.",
+      "lore": "Move unseen, gather unimpeded.",
+      "acquisitionSource": "Reach level 40 in any gathering skill.",
+      "tags": [
+        "gathering",
+        "milestone"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "level": 40,
+      "effectId": "quiet_work",
+      "iconId": "quiet",
+      "label": "Quiet Work",
+      "summary": "Mobs notice you 30% less while gathering.",
+      "wiki": {
+        "wikiDescription": "Mobs notice you 30% less while gathering.",
+        "lore": "Move unseen, gather unimpeded.",
+        "acquisitionSource": "Reach level 40 in any gathering skill.",
+        "tags": [
+          "gathering",
+          "milestone"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "gather_milestone_50_lockout_20_tier_3",
+    "name": "Gathering Lv 50: Faster Regrow & Mithril Tools",
+    "wiki": {
+      "wikiDescription": "Personal regrow lockouts reduced by 20%; Tier 3 nodes become full speed, Mithril tools go on sale, and unlocks Journeyman title.",
+      "lore": "The land responds to your patience.",
+      "acquisitionSource": "Reach level 50 in any gathering skill.",
+      "tags": [
+        "gathering",
+        "milestone"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "level": 50,
+      "effectId": "lockout_20_tier_3",
+      "iconId": "lockout",
+      "label": "Faster Regrow & Mithril Tools",
+      "summary": "Personal regrow lockouts reduced by 20%; Tier 3 nodes become full speed, Mithril tools go on sale, and unlocks Journeyman title.",
+      "wiki": {
+        "wikiDescription": "Personal regrow lockouts reduced by 20%; Tier 3 nodes become full speed, Mithril tools go on sale, and unlocks Journeyman title.",
+        "lore": "The land responds to your patience.",
+        "acquisitionSource": "Reach level 50 in any gathering skill.",
+        "tags": [
+          "gathering",
+          "milestone"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "gather_milestone_60_double_10",
+    "name": "Gathering Lv 60: 10% Double Yield",
+    "wiki": {
+      "wikiDescription": "10% chance for double yield on at-level nodes.",
+      "lore": "Abundance flows to the skilled.",
+      "acquisitionSource": "Reach level 60 in any gathering skill.",
+      "tags": [
+        "gathering",
+        "milestone"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "level": 60,
+      "effectId": "double_10",
+      "iconId": "double_plus",
+      "label": "10% Double Yield",
+      "summary": "10% chance for double yield on at-level nodes.",
+      "wiki": {
+        "wikiDescription": "10% chance for double yield on at-level nodes.",
+        "lore": "Abundance flows to the skilled.",
+        "acquisitionSource": "Reach level 60 in any gathering skill.",
+        "tags": [
+          "gathering",
+          "milestone"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "gather_milestone_70_bountiful_15",
+    "name": "Gathering Lv 70: Bountiful Harvest",
+    "wiki": {
+      "wikiDescription": "15% chance for double yield on at-level nodes.",
+      "lore": "A practiced hand wastes nothing.",
+      "acquisitionSource": "Reach level 70 in any gathering skill.",
+      "tags": [
+        "gathering",
+        "milestone"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "level": 70,
+      "effectId": "bountiful_15",
+      "iconId": "bountiful",
+      "label": "Bountiful Harvest",
+      "summary": "15% chance for double yield on at-level nodes.",
+      "wiki": {
+        "wikiDescription": "15% chance for double yield on at-level nodes.",
+        "lore": "A practiced hand wastes nothing.",
+        "acquisitionSource": "Reach level 70 in any gathering skill.",
+        "tags": [
+          "gathering",
+          "milestone"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "gather_milestone_75_charges_3_tier_4",
+    "name": "Gathering Lv 75: +2 Charges & Lumenite Tools",
+    "wiki": {
+      "wikiDescription": "+2 more charges per node (+3 total); Tier 4 nodes become full speed and Lumenite tools go on sale.",
+      "lore": "Power surges through the earth.",
+      "acquisitionSource": "Reach level 75 in any gathering skill.",
+      "tags": [
+        "gathering",
+        "milestone"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "level": 75,
+      "effectId": "charges_3_tier_4",
+      "iconId": "charges_plus",
+      "label": "+2 Charges & Lumenite Tools",
+      "summary": "+2 more charges per node (+3 total); Tier 4 nodes become full speed and Lumenite tools go on sale.",
+      "wiki": {
+        "wikiDescription": "+2 more charges per node (+3 total); Tier 4 nodes become full speed and Lumenite tools go on sale.",
+        "lore": "Power surges through the earth.",
+        "acquisitionSource": "Reach level 75 in any gathering skill.",
+        "tags": [
+          "gathering",
+          "milestone"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "gather_milestone_90_rare_sense",
+    "name": "Gathering Lv 90: Rare Node Sense",
+    "wiki": {
+      "wikiDescription": "Rich nodes for this skill appear on your compass and minimap zone-wide.",
+      "lore": "The land whispers its secrets.",
+      "acquisitionSource": "Reach level 90 in any gathering skill.",
+      "tags": [
+        "gathering",
+        "milestone"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "level": 90,
+      "effectId": "rare_sense",
+      "iconId": "rare_sense",
+      "label": "Rare Node Sense",
+      "summary": "Rich nodes for this skill appear on your compass and minimap zone-wide.",
+      "wiki": {
+        "wikiDescription": "Rich nodes for this skill appear on your compass and minimap zone-wide.",
+        "lore": "The land whispers its secrets.",
+        "acquisitionSource": "Reach level 90 in any gathering skill.",
+        "tags": [
+          "gathering",
+          "milestone"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
     "id": "loot",
     "name": "Rift Loot & Drop Tables",
     "wiki": {
-      "wikiDescription": "Deterministic Rift drop rates for gear, Realm Boss accessories, Lv 90+ Sovereign Ultimate weapons, Upgrade Materials, and diminishing-return Tier scaling.",
-      "lore": "The Rifts hoard forgotten iron and luminous relics; delvers claim stronger steel and upgrade materials with each deeper tier.",
+      "wikiDescription": "Deterministic Rift drop rates for gear, Realm Boss accessories, Lv 90+ Sovereign Ultimate weapons, and diminishing-return Tier scaling. Upgrade Materials are obtained through Gathering skills, not combat or delve drops.",
+      "lore": "The Rifts hoard luminous relics and forgotten gear; delvers claim stronger steel from the depths, while upgrade materials are earned through the Gathering arts.",
       "acquisitionSource": "Rift Combat, Treasure Chests, Elites, and Realm Bosses across Areas 1-3.",
       "tags": [
         "drop_tables",
@@ -20,8 +361,8 @@
       "id": "loot",
       "name": "Rift Loot & Drop Tables",
       "wiki": {
-        "wikiDescription": "Deterministic Rift drop rates for gear, Realm Boss accessories, Lv 90+ Sovereign Ultimate weapons, Upgrade Materials, and diminishing-return Tier scaling.",
-        "lore": "The Rifts hoard forgotten iron and luminous relics; delvers claim stronger steel and upgrade materials with each deeper tier.",
+        "wikiDescription": "Deterministic Rift drop rates for gear, Realm Boss accessories, Lv 90+ Sovereign Ultimate weapons, and diminishing-return Tier scaling. Upgrade Materials are obtained through Gathering skills, not combat or delve drops.",
+        "lore": "The Rifts hoard luminous relics and forgotten gear; delvers claim stronger steel from the depths, while upgrade materials are earned through the Gathering arts.",
         "acquisitionSource": "Rift Combat, Treasure Chests, Elites, and Realm Bosses across Areas 1-3.",
         "tags": [
           "mechanics",
@@ -43,9 +384,9 @@
           ],
           "materialRange": [
             0,
-            1
+            0
           ],
-          "glyphChance": 0.006,
+          "skillChance": 0.006,
           "gearChance": 0.125,
           "gearRarityWeights": {
             "common": 82,
@@ -66,10 +407,10 @@
             15
           ],
           "materialRange": [
-            1,
-            2
+            0,
+            0
           ],
-          "glyphChance": 0.03,
+          "skillChance": 0.03,
           "gearChance": 0.4,
           "gearRarityWeights": {
             "common": 75,
@@ -90,16 +431,16 @@
             40
           ],
           "materialRange": [
-            4,
-            6
+            0,
+            0
           ],
-          "glyphChance": 0.12,
+          "skillChance": 0.12,
           "gearChance": 1,
           "gearRarityWeights": {
-            "common": 50,
-            "uncommon": 32,
-            "rare": 15,
-            "epic": 3,
+            "common": 55.5,
+            "uncommon": 35,
+            "rare": 8,
+            "epic": 1.5,
             "mythic": 0
           },
           "sealedCacheChance": 0.1
@@ -114,17 +455,17 @@
             25
           ],
           "materialRange": [
-            3,
-            5
+            0,
+            0
           ],
-          "glyphChance": 0.08,
+          "skillChance": 0.08,
           "gearChance": 1,
           "gearRarityWeights": {
-            "common": 57.8,
-            "uncommon": 32.1,
-            "rare": 7.8,
-            "epic": 1.9,
-            "mythic": 0.4
+            "common": 44.5,
+            "uncommon": 30,
+            "rare": 20,
+            "epic": 4.5,
+            "mythic": 1
           },
           "sealedCacheChance": 0.15
         },
@@ -138,10 +479,10 @@
             22
           ],
           "materialRange": [
-            2,
-            4
+            0,
+            0
           ],
-          "glyphChance": 0.05,
+          "skillChance": 0.05,
           "gearChance": 0.9,
           "gearRarityWeights": {
             "common": 55,
@@ -162,10 +503,10 @@
             18
           ],
           "materialRange": [
-            2,
-            3
+            0,
+            0
           ],
-          "glyphChance": 0.04,
+          "skillChance": 0.04,
           "gearChance": 0.35,
           "gearRarityWeights": {
             "common": 78,
@@ -186,10 +527,10 @@
             15
           ],
           "materialRange": [
-            1,
-            3
+            0,
+            0
           ],
-          "glyphChance": 0.03,
+          "skillChance": 0.03,
           "gearChance": 0.35,
           "gearRarityWeights": {
             "common": 78,
@@ -210,10 +551,10 @@
             10
           ],
           "materialRange": [
-            1,
-            2
+            0,
+            0
           ],
-          "glyphChance": 0,
+          "skillChance": 0,
           "gearChance": 0,
           "gearRarityWeights": {
             "common": 100,
@@ -237,7 +578,7 @@
             0,
             0
           ],
-          "glyphChance": 0,
+          "skillChance": 0,
           "gearChance": 0,
           "gearRarityWeights": {
             "common": 100,
@@ -248,6 +589,723 @@
           },
           "sealedCacheChance": 0
         }
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "mech_ascended_rifts",
+    "name": "Ascended Rifts & Always-On Upward Scaling",
+    "wiki": {
+      "wikiDescription": "Endgame Rift scaling rules covering Always-On Upward Scaling, Tier 6 Ascended (Lv 100) Delves, and the Daily 3-Delve Featured Rotation.",
+      "lore": "When the Opacian’s deeper fractures began echoing through even the oldest thresholds near Glaris and Steel Watch, the Lumen Gate Wardens calibrated Ascended Seals to test seasoned delvers across every realm.",
+      "acquisitionSource": "Lumen Gate (Ascended unlocks at Hero Lv 100; Daily 3-Delve Featured Rotation refreshes daily at 00:00 UTC).",
+      "tags": [
+        "ascended",
+        "delve",
+        "endgame",
+        "featured_delves",
+        "mechanics"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "mech_ascended_rifts",
+      "name": "Ascended Rifts & Always-On Upward Scaling",
+      "pillars": [
+        "All 15 delves across all 7 biomes scale upward to match the party leader level while preserving each zone’s native minimum floor.",
+        "Ascended (Tier 6, Lv 100) opens every delve at Lv 98–100 with 2.35x enemy stats, 1.75x material yields, and Ascended Resonance.",
+        "The Daily 3-Delve Featured Rotation selects 3 distinct biomes each UTC day, granting +25% loot yield and 2x Ascended Resonance."
+      ],
+      "wiki": {
+        "wikiDescription": "Endgame Rift scaling rules covering Always-On Upward Scaling, Tier 6 Ascended (Lv 100) Delves, and the Daily 3-Delve Featured Rotation.",
+        "lore": "When the Opacian’s deeper fractures began echoing through even the oldest thresholds near Glaris and Steel Watch, the Lumen Gate Wardens calibrated Ascended Seals to test seasoned delvers across every realm.",
+        "acquisitionSource": "Lumen Gate (Ascended unlocks at Hero Lv 100; Daily 3-Delve Featured Rotation refreshes daily at 00:00 UTC).",
+        "tags": [
+          "mechanics",
+          "delve",
+          "ascended",
+          "featured_delves",
+          "endgame"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "mech_endgame_bounty_board",
+    "name": "Endgame Bounty Board (Lv 21-110)",
+    "wiki": {
+      "wikiDescription": "Endgame Bounty Board rules for Lv 21-110 delves, Ascended Rifts, field zones, and weekly Notorious Hunts.",
+      "lore": "Once the Opacian’s echoes spread beyond the first Rifts, the city boards began posting contracts for every realm.",
+      "acquisitionSource": "Bounty Board (Lv 21+).",
+      "tags": [
+        "bounty",
+        "endgame",
+        "mechanics",
+        "notorious"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "mech_endgame_bounty_board",
+      "name": "Endgame Bounty Board (Lv 21-110)",
+      "pillars": [
+        "Daily endgame bounties scale across Lv 21-100 delves, Ascended Rifts, and all 13 field zones.",
+        "Weekly Notorious Hunts reward defeating Notorious Monsters in the apex field zones.",
+        "Act IV finale quest quest_solstice_4_1 closes the Opacian arc for Lv 100-110 delvers."
+      ],
+      "wiki": {
+        "wikiDescription": "Endgame Bounty Board rules for Lv 21-110 delves, Ascended Rifts, field zones, and weekly Notorious Hunts.",
+        "lore": "Once the Opacian’s echoes spread beyond the first Rifts, the city boards began posting contracts for every realm.",
+        "acquisitionSource": "Bounty Board (Lv 21+).",
+        "tags": [
+          "mechanics",
+          "bounty",
+          "endgame",
+          "notorious"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "mech_lumenbound_relics",
+    "name": "Lumenbound Relics",
+    "wiki": {
+      "wikiDescription": "Cross-system Lv 100 prestige journeys for all 8 Specializations uniting Ascended Delves, Account Gathering, Notorious hunts, Bestiary mastery, and the Exchange & Forge.",
+      "lore": "Forged by the combined crafts of Steel Watch, Vesperwood, Runewick, and Sunhaven, each Lumenbound Relic binds a delver’s specialization oath to the living memory of the realm.",
+      "acquisitionSource": "Hero Drawer (previewed from Lv 50 Specialization; awakened at Lv 100 via Ascended Delves, Gathering, Notorious Monsters, Bestiary, and Forge).",
+      "tags": [
+        "endgame",
+        "lumenbound",
+        "mechanics",
+        "prestige",
+        "relic"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "mech_lumenbound_relics",
+      "name": "Lumenbound Relics",
+      "pillars": [
+        "Each of the 8 Level 50 Specializations has a unique 4-stage Lumenbound Relic journey unlocked at Lv 100.",
+        "Stage I (Ascended Attunement): Earn 12 Ascended Resonance from Lv 100 Ascended Delves (2x from Daily Featured Delves).",
+        "Stage II (Gatherer’s Infusion): Infuse 40 Tier 4 materials from Account Mining, Woodcutting, or Foraging.",
+        "Stage III (Hunter’s Proof): Defeat 5 Notorious Monsters and reach Studied mastery on 15 Bestiary entries.",
+        "Stage IV (Catalyst Awakening): Fuse 1 Exchange Catalyst and 2,500 Lumen Dust at the Forge to claim the Relic title, aura, and passive."
+      ],
+      "wiki": {
+        "wikiDescription": "Cross-system Lv 100 prestige journeys for all 8 Specializations uniting Ascended Delves, Account Gathering, Notorious hunts, Bestiary mastery, and the Exchange & Forge.",
+        "lore": "Forged by the combined crafts of Steel Watch, Vesperwood, Runewick, and Sunhaven, each Lumenbound Relic binds a delver’s specialization oath to the living memory of the realm.",
+        "acquisitionSource": "Hero Drawer (previewed from Lv 50 Specialization; awakened at Lv 100 via Ascended Delves, Gathering, Notorious Monsters, Bestiary, and Forge).",
+        "tags": [
+          "mechanics",
+          "relic",
+          "lumenbound",
+          "endgame",
+          "prestige"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "relic_aegis_bulwark",
+    "name": "Lumenbound Relic: Bastion of the First Watch",
+    "wiki": {
+      "wikiDescription": "Bastion of the First Watch: Lv 100 Lumenbound Relic prestige track for aegis heroes.",
+      "lore": "Tempered from Steel Watch rampart iron and sealed with resonant Ascended glass.",
+      "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+      "tags": [
+        "aegis",
+        "endgame",
+        "lumenbound",
+        "relic"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "relic_aegis_bulwark",
+      "specId": "aegis",
+      "name": "Bastion of the First Watch",
+      "titleReward": "Ironbound Warden",
+      "auraRewardId": "aura_relic_aegis",
+      "passiveName": "Unbroken Ward",
+      "passiveSummary": "Perfect Parries pulse a 6% Max HP barrier to nearby allies (12s cooldown).",
+      "catalystItemId": "catalyst_aegis_lumenbound",
+      "dustCost": 2500,
+      "stages": [
+        {
+          "id": "ascended_attunement",
+          "stageNumber": 1,
+          "title": "Ascended Attunement",
+          "sourceSystem": "Ascended Delves",
+          "summary": "Earn 12 Ascended Resonance from Lv 100 Ascended Delves (Daily Featured Delves grant 2x).",
+          "targetCount": 12
+        },
+        {
+          "id": "gatherers_infusion",
+          "stageNumber": 2,
+          "title": "Gatherer's Infusion",
+          "sourceSystem": "Account Gathering",
+          "summary": "Infuse 40 Tier 4 materials from Account Mining, Woodcutting, or Foraging.",
+          "targetCount": 40
+        },
+        {
+          "id": "hunters_proof",
+          "stageNumber": 3,
+          "title": "Hunter's Proof",
+          "sourceSystem": "Notorious & Bestiary",
+          "summary": "Defeat 5 Notorious Monsters and reach Studied mastery on 15 Bestiary entries.",
+          "targetCount": 5,
+          "secondaryTargetCount": 15
+        },
+        {
+          "id": "catalyst_awakening",
+          "stageNumber": 4,
+          "title": "Catalyst Awakening",
+          "sourceSystem": "Exchange & Forge",
+          "summary": "Fuse 1 Exchange Catalyst and 2,500 Lumen Dust at the Forge to awaken the Relic.",
+          "targetCount": 1,
+          "secondaryTargetCount": 2500
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Bastion of the First Watch: Lv 100 Lumenbound Relic prestige track for aegis heroes.",
+        "lore": "Tempered from Steel Watch rampart iron and sealed with resonant Ascended glass.",
+        "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+        "tags": [
+          "relic",
+          "lumenbound",
+          "endgame",
+          "aegis"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "relic_astralyst_astrolabe",
+    "name": "Lumenbound Relic: Tideglass Astrolabe",
+    "wiki": {
+      "wikiDescription": "Tideglass Astrolabe: Lv 100 Lumenbound Relic prestige track for astralyst heroes.",
+      "lore": "Calibrated to the Solstice tides, pairing harbor starlight with surging abyssal currents.",
+      "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+      "tags": [
+        "astralyst",
+        "endgame",
+        "lumenbound",
+        "relic"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "relic_astralyst_astrolabe",
+      "specId": "astralyst",
+      "name": "Tideglass Astrolabe",
+      "titleReward": "Astral Canticle",
+      "auraRewardId": "aura_relic_astralyst",
+      "passiveName": "Celestial Ebb",
+      "passiveSummary": "Critical Light or Water hits grant nearby allies +6% Lifesteal for 5s.",
+      "catalystItemId": "catalyst_astralyst_lumenbound",
+      "dustCost": 2500,
+      "stages": [
+        {
+          "id": "ascended_attunement",
+          "stageNumber": 1,
+          "title": "Ascended Attunement",
+          "sourceSystem": "Ascended Delves",
+          "summary": "Earn 12 Ascended Resonance from Lv 100 Ascended Delves (Daily Featured Delves grant 2x).",
+          "targetCount": 12
+        },
+        {
+          "id": "gatherers_infusion",
+          "stageNumber": 2,
+          "title": "Gatherer's Infusion",
+          "sourceSystem": "Account Gathering",
+          "summary": "Infuse 40 Tier 4 materials from Account Mining, Woodcutting, or Foraging.",
+          "targetCount": 40
+        },
+        {
+          "id": "hunters_proof",
+          "stageNumber": 3,
+          "title": "Hunter's Proof",
+          "sourceSystem": "Notorious & Bestiary",
+          "summary": "Defeat 5 Notorious Monsters and reach Studied mastery on 15 Bestiary entries.",
+          "targetCount": 5,
+          "secondaryTargetCount": 15
+        },
+        {
+          "id": "catalyst_awakening",
+          "stageNumber": 4,
+          "title": "Catalyst Awakening",
+          "sourceSystem": "Exchange & Forge",
+          "summary": "Fuse 1 Exchange Catalyst and 2,500 Lumen Dust at the Forge to awaken the Relic.",
+          "targetCount": 1,
+          "secondaryTargetCount": 2500
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Tideglass Astrolabe: Lv 100 Lumenbound Relic prestige track for astralyst heroes.",
+        "lore": "Calibrated to the Solstice tides, pairing harbor starlight with surging abyssal currents.",
+        "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+        "tags": [
+          "relic",
+          "lumenbound",
+          "endgame",
+          "astralyst"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "relic_luminar_bell",
+    "name": "Lumenbound Relic: Dawnchime Reliquary",
+    "wiki": {
+      "wikiDescription": "Dawnchime Reliquary: Lv 100 Lumenbound Relic prestige track for luminar heroes.",
+      "lore": "Cast in Sunhaven’s sea-spray foundry so its chime carries through the deepest subterranean fog.",
+      "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+      "tags": [
+        "endgame",
+        "lumenbound",
+        "luminar",
+        "relic"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "relic_luminar_bell",
+      "specId": "luminar",
+      "name": "Dawnchime Reliquary",
+      "titleReward": "Beacon Keeper",
+      "auraRewardId": "aura_relic_luminar",
+      "passiveName": "Firstlight Chorus",
+      "passiveSummary": "Overhealing converts 20% of excess healing into a brief sanctuary shield.",
+      "catalystItemId": "catalyst_luminar_lumenbound",
+      "dustCost": 2500,
+      "stages": [
+        {
+          "id": "ascended_attunement",
+          "stageNumber": 1,
+          "title": "Ascended Attunement",
+          "sourceSystem": "Ascended Delves",
+          "summary": "Earn 12 Ascended Resonance from Lv 100 Ascended Delves (Daily Featured Delves grant 2x).",
+          "targetCount": 12
+        },
+        {
+          "id": "gatherers_infusion",
+          "stageNumber": 2,
+          "title": "Gatherer's Infusion",
+          "sourceSystem": "Account Gathering",
+          "summary": "Infuse 40 Tier 4 materials from Account Mining, Woodcutting, or Foraging.",
+          "targetCount": 40
+        },
+        {
+          "id": "hunters_proof",
+          "stageNumber": 3,
+          "title": "Hunter's Proof",
+          "sourceSystem": "Notorious & Bestiary",
+          "summary": "Defeat 5 Notorious Monsters and reach Studied mastery on 15 Bestiary entries.",
+          "targetCount": 5,
+          "secondaryTargetCount": 15
+        },
+        {
+          "id": "catalyst_awakening",
+          "stageNumber": 4,
+          "title": "Catalyst Awakening",
+          "sourceSystem": "Exchange & Forge",
+          "summary": "Fuse 1 Exchange Catalyst and 2,500 Lumen Dust at the Forge to awaken the Relic.",
+          "targetCount": 1,
+          "secondaryTargetCount": 2500
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Dawnchime Reliquary: Lv 100 Lumenbound Relic prestige track for luminar heroes.",
+        "lore": "Cast in Sunhaven’s sea-spray foundry so its chime carries through the deepest subterranean fog.",
+        "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+        "tags": [
+          "relic",
+          "lumenbound",
+          "endgame",
+          "luminar"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "relic_mindweaver_loom",
+    "name": "Lumenbound Relic: Chrono-Loom Scepter",
+    "wiki": {
+      "wikiDescription": "Chrono-Loom Scepter: Lv 100 Lumenbound Relic prestige track for mindweaver heroes.",
+      "lore": "Woven from quiet archive brass that records the pause between a foe’s thought and strike.",
+      "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+      "tags": [
+        "endgame",
+        "lumenbound",
+        "mindweaver",
+        "relic"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "relic_mindweaver_loom",
+      "specId": "mindweaver",
+      "name": "Chrono-Loom Scepter",
+      "titleReward": "Veil Architect",
+      "auraRewardId": "aura_relic_mindweaver",
+      "passiveName": "Lucid Thread",
+      "passiveSummary": "Applying Chill or Slow restores 4% Focus and trims Special Skill cooldowns by 0.6s.",
+      "catalystItemId": "catalyst_mindweaver_lumenbound",
+      "dustCost": 2500,
+      "stages": [
+        {
+          "id": "ascended_attunement",
+          "stageNumber": 1,
+          "title": "Ascended Attunement",
+          "sourceSystem": "Ascended Delves",
+          "summary": "Earn 12 Ascended Resonance from Lv 100 Ascended Delves (Daily Featured Delves grant 2x).",
+          "targetCount": 12
+        },
+        {
+          "id": "gatherers_infusion",
+          "stageNumber": 2,
+          "title": "Gatherer's Infusion",
+          "sourceSystem": "Account Gathering",
+          "summary": "Infuse 40 Tier 4 materials from Account Mining, Woodcutting, or Foraging.",
+          "targetCount": 40
+        },
+        {
+          "id": "hunters_proof",
+          "stageNumber": 3,
+          "title": "Hunter's Proof",
+          "sourceSystem": "Notorious & Bestiary",
+          "summary": "Defeat 5 Notorious Monsters and reach Studied mastery on 15 Bestiary entries.",
+          "targetCount": 5,
+          "secondaryTargetCount": 15
+        },
+        {
+          "id": "catalyst_awakening",
+          "stageNumber": 4,
+          "title": "Catalyst Awakening",
+          "sourceSystem": "Exchange & Forge",
+          "summary": "Fuse 1 Exchange Catalyst and 2,500 Lumen Dust at the Forge to awaken the Relic.",
+          "targetCount": 1,
+          "secondaryTargetCount": 2500
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Chrono-Loom Scepter: Lv 100 Lumenbound Relic prestige track for mindweaver heroes.",
+        "lore": "Woven from quiet archive brass that records the pause between a foe’s thought and strike.",
+        "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+        "tags": [
+          "relic",
+          "lumenbound",
+          "endgame",
+          "mindweaver"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "relic_prismancer_refractor",
+    "name": "Lumenbound Relic: Triad Prism Staff",
+    "wiki": {
+      "wikiDescription": "Triad Prism Staff: Lv 100 Lumenbound Relic prestige track for prismancer heroes.",
+      "lore": "Runewick artificers ground three opposing crystals into one lens that bends every spectrum at once.",
+      "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+      "tags": [
+        "endgame",
+        "lumenbound",
+        "prismancer",
+        "relic"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "relic_prismancer_refractor",
+      "specId": "prismancer",
+      "name": "Triad Prism Staff",
+      "titleReward": "Grand Refractor",
+      "auraRewardId": "aura_relic_prismancer",
+      "passiveName": "Harmonic Cascade",
+      "passiveSummary": "Alternating elemental Skills fires a resonant spark dealing +10% bonus elemental damage.",
+      "catalystItemId": "catalyst_prismancer_lumenbound",
+      "dustCost": 2500,
+      "stages": [
+        {
+          "id": "ascended_attunement",
+          "stageNumber": 1,
+          "title": "Ascended Attunement",
+          "sourceSystem": "Ascended Delves",
+          "summary": "Earn 12 Ascended Resonance from Lv 100 Ascended Delves (Daily Featured Delves grant 2x).",
+          "targetCount": 12
+        },
+        {
+          "id": "gatherers_infusion",
+          "stageNumber": 2,
+          "title": "Gatherer's Infusion",
+          "sourceSystem": "Account Gathering",
+          "summary": "Infuse 40 Tier 4 materials from Account Mining, Woodcutting, or Foraging.",
+          "targetCount": 40
+        },
+        {
+          "id": "hunters_proof",
+          "stageNumber": 3,
+          "title": "Hunter's Proof",
+          "sourceSystem": "Notorious & Bestiary",
+          "summary": "Defeat 5 Notorious Monsters and reach Studied mastery on 15 Bestiary entries.",
+          "targetCount": 5,
+          "secondaryTargetCount": 15
+        },
+        {
+          "id": "catalyst_awakening",
+          "stageNumber": 4,
+          "title": "Catalyst Awakening",
+          "sourceSystem": "Exchange & Forge",
+          "summary": "Fuse 1 Exchange Catalyst and 2,500 Lumen Dust at the Forge to awaken the Relic.",
+          "targetCount": 1,
+          "secondaryTargetCount": 2500
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Triad Prism Staff: Lv 100 Lumenbound Relic prestige track for prismancer heroes.",
+        "lore": "Runewick artificers ground three opposing crystals into one lens that bends every spectrum at once.",
+        "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+        "tags": [
+          "relic",
+          "lumenbound",
+          "endgame",
+          "prismancer"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "relic_reaver_cleaver",
+    "name": "Lumenbound Relic: Sundering Oathblade",
+    "wiki": {
+      "wikiDescription": "Sundering Oathblade: Lv 100 Lumenbound Relic prestige track for reaver heroes.",
+      "lore": "Forged in ember-quenched vats for vanguard breakers who split stone gates in a single swing.",
+      "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+      "tags": [
+        "endgame",
+        "lumenbound",
+        "reaver",
+        "relic"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "relic_reaver_cleaver",
+      "specId": "reaver",
+      "name": "Sundering Oathblade",
+      "titleReward": "Riftbreaker",
+      "auraRewardId": "aura_relic_reaver",
+      "passiveName": "Crimson Momentum",
+      "passiveSummary": "Defeating an elite or boss grants +10% Attack Speed and +8% Armor Pen for 10s.",
+      "catalystItemId": "catalyst_reaver_lumenbound",
+      "dustCost": 2500,
+      "stages": [
+        {
+          "id": "ascended_attunement",
+          "stageNumber": 1,
+          "title": "Ascended Attunement",
+          "sourceSystem": "Ascended Delves",
+          "summary": "Earn 12 Ascended Resonance from Lv 100 Ascended Delves (Daily Featured Delves grant 2x).",
+          "targetCount": 12
+        },
+        {
+          "id": "gatherers_infusion",
+          "stageNumber": 2,
+          "title": "Gatherer's Infusion",
+          "sourceSystem": "Account Gathering",
+          "summary": "Infuse 40 Tier 4 materials from Account Mining, Woodcutting, or Foraging.",
+          "targetCount": 40
+        },
+        {
+          "id": "hunters_proof",
+          "stageNumber": 3,
+          "title": "Hunter's Proof",
+          "sourceSystem": "Notorious & Bestiary",
+          "summary": "Defeat 5 Notorious Monsters and reach Studied mastery on 15 Bestiary entries.",
+          "targetCount": 5,
+          "secondaryTargetCount": 15
+        },
+        {
+          "id": "catalyst_awakening",
+          "stageNumber": 4,
+          "title": "Catalyst Awakening",
+          "sourceSystem": "Exchange & Forge",
+          "summary": "Fuse 1 Exchange Catalyst and 2,500 Lumen Dust at the Forge to awaken the Relic.",
+          "targetCount": 1,
+          "secondaryTargetCount": 2500
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Sundering Oathblade: Lv 100 Lumenbound Relic prestige track for reaver heroes.",
+        "lore": "Forged in ember-quenched vats for vanguard breakers who split stone gates in a single swing.",
+        "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+        "tags": [
+          "relic",
+          "lumenbound",
+          "endgame",
+          "reaver"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "relic_wayfinder_horizon",
+    "name": "Lumenbound Relic: Horizon Seeker Bow",
+    "wiki": {
+      "wikiDescription": "Horizon Seeker Bow: Lv 100 Lumenbound Relic prestige track for wayfinder heroes.",
+      "lore": "Strung with braided canopy sinew and sighted through a shard of Glaris lighthouse quartz.",
+      "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+      "tags": [
+        "endgame",
+        "lumenbound",
+        "relic",
+        "wayfinder"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "relic_wayfinder_horizon",
+      "specId": "wayfinder",
+      "name": "Horizon Seeker Bow",
+      "titleReward": "Starseek Ranger",
+      "auraRewardId": "aura_relic_wayfinder",
+      "passiveName": "True Bearing",
+      "passiveSummary": "Marked targets take +8% damage from party members beyond 6m.",
+      "catalystItemId": "catalyst_wayfinder_lumenbound",
+      "dustCost": 2500,
+      "stages": [
+        {
+          "id": "ascended_attunement",
+          "stageNumber": 1,
+          "title": "Ascended Attunement",
+          "sourceSystem": "Ascended Delves",
+          "summary": "Earn 12 Ascended Resonance from Lv 100 Ascended Delves (Daily Featured Delves grant 2x).",
+          "targetCount": 12
+        },
+        {
+          "id": "gatherers_infusion",
+          "stageNumber": 2,
+          "title": "Gatherer's Infusion",
+          "sourceSystem": "Account Gathering",
+          "summary": "Infuse 40 Tier 4 materials from Account Mining, Woodcutting, or Foraging.",
+          "targetCount": 40
+        },
+        {
+          "id": "hunters_proof",
+          "stageNumber": 3,
+          "title": "Hunter's Proof",
+          "sourceSystem": "Notorious & Bestiary",
+          "summary": "Defeat 5 Notorious Monsters and reach Studied mastery on 15 Bestiary entries.",
+          "targetCount": 5,
+          "secondaryTargetCount": 15
+        },
+        {
+          "id": "catalyst_awakening",
+          "stageNumber": 4,
+          "title": "Catalyst Awakening",
+          "sourceSystem": "Exchange & Forge",
+          "summary": "Fuse 1 Exchange Catalyst and 2,500 Lumen Dust at the Forge to awaken the Relic.",
+          "targetCount": 1,
+          "secondaryTargetCount": 2500
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Horizon Seeker Bow: Lv 100 Lumenbound Relic prestige track for wayfinder heroes.",
+        "lore": "Strung with braided canopy sinew and sighted through a shard of Glaris lighthouse quartz.",
+        "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+        "tags": [
+          "relic",
+          "lumenbound",
+          "endgame",
+          "wayfinder"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "relic_zephyr_gale",
+    "name": "Lumenbound Relic: Slipstream Twinfangs",
+    "wiki": {
+      "wikiDescription": "Slipstream Twinfangs: Lv 100 Lumenbound Relic prestige track for zephyr heroes.",
+      "lore": "Carved from wind-hollowed Vesperwood heartwood that hums whenever its bearer dashes.",
+      "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+      "tags": [
+        "endgame",
+        "lumenbound",
+        "relic",
+        "zephyr"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "id": "relic_zephyr_gale",
+      "specId": "zephyr",
+      "name": "Slipstream Twinfangs",
+      "titleReward": "Tempest Strider",
+      "auraRewardId": "aura_relic_zephyr",
+      "passiveName": "Cyclone Cadence",
+      "passiveSummary": "Every 4th critical strike refunds 1.5s across active movement cooldowns.",
+      "catalystItemId": "catalyst_zephyr_lumenbound",
+      "dustCost": 2500,
+      "stages": [
+        {
+          "id": "ascended_attunement",
+          "stageNumber": 1,
+          "title": "Ascended Attunement",
+          "sourceSystem": "Ascended Delves",
+          "summary": "Earn 12 Ascended Resonance from Lv 100 Ascended Delves (Daily Featured Delves grant 2x).",
+          "targetCount": 12
+        },
+        {
+          "id": "gatherers_infusion",
+          "stageNumber": 2,
+          "title": "Gatherer's Infusion",
+          "sourceSystem": "Account Gathering",
+          "summary": "Infuse 40 Tier 4 materials from Account Mining, Woodcutting, or Foraging.",
+          "targetCount": 40
+        },
+        {
+          "id": "hunters_proof",
+          "stageNumber": 3,
+          "title": "Hunter's Proof",
+          "sourceSystem": "Notorious & Bestiary",
+          "summary": "Defeat 5 Notorious Monsters and reach Studied mastery on 15 Bestiary entries.",
+          "targetCount": 5,
+          "secondaryTargetCount": 15
+        },
+        {
+          "id": "catalyst_awakening",
+          "stageNumber": 4,
+          "title": "Catalyst Awakening",
+          "sourceSystem": "Exchange & Forge",
+          "summary": "Fuse 1 Exchange Catalyst and 2,500 Lumen Dust at the Forge to awaken the Relic.",
+          "targetCount": 1,
+          "secondaryTargetCount": 2500
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Slipstream Twinfangs: Lv 100 Lumenbound Relic prestige track for zephyr heroes.",
+        "lore": "Carved from wind-hollowed Vesperwood heartwood that hums whenever its bearer dashes.",
+        "acquisitionSource": "Lumenbound Relic Journey (Ascended Delves, Gathering, Notorious Monsters, Bestiary, Exchange)",
+        "tags": [
+          "relic",
+          "lumenbound",
+          "endgame",
+          "zephyr"
+        ]
       }
     }
   }

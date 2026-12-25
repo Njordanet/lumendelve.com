@@ -1,0 +1,338 @@
+[
+  {
+    "kind": "portrait_frame",
+    "id": "frame_col_dawnlit_sanctum",
+    "name": "Sunlit Filigree Frame",
+    "wiki": {
+      "wikiDescription": "Equippable portrait frame \"Sunlit Filigree Frame\", awarded for 100% Collection Log mastery in The Dawnlit Sanctum.",
+      "lore": "Artisans craft the Sunlit Filigree Frame from trophies and guild sealwork tied to The Dawnlit Sanctum.",
+      "acquisitionSource": "Claim the 100% Collection Log milestone in The Dawnlit Sanctum.",
+      "tags": [
+        "collection",
+        "cosmetic",
+        "dawnlit_sanctum",
+        "portrait_frame"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "dawnlit_sanctum",
+        "kind": "zone",
+        "name": "The Dawnlit Sanctum"
+      }
+    ],
+    "data": {
+      "frameId": "frame_col_dawnlit_sanctum",
+      "displayName": "Sunlit Filigree Frame",
+      "howUnlocked": "Reach 100% Collection Log in The Dawnlit Sanctum",
+      "category": "collection_zone",
+      "sourceId": "dawnlit_sanctum",
+      "grantsCombatStats": false,
+      "style": {
+        "primaryHex": "#FFD15C",
+        "secondaryHex": "#9E782B",
+        "accentHex": "#FFF3BF",
+        "ornate": true
+      },
+      "wiki": {
+        "wikiDescription": "Equippable portrait frame \"Sunlit Filigree Frame\", awarded for 100% Collection Log mastery in The Dawnlit Sanctum.",
+        "lore": "Artisans craft the Sunlit Filigree Frame from trophies and guild sealwork tied to The Dawnlit Sanctum.",
+        "acquisitionSource": "Claim the 100% Collection Log milestone in The Dawnlit Sanctum.",
+        "tags": [
+          "cosmetic",
+          "portrait_frame",
+          "collection",
+          "dawnlit_sanctum"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "portrait_frame",
+    "id": "frame_col_emberroot_hollows",
+    "name": "Charred Heartwood Frame",
+    "wiki": {
+      "wikiDescription": "Equippable portrait frame \"Charred Heartwood Frame\", awarded for 100% Collection Log mastery in Emberroot Hollows.",
+      "lore": "Artisans craft the Charred Heartwood Frame from trophies and guild sealwork tied to Emberroot Hollows.",
+      "acquisitionSource": "Claim the 100% Collection Log milestone in Emberroot Hollows.",
+      "tags": [
+        "collection",
+        "cosmetic",
+        "emberroot_hollows",
+        "portrait_frame"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "emberroot_hollows",
+        "kind": "zone",
+        "name": "Emberroot Hollows"
+      }
+    ],
+    "data": {
+      "frameId": "frame_col_emberroot_hollows",
+      "displayName": "Charred Heartwood Frame",
+      "howUnlocked": "Reach 100% Collection Log in Emberroot Hollows",
+      "category": "collection_zone",
+      "sourceId": "emberroot_hollows",
+      "grantsCombatStats": false,
+      "style": {
+        "primaryHex": "#FF4D4D",
+        "secondaryHex": "#4A1F1A",
+        "accentHex": "#FDBA74",
+        "ornate": true
+      },
+      "wiki": {
+        "wikiDescription": "Equippable portrait frame \"Charred Heartwood Frame\", awarded for 100% Collection Log mastery in Emberroot Hollows.",
+        "lore": "Artisans craft the Charred Heartwood Frame from trophies and guild sealwork tied to Emberroot Hollows.",
+        "acquisitionSource": "Claim the 100% Collection Log milestone in Emberroot Hollows.",
+        "tags": [
+          "cosmetic",
+          "portrait_frame",
+          "collection",
+          "emberroot_hollows"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "portrait_frame",
+    "id": "frame_col_galehollow_canopy",
+    "name": "Verdant Bough Frame",
+    "wiki": {
+      "wikiDescription": "Equippable portrait frame \"Verdant Bough Frame\", awarded for 100% Collection Log mastery in The Galehollow Canopy.",
+      "lore": "Artisans craft the Verdant Bough Frame from trophies and guild sealwork tied to The Galehollow Canopy.",
+      "acquisitionSource": "Claim the 100% Collection Log milestone in The Galehollow Canopy.",
+      "tags": [
+        "collection",
+        "cosmetic",
+        "galehollow_canopy",
+        "portrait_frame"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "galehollow_canopy",
+        "kind": "zone",
+        "name": "The Galehollow Canopy"
+      }
+    ],
+    "data": {
+      "frameId": "frame_col_galehollow_canopy",
+      "displayName": "Verdant Bough Frame",
+      "howUnlocked": "Reach 100% Collection Log in The Galehollow Canopy",
+      "category": "collection_zone",
+      "sourceId": "galehollow_canopy",
+      "grantsCombatStats": false,
+      "style": {
+        "primaryHex": "#2EE86C",
+        "secondaryHex": "#1F4D34",
+        "accentHex": "#D8F5A2",
+        "ornate": true
+      },
+      "wiki": {
+        "wikiDescription": "Equippable portrait frame \"Verdant Bough Frame\", awarded for 100% Collection Log mastery in The Galehollow Canopy.",
+        "lore": "Artisans craft the Verdant Bough Frame from trophies and guild sealwork tied to The Galehollow Canopy.",
+        "acquisitionSource": "Claim the 100% Collection Log milestone in The Galehollow Canopy.",
+        "tags": [
+          "cosmetic",
+          "portrait_frame",
+          "collection",
+          "galehollow_canopy"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "portrait_frame",
+    "id": "frame_col_ironspire_vaults",
+    "name": "Riveted Bastion Frame",
+    "wiki": {
+      "wikiDescription": "Equippable portrait frame \"Riveted Bastion Frame\", awarded for 100% Collection Log mastery in The Ironspire Vaults.",
+      "lore": "Artisans craft the Riveted Bastion Frame from trophies and guild sealwork tied to The Ironspire Vaults.",
+      "acquisitionSource": "Claim the 100% Collection Log milestone in The Ironspire Vaults.",
+      "tags": [
+        "collection",
+        "cosmetic",
+        "ironspire_vaults",
+        "portrait_frame"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "ironspire_vaults",
+        "kind": "zone",
+        "name": "The Ironspire Vaults"
+      }
+    ],
+    "data": {
+      "frameId": "frame_col_ironspire_vaults",
+      "displayName": "Riveted Bastion Frame",
+      "howUnlocked": "Reach 100% Collection Log in The Ironspire Vaults",
+      "category": "collection_zone",
+      "sourceId": "ironspire_vaults",
+      "grantsCombatStats": false,
+      "style": {
+        "primaryHex": "#C87D3A",
+        "secondaryHex": "#4B5563",
+        "accentHex": "#FF6B35",
+        "ornate": true
+      },
+      "wiki": {
+        "wikiDescription": "Equippable portrait frame \"Riveted Bastion Frame\", awarded for 100% Collection Log mastery in The Ironspire Vaults.",
+        "lore": "Artisans craft the Riveted Bastion Frame from trophies and guild sealwork tied to The Ironspire Vaults.",
+        "acquisitionSource": "Claim the 100% Collection Log milestone in The Ironspire Vaults.",
+        "tags": [
+          "cosmetic",
+          "portrait_frame",
+          "collection",
+          "ironspire_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "portrait_frame",
+    "id": "frame_col_prism_vaults",
+    "name": "Faceted Crystal Frame",
+    "wiki": {
+      "wikiDescription": "Equippable portrait frame \"Faceted Crystal Frame\", awarded for 100% Collection Log mastery in The Prism Vaults.",
+      "lore": "Artisans craft the Faceted Crystal Frame from trophies and guild sealwork tied to The Prism Vaults.",
+      "acquisitionSource": "Claim the 100% Collection Log milestone in The Prism Vaults.",
+      "tags": [
+        "collection",
+        "cosmetic",
+        "portrait_frame",
+        "prism_vaults"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "prism_vaults",
+        "kind": "zone",
+        "name": "The Prism Vaults"
+      }
+    ],
+    "data": {
+      "frameId": "frame_col_prism_vaults",
+      "displayName": "Faceted Crystal Frame",
+      "howUnlocked": "Reach 100% Collection Log in The Prism Vaults",
+      "category": "collection_zone",
+      "sourceId": "prism_vaults",
+      "grantsCombatStats": false,
+      "style": {
+        "primaryHex": "#38BDF8",
+        "secondaryHex": "#6366F1",
+        "accentHex": "#E0F2FE",
+        "ornate": true
+      },
+      "wiki": {
+        "wikiDescription": "Equippable portrait frame \"Faceted Crystal Frame\", awarded for 100% Collection Log mastery in The Prism Vaults.",
+        "lore": "Artisans craft the Faceted Crystal Frame from trophies and guild sealwork tied to The Prism Vaults.",
+        "acquisitionSource": "Claim the 100% Collection Log milestone in The Prism Vaults.",
+        "tags": [
+          "cosmetic",
+          "portrait_frame",
+          "collection",
+          "prism_vaults"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "portrait_frame",
+    "id": "frame_col_shattered_lumenworks",
+    "name": "Astrolabe Core Frame",
+    "wiki": {
+      "wikiDescription": "Equippable portrait frame \"Astrolabe Core Frame\", awarded for 100% Collection Log mastery in Shattered Lumenworks.",
+      "lore": "Artisans craft the Astrolabe Core Frame from trophies and guild sealwork tied to Shattered Lumenworks.",
+      "acquisitionSource": "Claim the 100% Collection Log milestone in Shattered Lumenworks.",
+      "tags": [
+        "collection",
+        "cosmetic",
+        "portrait_frame",
+        "shattered_lumenworks"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "shattered_lumenworks",
+        "kind": "zone",
+        "name": "Shattered Lumenworks"
+      }
+    ],
+    "data": {
+      "frameId": "frame_col_shattered_lumenworks",
+      "displayName": "Astrolabe Core Frame",
+      "howUnlocked": "Reach 100% Collection Log in Shattered Lumenworks",
+      "category": "collection_zone",
+      "sourceId": "shattered_lumenworks",
+      "grantsCombatStats": false,
+      "style": {
+        "primaryHex": "#C06CFF",
+        "secondaryHex": "#DFB44D",
+        "accentHex": "#F3E8FF",
+        "ornate": true
+      },
+      "wiki": {
+        "wikiDescription": "Equippable portrait frame \"Astrolabe Core Frame\", awarded for 100% Collection Log mastery in Shattered Lumenworks.",
+        "lore": "Artisans craft the Astrolabe Core Frame from trophies and guild sealwork tied to Shattered Lumenworks.",
+        "acquisitionSource": "Claim the 100% Collection Log milestone in Shattered Lumenworks.",
+        "tags": [
+          "cosmetic",
+          "portrait_frame",
+          "collection",
+          "shattered_lumenworks"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "portrait_frame",
+    "id": "frame_col_sunken_causeway",
+    "name": "Aqueduct Crest Frame",
+    "wiki": {
+      "wikiDescription": "Equippable portrait frame \"Aqueduct Crest Frame\", awarded for 100% Collection Log mastery in Sunken Causeway.",
+      "lore": "Artisans craft the Aqueduct Crest Frame from trophies and guild sealwork tied to Sunken Causeway.",
+      "acquisitionSource": "Claim the 100% Collection Log milestone in Sunken Causeway.",
+      "tags": [
+        "collection",
+        "cosmetic",
+        "portrait_frame",
+        "sunken_causeway"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "sunken_causeway",
+        "kind": "zone",
+        "name": "Sunken Causeway"
+      }
+    ],
+    "data": {
+      "frameId": "frame_col_sunken_causeway",
+      "displayName": "Aqueduct Crest Frame",
+      "howUnlocked": "Reach 100% Collection Log in Sunken Causeway",
+      "category": "collection_zone",
+      "sourceId": "sunken_causeway",
+      "grantsCombatStats": false,
+      "style": {
+        "primaryHex": "#14B8A6",
+        "secondaryHex": "#134E4A",
+        "accentHex": "#99F6E4",
+        "ornate": true
+      },
+      "wiki": {
+        "wikiDescription": "Equippable portrait frame \"Aqueduct Crest Frame\", awarded for 100% Collection Log mastery in Sunken Causeway.",
+        "lore": "Artisans craft the Aqueduct Crest Frame from trophies and guild sealwork tied to Sunken Causeway.",
+        "acquisitionSource": "Claim the 100% Collection Log milestone in Sunken Causeway.",
+        "tags": [
+          "cosmetic",
+          "portrait_frame",
+          "collection",
+          "sunken_causeway"
+        ]
+      }
+    }
+  }
+]

@@ -1,12 +1,12 @@
 {
-  "version": "0.50.0",
-  "generatedAt": "2026-12-02T02:53:24.944Z",
-  "totalEntries": 6273,
+  "version": "0.104.5",
+  "generatedAt": "2026-12-25T03:26:16.428Z",
+  "totalEntries": 6085,
   "kinds": [
     {
       "kind": "achievement",
       "title": "Achievement",
-      "count": 44,
+      "count": 48,
       "description": "Milestones, progression feats, and unlockable title rewards."
     },
     {
@@ -18,7 +18,7 @@
     {
       "kind": "bounty",
       "title": "Bounty",
-      "count": 36,
+      "count": 42,
       "description": "Rotating rift bounties, objectives, and completion rewards."
     },
     {
@@ -30,7 +30,7 @@
     {
       "kind": "collection",
       "title": "Collection",
-      "count": 3083,
+      "count": 2897,
       "description": "Codex collection entries tracked across realms and zones."
     },
     {
@@ -48,25 +48,25 @@
     {
       "kind": "gear",
       "title": "Gear",
-      "count": 2422,
+      "count": 2314,
       "description": "Base equipment items, slots, subtypes, and item levels."
     },
     {
       "kind": "gear_set",
       "title": "Gear Set",
-      "count": 96,
+      "count": 80,
       "description": "Multi-piece equipment sets and associated zone pairings."
     },
     {
-      "kind": "glyph",
-      "title": "Glyph",
-      "count": 168,
-      "description": "Combat skills, passive glyphs, detailed effects, and class locks."
+      "kind": "skill",
+      "title": "Skill",
+      "count": 119,
+      "description": "Combat skills, passive skills, detailed effects, and class locks."
     },
     {
       "kind": "item",
       "title": "Item",
-      "count": 0,
+      "count": 16,
       "description": "Consumables and general inventory items."
     },
     {
@@ -78,7 +78,7 @@
     {
       "kind": "mechanics",
       "title": "Mechanics",
-      "count": 1,
+      "count": 23,
       "description": "Core game systems, loot tables, and combat rules."
     },
     {
@@ -90,13 +90,26 @@
     {
       "kind": "pet",
       "title": "Pet",
-      "count": 5
+      "count": 5,
+      "description": "Collectible companions and bond perks."
+    },
+    {
+      "kind": "portrait_frame",
+      "title": "Portrait Frame",
+      "count": 7,
+      "description": "Equippable portrait frames earned from zone collection mastery."
     },
     {
       "kind": "quest",
       "title": "Quest",
-      "count": 23,
+      "count": 29,
       "description": "Storyline and mayor quests, objectives, and dialogue cards."
+    },
+    {
+      "kind": "title",
+      "title": "Title",
+      "count": 110,
+      "description": "Equippable hero titles earned from achievements, collections, and bestiary folios."
     },
     {
       "kind": "zone",

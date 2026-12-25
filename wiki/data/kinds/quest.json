@@ -1,96 +1,12 @@
 [
   {
     "kind": "quest",
-    "id": "quest_emberroot_hollows_1",
-    "name": "Charred Ley-Sap",
-    "wiki": {
-      "wikiDescription": "Charred Ley-Sap: Lv 11-15 Solstice shared-zone quest.",
-      "lore": "Gather volatile Ember Sap from the smoldering caverns of Emberroot Hollows.",
-      "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 11+).",
-      "tags": [
-        "emberroot_hollows",
-        "lv_11_15",
-        "solstice_quest"
-      ]
-    },
-    "resolvedLinks": [],
-    "data": {
-      "questId": "quest_emberroot_hollows_1",
-      "act": 1,
-      "stage": 2,
-      "cityId": "solstice",
-      "mayorId": "aurelius_vance",
-      "zoneId": "emberroot_hollows",
-      "title": "Charred Ley-Sap",
-      "minLevel": 11,
-      "maxRecommendedLevel": 15,
-      "objectives": [
-        {
-          "objectiveId": "obj_collect_ember_sap",
-          "type": "collect_rift_drop",
-          "targetId": "ember_sap",
-          "areaNumber": 2,
-          "requiredCount": 6,
-          "description": "Collect 6 Ember Sap vials from Charwood Idols",
-          "location": {
-            "kind": "field_zone",
-            "fieldZoneId": "crossroads_basin",
-            "campId": "camp_crossroads_1"
-          },
-          "sourceEnemyIds": [
-            "charwood_idol"
-          ],
-          "dropChance": 0.5
-        }
-      ],
-      "introDialogueCard": {
-        "cardId": "quest_emberroot_hollows_1_intro",
-        "speakerMayorId": "aurelius_vance",
-        "speakerName": "Lord Chancellor Aurelius Vance",
-        "speakerTitle": "Lord Chancellor",
-        "cityId": "solstice",
-        "lines": [
-          "Geothermal vents beneath Emberroot Hollows are overheating the lantern foundations.",
-          "Harvest Ember Sap from the cinder-beasts so we can insulate the conduits."
-        ]
-      },
-      "completionDialogueCard": {
-        "cardId": "quest_emberroot_hollows_1_comp",
-        "speakerMayorId": "aurelius_vance",
-        "speakerName": "Lord Chancellor Aurelius Vance",
-        "speakerTitle": "Lord Chancellor",
-        "cityId": "solstice",
-        "lines": [
-          "This sap burns hotter than Runewick prism fuel.",
-          "The Hollow-Heart Elder must be behind this magma surge."
-        ]
-      },
-      "reward": {
-        "xp": 1800,
-        "gold": 520,
-        "rewardItems": [],
-        "grantsLetterToSolstice": false
-      },
-      "wiki": {
-        "wikiDescription": "Charred Ley-Sap: Lv 11-15 Solstice shared-zone quest.",
-        "lore": "Gather volatile Ember Sap from the smoldering caverns of Emberroot Hollows.",
-        "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 11+).",
-        "tags": [
-          "solstice_quest",
-          "emberroot_hollows",
-          "lv_11_15"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "quest",
     "id": "quest_emberroot_hollows_2",
     "name": "Crown of Ash",
     "wiki": {
-      "wikiDescription": "Crown of Ash: Lv 13-15 Solstice shared-zone quest.",
+      "wikiDescription": "Crown of Ash: Lv 14-17 Solstice shared-zone quest.",
       "lore": "Defeat Ignivar, Hollow-Heart Elder to unlock the Shattered Lumenworks.",
-      "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 13+).",
+      "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 14+).",
       "tags": [
         "boss",
         "emberroot_hollows",
@@ -113,8 +29,8 @@
       "mayorId": "aurelius_vance",
       "zoneId": "emberroot_hollows",
       "title": "Crown of Ash",
-      "minLevel": 13,
-      "maxRecommendedLevel": 15,
+      "minLevel": 14,
+      "maxRecommendedLevel": 17,
       "objectives": [
         {
           "objectiveId": "obj_boss_ignivar_hollow_elder",
@@ -152,15 +68,15 @@
         ]
       },
       "reward": {
-        "xp": 2600,
-        "gold": 750,
+        "xp": 536,
+        "gold": 271,
         "rewardItems": [],
         "grantsLetterToSolstice": false
       },
       "wiki": {
-        "wikiDescription": "Crown of Ash: Lv 13-15 Solstice shared-zone quest.",
+        "wikiDescription": "Crown of Ash: Lv 14-17 Solstice shared-zone quest.",
         "lore": "Defeat Ignivar, Hollow-Heart Elder to unlock the Shattered Lumenworks.",
-        "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 13+).",
+        "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 14+).",
         "tags": [
           "solstice_quest",
           "emberroot_hollows",
@@ -175,7 +91,7 @@
     "id": "quest_glaris_1_1",
     "name": "Quest 1.1 — Ironwood Watch",
     "wiki": {
-      "wikiDescription": "Quest 1.1 — Ironwood Watch: Lv 1-4 storyline quest in glaris.",
+      "wikiDescription": "Quest 1.1 — Ironwood Watch: Lv 1-3 storyline quest in glaris.",
       "lore": "Defend the Ironwood Outskirts threshold and starter delves from Scrap Skitters.",
       "acquisitionSource": "Offered by Elder Rowan Hearthstone in glaris.",
       "tags": [
@@ -199,7 +115,7 @@
       "mayorId": "elder_rowan",
       "title": "Quest 1.1 — Ironwood Watch",
       "minLevel": 1,
-      "maxRecommendedLevel": 4,
+      "maxRecommendedLevel": 3,
       "objectives": [
         {
           "objectiveId": "obj_defeat_scrap_skitter",
@@ -249,13 +165,13 @@
         ]
       },
       "reward": {
-        "xp": 350,
+        "xp": 105,
         "gold": 120,
         "rewardItems": [],
         "grantsLetterToSolstice": false
       },
       "wiki": {
-        "wikiDescription": "Quest 1.1 — Ironwood Watch: Lv 1-4 storyline quest in glaris.",
+        "wikiDescription": "Quest 1.1 — Ironwood Watch: Lv 1-3 storyline quest in glaris.",
         "lore": "Defend the Ironwood Outskirts threshold and starter delves from Scrap Skitters.",
         "acquisitionSource": "Offered by Elder Rowan Hearthstone in glaris.",
         "tags": [
@@ -268,115 +184,16 @@
   },
   {
     "kind": "quest",
-    "id": "quest_glaris_1_2",
-    "name": "Quest 1.2 — Timberline Forge-Cores",
-    "wiki": {
-      "wikiDescription": "Quest 1.2 — Timberline Forge-Cores: Lv 5-7 storyline quest in glaris.",
-      "lore": "Gather Forge-Cores from the Bellows Wardens of Ironwood Outskirts to keep Glaris watchfires lit.",
-      "acquisitionSource": "Offered by Elder Rowan Hearthstone in glaris.",
-      "tags": [
-        "act_one_quest",
-        "glaris",
-        "stage_2"
-      ]
-    },
-    "resolvedLinks": [],
-    "data": {
-      "questId": "quest_glaris_1_2",
-      "act": 1,
-      "stage": 2,
-      "cityId": "glaris",
-      "mayorId": "elder_rowan",
-      "title": "Quest 1.2 — Timberline Forge-Cores",
-      "minLevel": 5,
-      "maxRecommendedLevel": 7,
-      "objectives": [
-        {
-          "objectiveId": "obj_collect_forge_core",
-          "type": "collect_rift_drop",
-          "targetId": "forge_core",
-          "areaNumber": 2,
-          "requiredCount": 6,
-          "description": "Collect 6 Forge-Cores",
-          "location": {
-            "kind": "field_zone",
-            "fieldZoneId": "ironwood_outskirts",
-            "campId": "camp_ironwood_3"
-          },
-          "sourceEnemyIds": [
-            "bellows_warden"
-          ],
-          "dropChance": 0.5
-        },
-        {
-          "objectiveId": "obj_clear_area_2",
-          "type": "clear_rift_area",
-          "targetId": "home_starter_delve",
-          "areaNumber": 2,
-          "requiredCount": 1,
-          "description": "Clear your home starter Rift again",
-          "location": {
-            "kind": "home_starter_delve"
-          }
-        }
-      ],
-      "introDialogueCard": {
-        "cardId": "quest_glaris_1_2_intro",
-        "speakerMayorId": "elder_rowan",
-        "speakerName": "Elder Rowan Hearthstone",
-        "speakerTitle": "Village Elder",
-        "cityId": "glaris",
-        "lines": [
-          "Blacksmith Harlan says the Ironwood Mid-Ridge Shrine lanterns are running dim.",
-          "Pry six Forge-Cores from the Bellows Wardens in the Timber Yard so our watchfires hold through the night."
-        ]
-      },
-      "completionDialogueCard": {
-        "cardId": "quest_glaris_1_2_comp",
-        "speakerMayorId": "elder_rowan",
-        "speakerName": "Elder Rowan Hearthstone",
-        "speakerTitle": "Village Elder",
-        "cityId": "glaris",
-        "lines": [
-          "Six warm Forge-Cores—Harlan will keep every hearth in Glaris burning bright.",
-          "Take these Forge Cubes for your steel; Korrath is stirring in the lower starter vault."
-        ]
-      },
-      "reward": {
-        "xp": 900,
-        "gold": 250,
-        "rewardItems": [
-          {
-            "definitionId": "forge_cube",
-            "quantity": 2
-          }
-        ],
-        "grantsLetterToSolstice": false
-      },
-      "wiki": {
-        "wikiDescription": "Quest 1.2 — Timberline Forge-Cores: Lv 5-7 storyline quest in glaris.",
-        "lore": "Gather Forge-Cores from the Bellows Wardens of Ironwood Outskirts to keep Glaris watchfires lit.",
-        "acquisitionSource": "Offered by Elder Rowan Hearthstone in glaris.",
-        "tags": [
-          "act_one_quest",
-          "glaris",
-          "stage_2"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "quest",
     "id": "quest_glaris_1_3",
-    "name": "Quest 1.3 — The Road to Solstice",
+    "name": "Quest 1.2 — The Road to Solstice",
     "wiki": {
-      "wikiDescription": "Quest 1.3 — The Road to Solstice: Lv 8-10 storyline quest in glaris.",
+      "wikiDescription": "Quest 1.2 — The Road to Solstice: Lv 4-7 storyline quest in glaris.",
       "lore": "Defeat Korrath at the end of the Lv 1-10 starter arc to earn passage toward Solstice.",
       "acquisitionSource": "Offered by Elder Rowan Hearthstone in glaris.",
       "tags": [
         "act_one_quest",
         "glaris",
-        "stage_3"
+        "stage_2"
       ]
     },
     "resolvedLinks": [
@@ -389,12 +206,12 @@
     "data": {
       "questId": "quest_glaris_1_3",
       "act": 1,
-      "stage": 3,
+      "stage": 2,
       "cityId": "glaris",
       "mayorId": "elder_rowan",
-      "title": "Quest 1.3 — The Road to Solstice",
-      "minLevel": 8,
-      "maxRecommendedLevel": 10,
+      "title": "Quest 1.2 — The Road to Solstice",
+      "minLevel": 4,
+      "maxRecommendedLevel": 7,
       "objectives": [
         {
           "objectiveId": "obj_boss_korrath_iron_warden",
@@ -432,8 +249,8 @@
         ]
       },
       "reward": {
-        "xp": 2200,
-        "gold": 500,
+        "xp": 173,
+        "gold": 154,
         "rewardItems": [
           {
             "definitionId": "v3_back_lv8",
@@ -443,13 +260,13 @@
         "grantsLetterToSolstice": true
       },
       "wiki": {
-        "wikiDescription": "Quest 1.3 — The Road to Solstice: Lv 8-10 storyline quest in glaris.",
+        "wikiDescription": "Quest 1.2 — The Road to Solstice: Lv 4-7 storyline quest in glaris.",
         "lore": "Defeat Korrath at the end of the Lv 1-10 starter arc to earn passage toward Solstice.",
         "acquisitionSource": "Offered by Elder Rowan Hearthstone in glaris.",
         "tags": [
           "act_one_quest",
           "glaris",
-          "stage_3"
+          "stage_2"
         ]
       }
     }
@@ -507,12 +324,12 @@
       "rewardStarterRations": 2,
       "offerLines": [
         "You've walked past Ironwood and into the Marshlands—high time you stopped scooping every coin off the mud yourself.",
-        "Bring me ten cuts of fresh Raw Meat and recover a Lost Lumen Collar from the Sunken Marshlands.",
-        "Prove you can keep a companion fed and safe, and you'll have your pick of five trained striders."
+        "First thin the bog-lurkers in the Sunken Marshlands, then bring ten cuts of fresh Raw Meat to Mire-Tracker Ulric at the Waypost.",
+        "Ulric keeps the Lost Lumen Collars the fen gives back. Earn one, and you'll have your pick of five trained striders."
       ],
       "progressLines": [
-        "Lv 21+ foes across the realms drop fresh Raw Meat; hunt in the Sunken Marshlands to recover a Lost Lumen Collar.",
-        "Once you hold 10 Raw Meat and the collar, return to any city Pet Keeper to bond your companion."
+        "Hunt 15 foes in the Sunken Marshlands (or fell one elite), and gather 10 Raw Meat from Lv 21+ foes.",
+        "Show Mire-Tracker Ulric at the Marshlands Waypost, then return the collar to any city Pet Keeper."
       ],
       "turnInLines": [
         "Good cuts, clean collar—you've got the steady hand they trust.",
@@ -536,7 +353,7 @@
     "id": "quest_road_to_solstice",
     "name": "The Road to Solstice",
     "wiki": {
-      "wikiDescription": "The Road to Solstice: Lv 6-10 Solstice shared-zone quest.",
+      "wikiDescription": "The Road to Solstice: Lv 6-9 Solstice shared-zone quest.",
       "lore": "Unlocks travel to the central hub of Solstice and opens the Sunken Causeway.",
       "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 6+).",
       "tags": [
@@ -562,7 +379,7 @@
       "zoneId": "sunken_causeway",
       "title": "The Road to Solstice",
       "minLevel": 6,
-      "maxRecommendedLevel": 10,
+      "maxRecommendedLevel": 9,
       "objectives": [
         {
           "objectiveId": "obj_road_to_solstice_crabs",
@@ -601,13 +418,13 @@
         ]
       },
       "reward": {
-        "xp": 600,
-        "gold": 200,
+        "xp": 230,
+        "gold": 178,
         "rewardItems": [],
         "grantsLetterToSolstice": true
       },
       "wiki": {
-        "wikiDescription": "The Road to Solstice: Lv 6-10 Solstice shared-zone quest.",
+        "wikiDescription": "The Road to Solstice: Lv 6-9 Solstice shared-zone quest.",
         "lore": "Unlocks travel to the central hub of Solstice and opens the Sunken Causeway.",
         "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 6+).",
         "tags": [
@@ -699,8 +516,8 @@
         ]
       },
       "reward": {
-        "xp": 20000,
-        "gold": 3600,
+        "xp": 419328,
+        "gold": 7583,
         "rewardItems": [],
         "grantsLetterToSolstice": false
       },
@@ -750,11 +567,11 @@
           "description": "Collect 6 Prism Motes",
           "location": {
             "kind": "field_zone",
-            "fieldZoneId": "astral_quarry",
-            "campId": "camp_astral_2"
+            "fieldZoneId": "starfall_spire",
+            "campId": "camp_starfall_3"
           },
           "sourceEnemyIds": [
-            "refraction_wisp"
+            "aether_conduit"
           ],
           "dropChance": 0.5
         },
@@ -790,12 +607,12 @@
         "cityId": "runewick",
         "lines": [
           "These Prism Motes exhibit extraordinary harmonic coherence.",
-          "Prepare yourself—the apex crown in Shattered Azria is destabilizing."
+          "Prepare yourself—the apex crown in Shattered Zaria is destabilizing."
         ]
       },
       "reward": {
-        "xp": 34000,
-        "gold": 6000,
+        "xp": 1403249,
+        "gold": 13872,
         "rewardItems": [
           {
             "definitionId": "forge_cube",
@@ -822,7 +639,7 @@
     "name": "Quest 1.3 — The Shattered Crown",
     "wiki": {
       "wikiDescription": "Quest 1.3 — The Shattered Crown: Lv 90-100 storyline quest in runewick.",
-      "lore": "Subdue Vaelithor in Shattered Azria Rift to complete the Lv 71-100 Runewick arc.",
+      "lore": "Subdue Vaelithor in Shattered Zaria Rift to complete the Lv 71-100 Runewick arc.",
       "acquisitionSource": "Offered by Dean Seraphina Voss in runewick.",
       "tags": [
         "act_one_quest",
@@ -853,7 +670,7 @@
           "targetId": "vaelithor_shattered_crown",
           "areaNumber": 3,
           "requiredCount": 1,
-          "description": "Defeat Vaelithor, Shattered Crown in Shattered Azria Rift",
+          "description": "Defeat Vaelithor, Shattered Crown in Shattered Zaria Rift",
           "location": {
             "kind": "delve",
             "delveZoneId": "shattered_azria_delve"
@@ -867,7 +684,7 @@
         "speakerTitle": "Dean",
         "cityId": "runewick",
         "lines": [
-          "Vaelithor has locked the apex sky-bridges of Shattered Azria.",
+          "Vaelithor has locked the apex sky-bridges of Shattered Zaria.",
           "Dispel its harmonic field before the spire matrix fractures completely."
         ]
       },
@@ -878,13 +695,13 @@
         "speakerTitle": "Dean",
         "cityId": "runewick",
         "lines": [
-          "Vaelithor was anchoring a remnant of the Loom itself.",
+          "Vaelithor was anchoring a remnant of the Opacian himself.",
           "Deliver these readings to Lord Chancellor Vance in Solstice immediately."
         ]
       },
       "reward": {
-        "xp": 52000,
-        "gold": 10000,
+        "xp": 4161936,
+        "gold": 23891,
         "rewardItems": [
           {
             "definitionId": "v3_ring_int_lv90",
@@ -895,7 +712,7 @@
       },
       "wiki": {
         "wikiDescription": "Quest 1.3 — The Shattered Crown: Lv 90-100 storyline quest in runewick.",
-        "lore": "Subdue Vaelithor in Shattered Azria Rift to complete the Lv 71-100 Runewick arc.",
+        "lore": "Subdue Vaelithor in Shattered Zaria Rift to complete the Lv 71-100 Runewick arc.",
         "acquisitionSource": "Offered by Dean Seraphina Voss in runewick.",
         "tags": [
           "act_one_quest",
@@ -907,85 +724,366 @@
   },
   {
     "kind": "quest",
-    "id": "quest_shattered_lumenworks_1",
-    "name": "Broken Relays",
+    "id": "quest_runewick_2_1",
+    "name": "Quest 2.1 — Dusk Under Umbral Riftwood",
     "wiki": {
-      "wikiDescription": "Broken Relays: Lv 16-20 Solstice shared-zone quest.",
-      "lore": "Salvage Astral relay coils from the Shattered Lumenworks.",
-      "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 16+).",
+      "wikiDescription": "Quest 2.1 — Dusk Under Umbral Riftwood: Lv 100-103 Act II progression quest in runewick.",
+      "lore": "Runewick apex field survey: Quest 2.1 — Dusk Under Umbral Riftwood.",
+      "acquisitionSource": "Offered by Dean Seraphina Voss in runewick (Lv 100+).",
       "tags": [
-        "lv_16_20",
-        "shattered_lumenworks",
-        "solstice_quest"
+        "act_two_quest",
+        "apex",
+        "bridge",
+        "lv_100_103",
+        "runewick",
+        "umbral_riftwood"
       ]
     },
-    "resolvedLinks": [],
+    "resolvedLinks": [
+      {
+        "id": "umbral_chimera",
+        "kind": "enemy",
+        "name": "Umbral Chimera"
+      }
+    ],
     "data": {
-      "questId": "quest_shattered_lumenworks_1",
-      "act": 1,
-      "stage": 3,
-      "cityId": "solstice",
-      "mayorId": "aurelius_vance",
-      "zoneId": "shattered_lumenworks",
-      "title": "Broken Relays",
-      "minLevel": 16,
-      "maxRecommendedLevel": 20,
+      "questId": "quest_runewick_2_1",
+      "act": 2,
+      "stage": 4,
+      "cityId": "runewick",
+      "mayorId": "seraphina_voss",
+      "title": "Quest 2.1 — Dusk Under Umbral Riftwood",
+      "minLevel": 100,
+      "maxRecommendedLevel": 103,
       "objectives": [
         {
-          "objectiveId": "obj_collect_lumen_coils",
-          "type": "collect_rift_drop",
-          "targetId": "lumen_coil",
-          "areaNumber": 3,
-          "requiredCount": 6,
-          "description": "Collect 6 Lumen Coils from Aether Gyros and Conduit Leeches",
+          "objectiveId": "obj_visit_umbral_riftwood",
+          "type": "visit_location",
+          "targetId": "umbral_riftwood",
+          "areaNumber": 1,
+          "requiredCount": 1,
+          "description": "Reach the Umbral Riftwood waypoint",
           "location": {
             "kind": "field_zone",
-            "fieldZoneId": "crossroads_basin",
-            "campId": "camp_crossroads_4"
-          },
-          "sourceEnemyIds": [
-            "aether_gyro",
-            "conduit_leech"
-          ],
-          "dropChance": 0.5
+            "fieldZoneId": "umbral_riftwood",
+            "poiId": "wp_umbral_riftwood"
+          }
+        },
+        {
+          "objectiveId": "obj_talk_npc_fld_umbral_scout",
+          "type": "talk_to_npc",
+          "targetId": "npc_fld_umbral_scout",
+          "areaNumber": 1,
+          "requiredCount": 1,
+          "description": "Report to Dusk-Tracker Elowen",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "umbral_riftwood",
+            "npcId": "npc_fld_umbral_scout"
+          }
+        },
+        {
+          "objectiveId": "obj_defeat_umbral_chimera",
+          "type": "defeat_enemy",
+          "targetId": "umbral_chimera",
+          "areaNumber": 2,
+          "requiredCount": 8,
+          "description": "Defeat 8 Umbral Chimeras",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "umbral_riftwood",
+            "campId": "camp_umbral_5"
+          }
         }
       ],
       "introDialogueCard": {
-        "cardId": "quest_shattered_lumenworks_1_intro",
-        "speakerMayorId": "aurelius_vance",
-        "speakerName": "Lord Chancellor Aurelius Vance",
-        "speakerTitle": "Lord Chancellor",
-        "cityId": "solstice",
+        "cardId": "quest_runewick_2_1_intro",
+        "speakerMayorId": "seraphina_voss",
+        "speakerName": "Dean Seraphina Voss",
+        "speakerTitle": "Dean",
+        "cityId": "runewick",
         "lines": [
-          "The upper conduits flicker between blinding Light and crushing Dark.",
-          "Recover intact Lumen Coils before the Overclocked Archon triggers a full overload."
+          "The Shattered Crown fell, but its shadow stayed behind in the Riftwood.",
+          "Find Elowen and cull the chimeras before they nest at our gates."
         ]
       },
       "completionDialogueCard": {
-        "cardId": "quest_shattered_lumenworks_1_comp",
-        "speakerMayorId": "aurelius_vance",
-        "speakerName": "Lord Chancellor Aurelius Vance",
-        "speakerTitle": "Lord Chancellor",
-        "cityId": "solstice",
+        "cardId": "quest_runewick_2_1_comp",
+        "speakerMayorId": "seraphina_voss",
+        "speakerName": "Dean Seraphina Voss",
+        "speakerTitle": "Dean",
+        "cityId": "runewick",
         "lines": [
-          "With these coils, we can stabilize Solstice lanterns—if you silence Vesperon.",
-          "Step into the core chamber when ready."
+          "Elowen sends her thanks and a map of safe lantern roads.",
+          "Starfall Spire is next; its conduits are overcharging."
         ]
       },
       "reward": {
-        "xp": 3200,
-        "gold": 900,
-        "rewardItems": [],
+        "xp": 12344295,
+        "gold": 41145,
+        "rewardItems": [
+          {
+            "definitionId": "lesser_forge_cube",
+            "quantity": 3
+          }
+        ],
         "grantsLetterToSolstice": false
       },
       "wiki": {
-        "wikiDescription": "Broken Relays: Lv 16-20 Solstice shared-zone quest.",
-        "lore": "Salvage Astral relay coils from the Shattered Lumenworks.",
-        "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 16+).",
+        "wikiDescription": "Quest 2.1 — Dusk Under Umbral Riftwood: Lv 100-103 Act II progression quest in runewick.",
+        "lore": "Runewick apex field survey: Quest 2.1 — Dusk Under Umbral Riftwood.",
+        "acquisitionSource": "Offered by Dean Seraphina Voss in runewick (Lv 100+).",
         "tags": [
-          "solstice_quest",
-          "shattered_lumenworks",
-          "lv_16_20"
+          "act_two_quest",
+          "runewick",
+          "bridge",
+          "apex",
+          "lv_100_103",
+          "umbral_riftwood"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "quest",
+    "id": "quest_runewick_2_2",
+    "name": "Quest 2.2 — Conduits of Starfall",
+    "wiki": {
+      "wikiDescription": "Quest 2.2 — Conduits of Starfall: Lv 104-107 Act II progression quest in runewick.",
+      "lore": "Runewick apex field survey: Quest 2.2 — Conduits of Starfall.",
+      "acquisitionSource": "Offered by Dean Seraphina Voss in runewick (Lv 104+).",
+      "tags": [
+        "act_two_quest",
+        "apex",
+        "bridge",
+        "lv_104_107",
+        "runewick",
+        "starfall_spire"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "nebula_wyrm",
+        "kind": "enemy",
+        "name": "Nebula Wyrm"
+      }
+    ],
+    "data": {
+      "questId": "quest_runewick_2_2",
+      "act": 2,
+      "stage": 5,
+      "cityId": "runewick",
+      "mayorId": "seraphina_voss",
+      "title": "Quest 2.2 — Conduits of Starfall",
+      "minLevel": 104,
+      "maxRecommendedLevel": 107,
+      "objectives": [
+        {
+          "objectiveId": "obj_visit_starfall_spire",
+          "type": "visit_location",
+          "targetId": "starfall_spire",
+          "areaNumber": 1,
+          "requiredCount": 1,
+          "description": "Reach the Starfall Spire waypoint",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "starfall_spire",
+            "poiId": "wp_starfall_spire"
+          }
+        },
+        {
+          "objectiveId": "obj_talk_npc_fld_starfall_scout",
+          "type": "talk_to_npc",
+          "targetId": "npc_fld_starfall_scout",
+          "areaNumber": 1,
+          "requiredCount": 1,
+          "description": "Report to Star-Captain Maeve",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "starfall_spire",
+            "npcId": "npc_fld_starfall_scout"
+          }
+        },
+        {
+          "objectiveId": "obj_defeat_nebula_wyrm",
+          "type": "defeat_enemy",
+          "targetId": "nebula_wyrm",
+          "areaNumber": 2,
+          "requiredCount": 8,
+          "description": "Defeat 8 Nebula Wyrms",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "starfall_spire",
+            "campId": "camp_starfall_5"
+          }
+        }
+      ],
+      "introDialogueCard": {
+        "cardId": "quest_runewick_2_2_intro",
+        "speakerMayorId": "seraphina_voss",
+        "speakerName": "Dean Seraphina Voss",
+        "speakerTitle": "Dean",
+        "cityId": "runewick",
+        "lines": [
+          "Starfall conduits are feeding something far larger than a wyrm.",
+          "Meet Star-Captain Maeve and ground the nebula wyrms."
+        ]
+      },
+      "completionDialogueCard": {
+        "cardId": "quest_runewick_2_2_comp",
+        "speakerMayorId": "seraphina_voss",
+        "speakerName": "Dean Seraphina Voss",
+        "speakerTitle": "Dean",
+        "cityId": "runewick",
+        "lines": [
+          "Maeve reads the conduit logs aloud and goes pale.",
+          "The last survey leads to Shattered Zaria."
+        ]
+      },
+      "reward": {
+        "xp": 12344295,
+        "gold": 41145,
+        "rewardItems": [
+          {
+            "definitionId": "lesser_forge_cube",
+            "quantity": 3
+          }
+        ],
+        "grantsLetterToSolstice": false
+      },
+      "wiki": {
+        "wikiDescription": "Quest 2.2 — Conduits of Starfall: Lv 104-107 Act II progression quest in runewick.",
+        "lore": "Runewick apex field survey: Quest 2.2 — Conduits of Starfall.",
+        "acquisitionSource": "Offered by Dean Seraphina Voss in runewick (Lv 104+).",
+        "tags": [
+          "act_two_quest",
+          "runewick",
+          "bridge",
+          "apex",
+          "lv_104_107",
+          "starfall_spire"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "quest",
+    "id": "quest_runewick_2_3",
+    "name": "Quest 2.3 — The Skybridge Survey",
+    "wiki": {
+      "wikiDescription": "Quest 2.3 — The Skybridge Survey: Lv 108-110 Act II progression quest in runewick.",
+      "lore": "Runewick apex field survey: Quest 2.3 — The Skybridge Survey.",
+      "acquisitionSource": "Offered by Dean Seraphina Voss in runewick (Lv 108+).",
+      "tags": [
+        "act_two_quest",
+        "apex",
+        "bridge",
+        "lv_108_110",
+        "runewick",
+        "shattered_azria"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "apex_riftstalker",
+        "kind": "enemy",
+        "name": "Apex Riftstalker"
+      }
+    ],
+    "data": {
+      "questId": "quest_runewick_2_3",
+      "act": 2,
+      "stage": 6,
+      "cityId": "runewick",
+      "mayorId": "seraphina_voss",
+      "title": "Quest 2.3 — The Skybridge Survey",
+      "minLevel": 108,
+      "maxRecommendedLevel": 110,
+      "objectives": [
+        {
+          "objectiveId": "obj_visit_shattered_azria",
+          "type": "visit_location",
+          "targetId": "shattered_azria",
+          "areaNumber": 1,
+          "requiredCount": 1,
+          "description": "Reach the Shattered Azria waypoint",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "shattered_azria",
+            "poiId": "wp_shattered_azria"
+          }
+        },
+        {
+          "objectiveId": "obj_talk_npc_fld_azria_scout",
+          "type": "talk_to_npc",
+          "targetId": "npc_fld_azria_scout",
+          "areaNumber": 1,
+          "requiredCount": 1,
+          "description": "Report to Sky-Watch Sorrel",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "shattered_azria",
+            "npcId": "npc_fld_azria_scout"
+          }
+        },
+        {
+          "objectiveId": "obj_defeat_apex_riftstalker",
+          "type": "defeat_enemy",
+          "targetId": "apex_riftstalker",
+          "areaNumber": 2,
+          "requiredCount": 8,
+          "description": "Defeat 8 Apex Riftstalkers",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "shattered_azria",
+            "campId": "camp_azria_5"
+          }
+        }
+      ],
+      "introDialogueCard": {
+        "cardId": "quest_runewick_2_3_intro",
+        "speakerMayorId": "seraphina_voss",
+        "speakerName": "Dean Seraphina Voss",
+        "speakerTitle": "Dean",
+        "cityId": "runewick",
+        "lines": [
+          "Sorrel has charted the last skybridge to the Opacian’s core.",
+          "Clear the riftstalkers and bring the survey home."
+        ]
+      },
+      "completionDialogueCard": {
+        "cardId": "quest_runewick_2_3_comp",
+        "speakerMayorId": "seraphina_voss",
+        "speakerName": "Dean Seraphina Voss",
+        "speakerTitle": "Dean",
+        "cityId": "runewick",
+        "lines": [
+          "The survey is whole. The Opacian has nowhere left to hide.",
+          "Lord Chancellor Vance has a final summons for you."
+        ]
+      },
+      "reward": {
+        "xp": 12344295,
+        "gold": 41145,
+        "rewardItems": [
+          {
+            "definitionId": "lesser_forge_cube",
+            "quantity": 3
+          }
+        ],
+        "grantsLetterToSolstice": false
+      },
+      "wiki": {
+        "wikiDescription": "Quest 2.3 — The Skybridge Survey: Lv 108-110 Act II progression quest in runewick.",
+        "lore": "Runewick apex field survey: Quest 2.3 — The Skybridge Survey.",
+        "acquisitionSource": "Offered by Dean Seraphina Voss in runewick (Lv 108+).",
+        "tags": [
+          "act_two_quest",
+          "runewick",
+          "bridge",
+          "apex",
+          "lv_108_110",
+          "shattered_azria"
         ]
       }
     }
@@ -995,9 +1093,9 @@
     "id": "quest_shattered_lumenworks_2",
     "name": "The Archon of Solstice",
     "wiki": {
-      "wikiDescription": "The Archon of Solstice: Lv 18-20 Solstice shared-zone quest.",
+      "wikiDescription": "The Archon of Solstice: Lv 19-22 Solstice shared-zone quest.",
       "lore": "Lv 20 capstone quest confronting Vesperon, Overclocked Archon in the Shattered Lumenworks.",
-      "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 18+).",
+      "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 19+).",
       "tags": [
         "boss",
         "capstone",
@@ -1021,8 +1119,8 @@
       "mayorId": "aurelius_vance",
       "zoneId": "shattered_lumenworks",
       "title": "The Archon of Solstice",
-      "minLevel": 18,
-      "maxRecommendedLevel": 20,
+      "minLevel": 19,
+      "maxRecommendedLevel": 22,
       "objectives": [
         {
           "objectiveId": "obj_boss_vesperon_overclocked_archon",
@@ -1060,15 +1158,15 @@
         ]
       },
       "reward": {
-        "xp": 4500,
-        "gold": 1500,
+        "xp": 823,
+        "gold": 336,
         "rewardItems": [],
         "grantsLetterToSolstice": true
       },
       "wiki": {
-        "wikiDescription": "The Archon of Solstice: Lv 18-20 Solstice shared-zone quest.",
+        "wikiDescription": "The Archon of Solstice: Lv 19-22 Solstice shared-zone quest.",
         "lore": "Lv 20 capstone quest confronting Vesperon, Overclocked Archon in the Shattered Lumenworks.",
-        "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 18+).",
+        "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 19+).",
         "tags": [
           "solstice_quest",
           "shattered_lumenworks",
@@ -1081,10 +1179,250 @@
   },
   {
     "kind": "quest",
+    "id": "quest_solstice_2_1",
+    "name": "Quest 2.1 — East Beyond the Aqueduct",
+    "wiki": {
+      "wikiDescription": "Quest 2.1 — East Beyond the Aqueduct: Lv 20-23 Act II progression quest in solstice.",
+      "lore": "Solstice dispatches veterans beyond the Shattered Lumenworks to secure the Sunken Marshlands threshold.",
+      "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in solstice (Lv 20+).",
+      "tags": [
+        "act_two_quest",
+        "lv_20_23",
+        "solstice",
+        "sunken_marshlands"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "peat_lurker",
+        "kind": "enemy",
+        "name": "Peat Lurker"
+      }
+    ],
+    "data": {
+      "questId": "quest_solstice_2_1",
+      "act": 2,
+      "stage": 5,
+      "cityId": "solstice",
+      "mayorId": "aurelius_vance",
+      "title": "Quest 2.1 — East Beyond the Aqueduct",
+      "minLevel": 20,
+      "maxRecommendedLevel": 23,
+      "objectives": [
+        {
+          "objectiveId": "obj_visit_sunken_marshlands",
+          "type": "visit_location",
+          "targetId": "sunken_marshlands",
+          "areaNumber": 1,
+          "requiredCount": 1,
+          "description": "Reach Dry-Stone Ferry Pier in Sunken Marshlands",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "sunken_marshlands",
+            "poiId": "wp_sunken_marshlands"
+          }
+        },
+        {
+          "objectiveId": "obj_talk_npc_fld_sunken_scout",
+          "type": "talk_to_npc",
+          "targetId": "npc_fld_sunken_scout",
+          "areaNumber": 1,
+          "requiredCount": 1,
+          "description": "Report to Mire-Tracker Ulric at the Ferry Pier",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "sunken_marshlands",
+            "npcId": "npc_fld_sunken_scout"
+          }
+        },
+        {
+          "objectiveId": "obj_defeat_peat_lurker",
+          "type": "defeat_enemy",
+          "targetId": "peat_lurker",
+          "areaNumber": 1,
+          "requiredCount": 8,
+          "description": "Defeat 8 Peat Lurkers",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "sunken_marshlands",
+            "campId": "camp_sunken_1"
+          }
+        }
+      ],
+      "introDialogueCard": {
+        "cardId": "quest_solstice_2_1_intro",
+        "speakerMayorId": "aurelius_vance",
+        "speakerName": "Lord Chancellor Aurelius Vance",
+        "speakerTitle": "Lord Chancellor",
+        "cityId": "solstice",
+        "lines": [
+          "Now that Vesperon is quiet, our eastern scouts report the Sunken Marshlands causeway is sinking under fresh fen packs.",
+          "Step through the east gate, check in with Mire-Tracker Ulric at the Ferry Pier, and thin out the Reed-Silt Shallows."
+        ]
+      },
+      "completionDialogueCard": {
+        "cardId": "quest_solstice_2_1_comp",
+        "speakerMayorId": "aurelius_vance",
+        "speakerName": "Lord Chancellor Aurelius Vance",
+        "speakerTitle": "Lord Chancellor",
+        "cityId": "solstice",
+        "lines": [
+          "Ulric sent his reed-runners straight back with your tally—good work holding the ferry road.",
+          "Sylvan Reed in Vesperwood is already charting the deeper fen if you want the next leg of the marsh campaign."
+        ]
+      },
+      "reward": {
+        "xp": 885,
+        "gold": 348,
+        "rewardItems": [
+          {
+            "definitionId": "ore_t2",
+            "quantity": 6
+          },
+          {
+            "definitionId": "lesser_forge_cube",
+            "quantity": 1
+          }
+        ],
+        "grantsLetterToSolstice": false
+      },
+      "wiki": {
+        "wikiDescription": "Quest 2.1 — East Beyond the Aqueduct: Lv 20-23 Act II progression quest in solstice.",
+        "lore": "Solstice dispatches veterans beyond the Shattered Lumenworks to secure the Sunken Marshlands threshold.",
+        "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in solstice (Lv 20+).",
+        "tags": [
+          "act_two_quest",
+          "solstice",
+          "lv_20_23",
+          "sunken_marshlands",
+          "solstice"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "quest",
+    "id": "quest_solstice_4_1",
+    "name": "Act IV — The Opacian Finale",
+    "wiki": {
+      "wikiDescription": "Act IV — The Opacian Finale: Lv 100-110 Act II progression quest in solstice.",
+      "lore": "Act IV capstone: Vaelithor, Shattered Crown holds the final echo of the Opacian.",
+      "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in solstice (Lv 100+).",
+      "tags": [
+        "act_four",
+        "act_two_quest",
+        "finale",
+        "lv_100_110",
+        "solstice",
+        "veyl_kor"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "singularity_colossus",
+        "kind": "enemy",
+        "name": "Singularity Colossus"
+      },
+      {
+        "id": "vaelithor_shattered_crown",
+        "kind": "enemy",
+        "name": "Vaelithor, Sovereign of the Shattered Crown"
+      }
+    ],
+    "data": {
+      "questId": "quest_solstice_4_1",
+      "act": 2,
+      "stage": 7,
+      "cityId": "solstice",
+      "mayorId": "aurelius_vance",
+      "title": "Act IV — The Opacian Finale",
+      "minLevel": 100,
+      "maxRecommendedLevel": 110,
+      "objectives": [
+        {
+          "objectiveId": "obj_defeat_singularity_colossus",
+          "type": "defeat_enemy",
+          "targetId": "singularity_colossus",
+          "areaNumber": 2,
+          "requiredCount": 6,
+          "description": "Defeat 6 Singularity Colossi",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "shattered_azria",
+            "campId": "camp_azria_4"
+          }
+        },
+        {
+          "objectiveId": "obj_boss_vaelithor_shattered_crown",
+          "type": "defeat_area_boss",
+          "targetId": "vaelithor_shattered_crown",
+          "areaNumber": 3,
+          "requiredCount": 1,
+          "description": "Defeat Vaelithor, Shattered Crown in Shattered Zaria Rift",
+          "location": {
+            "kind": "delve",
+            "delveZoneId": "shattered_azria_delve"
+          }
+        }
+      ],
+      "introDialogueCard": {
+        "cardId": "quest_solstice_4_1_intro",
+        "speakerMayorId": "aurelius_vance",
+        "speakerName": "Lord Chancellor Aurelius Vance",
+        "speakerTitle": "Lord Chancellor",
+        "cityId": "solstice",
+        "lines": [
+          "Every survey agrees: the Opacian has anchored his last echo in the Shattered Crown.",
+          "Break the Colossi guarding the sky-bridges, then unmake the crown itself."
+        ]
+      },
+      "completionDialogueCard": {
+        "cardId": "quest_solstice_4_1_comp",
+        "speakerMayorId": "aurelius_vance",
+        "speakerName": "Lord Chancellor Aurelius Vance",
+        "speakerTitle": "Lord Chancellor",
+        "cityId": "solstice",
+        "lines": [
+          "The Opacian is undone and the Gates breathe easy. Solstice owes you everything, hero.",
+          "Lanterns will burn for your name in every city."
+        ]
+      },
+      "reward": {
+        "xp": 12344295,
+        "gold": 41145,
+        "rewardItems": [
+          {
+            "definitionId": "lesser_forge_cube",
+            "quantity": 5
+          }
+        ],
+        "grantsLetterToSolstice": false,
+        "titleReward": {
+          "titleId": "title_quest_loomsunderer",
+          "displayTitle": "Loom-Sunderer"
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Act IV — The Opacian Finale: Lv 100-110 Act II progression quest in solstice.",
+        "lore": "Act IV capstone: Vaelithor, Shattered Crown holds the final echo of the Opacian.",
+        "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in solstice (Lv 100+).",
+        "tags": [
+          "act_two_quest",
+          "solstice",
+          "act_four",
+          "veyl_kor",
+          "finale",
+          "lv_100_110"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "quest",
     "id": "quest_steel_watch_1_1",
     "name": "Quest 1.1 — Tempered Steel",
     "wiki": {
-      "wikiDescription": "Quest 1.1 — Tempered Steel: Lv 31-37 storyline quest in steel_watch.",
+      "wikiDescription": "Quest 1.1 — Tempered Steel: Lv 31-35 storyline quest in steel_watch.",
       "lore": "Defend the Emberroot Thicket frontier against charging Scorchhide Rhinos.",
       "acquisitionSource": "Offered by Forge-Mayor Hilda Ironheart in steel_watch.",
       "tags": [
@@ -1108,8 +1446,21 @@
       "mayorId": "hilda_ironheart",
       "title": "Quest 1.1 — Tempered Steel",
       "minLevel": 31,
-      "maxRecommendedLevel": 37,
+      "maxRecommendedLevel": 35,
       "objectives": [
+        {
+          "objectiveId": "obj_talk_npc_fld_emberroot_scout",
+          "type": "talk_to_npc",
+          "targetId": "npc_fld_emberroot_scout",
+          "areaNumber": 1,
+          "requiredCount": 1,
+          "description": "Check in with Ash-Walker Vane at Hearthbark Sanctuary",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "emberroot_thicket",
+            "npcId": "npc_fld_emberroot_scout"
+          }
+        },
         {
           "objectiveId": "obj_defeat_scorchhide_rhino",
           "type": "defeat_enemy",
@@ -1144,7 +1495,7 @@
         "cityId": "steel_watch",
         "lines": [
           "The Emberroot approaches are sparking like a bad anvil, and Runewick blames 'leyline harmonics.'",
-          "Put on real steel and clear whatever is trampling the Emberroot Thicket frontier."
+          "Check in with Ash-Walker Vane at Hearthbark Sanctuary, then put on real steel and clear whatever is trampling the Emberroot Thicket frontier."
         ]
       },
       "completionDialogueCard": {
@@ -1159,13 +1510,13 @@
         ]
       },
       "reward": {
-        "xp": 4200,
-        "gold": 900,
+        "xp": 3338,
+        "gold": 677,
         "rewardItems": [],
         "grantsLetterToSolstice": false
       },
       "wiki": {
-        "wikiDescription": "Quest 1.1 — Tempered Steel: Lv 31-37 storyline quest in steel_watch.",
+        "wikiDescription": "Quest 1.1 — Tempered Steel: Lv 31-35 storyline quest in steel_watch.",
         "lore": "Defend the Emberroot Thicket frontier against charging Scorchhide Rhinos.",
         "acquisitionSource": "Offered by Forge-Mayor Hilda Ironheart in steel_watch.",
         "tags": [
@@ -1178,115 +1529,15 @@
   },
   {
     "kind": "quest",
-    "id": "quest_steel_watch_1_2",
-    "name": "Quest 1.2 — Slag & Steppe",
-    "wiki": {
-      "wikiDescription": "Quest 1.2 — Slag & Steppe: Lv 38-43 storyline quest in steel_watch.",
-      "lore": "Gather Magma-Cores from Emberroot Thicket tortoises and clear the Emberroot Thicket Rift.",
-      "acquisitionSource": "Offered by Forge-Mayor Hilda Ironheart in steel_watch.",
-      "tags": [
-        "act_one_quest",
-        "stage_2",
-        "steel_watch"
-      ]
-    },
-    "resolvedLinks": [],
-    "data": {
-      "questId": "quest_steel_watch_1_2",
-      "act": 1,
-      "stage": 2,
-      "cityId": "steel_watch",
-      "mayorId": "hilda_ironheart",
-      "title": "Quest 1.2 — Slag & Steppe",
-      "minLevel": 38,
-      "maxRecommendedLevel": 43,
-      "objectives": [
-        {
-          "objectiveId": "obj_collect_magma_core",
-          "type": "collect_rift_drop",
-          "targetId": "magma_core",
-          "areaNumber": 2,
-          "requiredCount": 6,
-          "description": "Collect 6 Magma-Cores",
-          "location": {
-            "kind": "field_zone",
-            "fieldZoneId": "emberroot_thicket",
-            "campId": "camp_emberroot_4"
-          },
-          "sourceEnemyIds": [
-            "magma_tortoise"
-          ],
-          "dropChance": 0.5
-        },
-        {
-          "objectiveId": "obj_clear_area_2",
-          "type": "clear_rift_area",
-          "targetId": "emberroot_thicket_delve",
-          "areaNumber": 2,
-          "requiredCount": 1,
-          "description": "Clear the Emberroot Thicket Rift again",
-          "location": {
-            "kind": "delve",
-            "delveZoneId": "emberroot_thicket_delve"
-          }
-        }
-      ],
-      "introDialogueCard": {
-        "cardId": "quest_steel_watch_1_2_intro",
-        "speakerMayorId": "hilda_ironheart",
-        "speakerName": "Forge-Mayor Hilda Ironheart",
-        "speakerTitle": "Forge-Mayor",
-        "cityId": "steel_watch",
-        "lines": [
-          "Vesperwood scouts brag they don't need armor if they never get hit.",
-          "Funny—last one who crossed Emberroot Thicket tripped over a slag boulder and asked for rivets."
-        ]
-      },
-      "completionDialogueCard": {
-        "cardId": "quest_steel_watch_1_2_comp",
-        "speakerMayorId": "hilda_ironheart",
-        "speakerName": "Forge-Mayor Hilda Ironheart",
-        "speakerTitle": "Forge-Mayor",
-        "cityId": "steel_watch",
-        "lines": [
-          "Those Magma-Cores will keep our Bastion smelters burning through winter.",
-          "Take these Forge Cubes and prepare for the Lv 50 trial ahead."
-        ]
-      },
-      "reward": {
-        "xp": 7500,
-        "gold": 1500,
-        "rewardItems": [
-          {
-            "definitionId": "forge_cube",
-            "quantity": 2
-          }
-        ],
-        "grantsLetterToSolstice": false
-      },
-      "wiki": {
-        "wikiDescription": "Quest 1.2 — Slag & Steppe: Lv 38-43 storyline quest in steel_watch.",
-        "lore": "Gather Magma-Cores from Emberroot Thicket tortoises and clear the Emberroot Thicket Rift.",
-        "acquisitionSource": "Offered by Forge-Mayor Hilda Ironheart in steel_watch.",
-        "tags": [
-          "act_one_quest",
-          "steel_watch",
-          "stage_2"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "quest",
     "id": "quest_steel_watch_1_3",
-    "name": "Quest 1.3 — The Iron Warden",
+    "name": "Quest 1.2 — The Iron Warden",
     "wiki": {
-      "wikiDescription": "Quest 1.3 — The Iron Warden: Lv 44-50 storyline quest in steel_watch.",
+      "wikiDescription": "Quest 1.2 — The Iron Warden: Lv 41-45 storyline quest in steel_watch.",
       "lore": "Confront Zephyros in Windcarved Steppe Rift to secure the Lv 31-50 Steel Watch frontier.",
       "acquisitionSource": "Offered by Forge-Mayor Hilda Ironheart in steel_watch.",
       "tags": [
         "act_one_quest",
-        "stage_3",
+        "stage_2",
         "steel_watch"
       ]
     },
@@ -1300,12 +1551,12 @@
     "data": {
       "questId": "quest_steel_watch_1_3",
       "act": 1,
-      "stage": 3,
+      "stage": 2,
       "cityId": "steel_watch",
       "mayorId": "hilda_ironheart",
-      "title": "Quest 1.3 — The Iron Warden",
-      "minLevel": 44,
-      "maxRecommendedLevel": 50,
+      "title": "Quest 1.2 — The Iron Warden",
+      "minLevel": 41,
+      "maxRecommendedLevel": 45,
       "objectives": [
         {
           "objectiveId": "obj_boss_zephyros_gale_sovereign",
@@ -1343,8 +1594,8 @@
         ]
       },
       "reward": {
-        "xp": 12000,
-        "gold": 2600,
+        "xp": 11191,
+        "gold": 1239,
         "rewardItems": [
           {
             "definitionId": "v3_ring_sta_lv50",
@@ -1354,13 +1605,381 @@
         "grantsLetterToSolstice": true
       },
       "wiki": {
-        "wikiDescription": "Quest 1.3 — The Iron Warden: Lv 44-50 storyline quest in steel_watch.",
+        "wikiDescription": "Quest 1.2 — The Iron Warden: Lv 41-45 storyline quest in steel_watch.",
         "lore": "Confront Zephyros in Windcarved Steppe Rift to secure the Lv 31-50 Steel Watch frontier.",
         "acquisitionSource": "Offered by Forge-Mayor Hilda Ironheart in steel_watch.",
         "tags": [
           "act_one_quest",
           "steel_watch",
-          "stage_3"
+          "stage_2"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "quest",
+    "id": "quest_steel_watch_2_2",
+    "name": "Quest 2.1 — Thornpyre's End",
+    "wiki": {
+      "wikiDescription": "Quest 2.1 — Thornpyre's End: Lv 36-40 Act II progression quest in steel_watch.",
+      "lore": "Defeats Kaelith, Thornpyre Alpha and opens the plateau route into Windcarved Steppe.",
+      "acquisitionSource": "Offered by Forge-Mayor Hilda Ironheart in steel_watch (Lv 36+).",
+      "tags": [
+        "act_two_quest",
+        "boss",
+        "emberroot_thicket",
+        "lv_36_40",
+        "steel_watch",
+        "windcarved_steppe"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "kaelith_thornpyre_alpha",
+        "kind": "enemy",
+        "name": "Kaelith, Thornpyre Alpha"
+      }
+    ],
+    "data": {
+      "questId": "quest_steel_watch_2_2",
+      "act": 2,
+      "stage": 3,
+      "cityId": "steel_watch",
+      "mayorId": "hilda_ironheart",
+      "title": "Quest 2.1 — Thornpyre's End",
+      "minLevel": 36,
+      "maxRecommendedLevel": 40,
+      "objectives": [
+        {
+          "objectiveId": "obj_boss_kaelith_thornpyre_alpha",
+          "type": "defeat_area_boss",
+          "targetId": "kaelith_thornpyre_alpha",
+          "areaNumber": 2,
+          "requiredCount": 1,
+          "description": "Defeat Kaelith, Thornpyre Alpha in Emberroot Thicket Rift",
+          "location": {
+            "kind": "delve",
+            "delveZoneId": "emberroot_thicket_delve"
+          }
+        },
+        {
+          "objectiveId": "obj_visit_windcarved_steppe",
+          "type": "visit_location",
+          "targetId": "windcarved_steppe",
+          "areaNumber": 2,
+          "requiredCount": 1,
+          "description": "Cross the south pass to Zephyr Cairn in Windcarved Steppe",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "windcarved_steppe",
+            "poiId": "wp_windcarved_steppe"
+          }
+        },
+        {
+          "objectiveId": "obj_talk_npc_fld_windcarved_scout",
+          "type": "talk_to_npc",
+          "targetId": "npc_fld_windcarved_scout",
+          "areaNumber": 2,
+          "requiredCount": 1,
+          "description": "Speak with Windrunner Sela at Zephyr Cairn",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "windcarved_steppe",
+            "npcId": "npc_fld_windcarved_scout"
+          }
+        }
+      ],
+      "introDialogueCard": {
+        "cardId": "quest_steel_watch_2_2_intro",
+        "speakerMayorId": "hilda_ironheart",
+        "speakerName": "Forge-Mayor Hilda Ironheart",
+        "speakerTitle": "Forge-Mayor",
+        "cityId": "steel_watch",
+        "lines": [
+          "Kaelith, Thornpyre Alpha is stoking the caldera vents from inside Emberroot Thicket Rift—end the alpha before it cracks the pass.",
+          "Once Kaelith falls, march south onto Windcarved Steppe and report to Windrunner Sela at Zephyr Cairn."
+        ]
+      },
+      "completionDialogueCard": {
+        "cardId": "quest_steel_watch_2_2_comp",
+        "speakerMayorId": "hilda_ironheart",
+        "speakerName": "Forge-Mayor Hilda Ironheart",
+        "speakerTitle": "Forge-Mayor",
+        "cityId": "steel_watch",
+        "lines": [
+          "That alpha finally cooled down, and Zephyr Cairn is flying Steel Watch colors on the plateau.",
+          "Take this Canopy Strider Cloak, Forge Cubes, and Mithril Ore—the steppe wind hits harder than cinder smoke."
+        ]
+      },
+      "reward": {
+        "xp": 6105,
+        "gold": 915,
+        "rewardItems": [
+          {
+            "definitionId": "v3_back_strider_lv30",
+            "quantity": 1
+          },
+          {
+            "definitionId": "forge_cube",
+            "quantity": 2
+          },
+          {
+            "definitionId": "affix_cube",
+            "quantity": 1
+          },
+          {
+            "definitionId": "ore_t3",
+            "quantity": 6
+          }
+        ],
+        "grantsLetterToSolstice": false
+      },
+      "wiki": {
+        "wikiDescription": "Quest 2.1 — Thornpyre's End: Lv 36-40 Act II progression quest in steel_watch.",
+        "lore": "Defeats Kaelith, Thornpyre Alpha and opens the plateau route into Windcarved Steppe.",
+        "acquisitionSource": "Offered by Forge-Mayor Hilda Ironheart in steel_watch (Lv 36+).",
+        "tags": [
+          "act_two_quest",
+          "steel_watch",
+          "lv_36_40",
+          "emberroot_thicket",
+          "windcarved_steppe",
+          "boss",
+          "steel_watch"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "quest",
+    "id": "quest_steel_watch_2_4",
+    "name": "Quest 2.2 — Crucible of Tempest Bluff",
+    "wiki": {
+      "wikiDescription": "Quest 2.2 — Crucible of Tempest Bluff: Lv 45-48 Act II progression quest in steel_watch.",
+      "lore": "Final Steel Watch field and rift proving trial before Lv 50 class specialization.",
+      "acquisitionSource": "Offered by Forge-Mayor Hilda Ironheart in steel_watch (Lv 45+).",
+      "tags": [
+        "act_two_quest",
+        "lv_45_48",
+        "steel_watch",
+        "title",
+        "windcarved_steppe"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "cliffhorn_behemoth",
+        "kind": "enemy",
+        "name": "Cliffhorn Behemoth"
+      },
+      {
+        "id": "squall_dancer",
+        "kind": "enemy",
+        "name": "Squall Dancer"
+      }
+    ],
+    "data": {
+      "questId": "quest_steel_watch_2_4",
+      "act": 2,
+      "stage": 4,
+      "cityId": "steel_watch",
+      "mayorId": "hilda_ironheart",
+      "title": "Quest 2.2 — Crucible of Tempest Bluff",
+      "minLevel": 45,
+      "maxRecommendedLevel": 48,
+      "objectives": [
+        {
+          "objectiveId": "obj_defeat_squall_dancer",
+          "type": "defeat_enemy",
+          "targetId": "squall_dancer",
+          "areaNumber": 3,
+          "requiredCount": 8,
+          "description": "Defeat 8 Squall Dancers",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "windcarved_steppe",
+            "campId": "camp_windcarved_4"
+          }
+        },
+        {
+          "objectiveId": "obj_defeat_cliffhorn_behemoth",
+          "type": "defeat_enemy",
+          "targetId": "cliffhorn_behemoth",
+          "areaNumber": 3,
+          "requiredCount": 6,
+          "description": "Defeat 6 Cliffhorn Behemoths",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "windcarved_steppe",
+            "campId": "camp_windcarved_5"
+          }
+        },
+        {
+          "objectiveId": "obj_clear_area_3",
+          "type": "clear_rift_area",
+          "targetId": "windcarved_steppe_delve",
+          "areaNumber": 3,
+          "requiredCount": 1,
+          "description": "Clear the Windcarved Steppe Rift",
+          "location": {
+            "kind": "delve",
+            "delveZoneId": "windcarved_steppe_delve"
+          }
+        }
+      ],
+      "introDialogueCard": {
+        "cardId": "quest_steel_watch_2_4_intro",
+        "speakerMayorId": "hilda_ironheart",
+        "speakerName": "Forge-Mayor Hilda Ironheart",
+        "speakerTitle": "Forge-Mayor",
+        "cityId": "steel_watch",
+        "lines": [
+          "You broke Zephyros once, veteran, yet storm-spirits and cliffhorn herds still muster along Tempest Bluff below our south gate.",
+          "Sweep the wind-shelf, break the bluff herds, and clear Windcarved Steppe Rift once more to prove your footing."
+        ]
+      },
+      "completionDialogueCard": {
+        "cardId": "quest_steel_watch_2_4_comp",
+        "speakerMayorId": "hilda_ironheart",
+        "speakerName": "Forge-Mayor Hilda Ironheart",
+        "speakerTitle": "Forge-Mayor",
+        "cityId": "steel_watch",
+        "lines": [
+          "Steel and wind alike bow when you step onto the bluff—claim the Steppe-Breaker title.",
+          "One step remains before Lv 50 advancement; return when you are ready to seek your calling."
+        ]
+      },
+      "reward": {
+        "xp": 18125,
+        "gold": 1577,
+        "rewardItems": [
+          {
+            "definitionId": "forge_cube",
+            "quantity": 2
+          },
+          {
+            "definitionId": "ore_t3",
+            "quantity": 12
+          }
+        ],
+        "grantsLetterToSolstice": false,
+        "titleReward": {
+          "titleId": "title_quest_steppe_breaker",
+          "displayTitle": "Steppe-Breaker"
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Quest 2.2 — Crucible of Tempest Bluff: Lv 45-48 Act II progression quest in steel_watch.",
+        "lore": "Final Steel Watch field and rift proving trial before Lv 50 class specialization.",
+        "acquisitionSource": "Offered by Forge-Mayor Hilda Ironheart in steel_watch (Lv 45+).",
+        "tags": [
+          "act_two_quest",
+          "steel_watch",
+          "lv_45_48",
+          "windcarved_steppe",
+          "steel_watch",
+          "title"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "quest",
+    "id": "quest_steel_watch_2_5",
+    "name": "Quest 2.3 — Seek Your Calling",
+    "wiki": {
+      "wikiDescription": "Quest 2.3 — Seek Your Calling: Lv 48-50 Act II progression quest in steel_watch.",
+      "lore": "Guides Lv 48-50 veterans to their canonical Class Specialization Trainer ahead of Lv 50 Specialization and the Sunhaven campaign.",
+      "acquisitionSource": "Offered by Forge-Mayor Hilda Ironheart in steel_watch (Lv 48+).",
+      "tags": [
+        "act_two_quest",
+        "handoff",
+        "lv_48_50",
+        "specialization",
+        "steel_watch",
+        "title"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "questId": "quest_steel_watch_2_5",
+      "act": 2,
+      "stage": 5,
+      "cityId": "steel_watch",
+      "mayorId": "hilda_ironheart",
+      "title": "Quest 2.3 — Seek Your Calling",
+      "minLevel": 48,
+      "maxRecommendedLevel": 50,
+      "objectives": [
+        {
+          "objectiveId": "obj_talk_home_spec_trainer",
+          "type": "talk_to_npc",
+          "targetId": "home_spec_trainer",
+          "areaNumber": 3,
+          "requiredCount": 1,
+          "description": "Seek your calling with your Class Specialization Trainer",
+          "location": {
+            "kind": "home_spec_trainer"
+          }
+        }
+      ],
+      "introDialogueCard": {
+        "cardId": "quest_steel_watch_2_5_intro",
+        "speakerMayorId": "hilda_ironheart",
+        "speakerName": "Forge-Mayor Hilda Ironheart",
+        "speakerTitle": "Forge-Mayor",
+        "cityId": "steel_watch",
+        "lines": [
+          "Every recruit outgrows general drills by Lv 50—it is time to choose which second-tier path bears your name.",
+          "Report to your home Class Preceptor: Marshal Corvin here in Steel Watch, Ranger Kael in Vesperwood, Magister Orpheus in Runewick, or Confessor Julian in Sunhaven."
+        ]
+      },
+      "completionDialogueCard": {
+        "cardId": "quest_steel_watch_2_5_comp",
+        "speakerMayorId": "hilda_ironheart",
+        "speakerName": "Forge-Mayor Hilda Ironheart",
+        "speakerTitle": "Forge-Mayor",
+        "cityId": "steel_watch",
+        "lines": [
+          "Your Preceptor stamped your advancement writ—at Lv 50, open the Specialization Trainer at home to swear your oath and claim your free skill reset.",
+          "Take this Equilibrium Collar and Oathsworn crest, then carry our banner north to High Steward Cassian Dawn in Sunhaven at Lv 51!"
+        ]
+      },
+      "reward": {
+        "xp": 26049,
+        "gold": 1890,
+        "rewardItems": [
+          {
+            "definitionId": "v3_neck_cdr_lv50",
+            "quantity": 1
+          },
+          {
+            "definitionId": "forge_cube",
+            "quantity": 2
+          },
+          {
+            "definitionId": "affix_cube",
+            "quantity": 1
+          }
+        ],
+        "grantsLetterToSolstice": true,
+        "titleReward": {
+          "titleId": "title_quest_oathsworn",
+          "displayTitle": "Oathsworn"
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Quest 2.3 — Seek Your Calling: Lv 48-50 Act II progression quest in steel_watch.",
+        "lore": "Guides Lv 48-50 veterans to their canonical Class Specialization Trainer ahead of Lv 50 Specialization and the Sunhaven campaign.",
+        "acquisitionSource": "Offered by Forge-Mayor Hilda Ironheart in steel_watch (Lv 48+).",
+        "tags": [
+          "act_two_quest",
+          "steel_watch",
+          "lv_48_50",
+          "specialization",
+          "handoff",
+          "steel_watch",
+          "title"
         ]
       }
     }
@@ -1445,8 +2064,8 @@
         ]
       },
       "reward": {
-        "xp": 9500,
-        "gold": 1800,
+        "xp": 37410,
+        "gold": 2265,
         "rewardItems": [],
         "grantsLetterToSolstice": false
       },
@@ -1540,8 +2159,8 @@
         ]
       },
       "reward": {
-        "xp": 16000,
-        "gold": 3000,
+        "xp": 87197,
+        "gold": 3458,
         "rewardItems": [
           {
             "definitionId": "forge_cube",
@@ -1629,8 +2248,8 @@
         ]
       },
       "reward": {
-        "xp": 25000,
-        "gold": 5000,
+        "xp": 179994,
+        "gold": 4968,
         "rewardItems": [
           {
             "definitionId": "v3_neck_hp_lv50",
@@ -1653,85 +2272,121 @@
   },
   {
     "kind": "quest",
-    "id": "quest_sunken_causeway_1",
-    "name": "Sluicegate Survey",
+    "id": "quest_sunhaven_2_1",
+    "name": "Quest 2.1 — Embers on the Rime",
     "wiki": {
-      "wikiDescription": "Sluicegate Survey: Lv 6-10 Solstice shared-zone quest.",
-      "lore": "Investigate the breached aqueducts of Sunken Causeway.",
-      "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 6+).",
+      "wikiDescription": "Quest 2.1 — Embers on the Rime: Lv 71-80 Act II progression quest in sunhaven.",
+      "lore": "Bridges Sunhaven's Solar Construct arc to the Frostveil Tundra expedition.",
+      "acquisitionSource": "Offered by High Steward Cassian Dawn in sunhaven (Lv 71+).",
       "tags": [
-        "lv_6_10",
-        "solstice_quest",
-        "sunken_causeway"
+        "act_two_quest",
+        "bridge",
+        "frostveil_tundra",
+        "lv_71_80",
+        "sunhaven"
       ]
     },
-    "resolvedLinks": [],
+    "resolvedLinks": [
+      {
+        "id": "boreal_wendigo",
+        "kind": "enemy",
+        "name": "Boreal Wendigo"
+      }
+    ],
     "data": {
-      "questId": "quest_sunken_causeway_1",
-      "act": 1,
-      "stage": 1,
-      "cityId": "solstice",
-      "mayorId": "aurelius_vance",
-      "zoneId": "sunken_causeway",
-      "title": "Sluicegate Survey",
-      "minLevel": 6,
-      "maxRecommendedLevel": 10,
+      "questId": "quest_sunhaven_2_1",
+      "act": 2,
+      "stage": 4,
+      "cityId": "sunhaven",
+      "mayorId": "cassian_dawn",
+      "title": "Quest 2.1 — Embers on the Rime",
+      "minLevel": 71,
+      "maxRecommendedLevel": 80,
       "objectives": [
         {
-          "objectiveId": "obj_collect_sluice_shards",
-          "type": "collect_rift_drop",
-          "targetId": "sluice_shard",
+          "objectiveId": "obj_visit_frostveil_tundra",
+          "type": "visit_location",
+          "targetId": "frostveil_tundra",
           "areaNumber": 1,
-          "requiredCount": 5,
-          "description": "Collect 5 Sluice Shards from Mire Newts and Drowned Cantors",
+          "requiredCount": 1,
+          "description": "Reach the Frostveil Tundra expedition waypoint",
           "location": {
             "kind": "field_zone",
-            "fieldZoneId": "ironwood_outskirts",
-            "campId": "camp_ironwood_4"
-          },
-          "sourceEnemyIds": [
-            "mire_newt",
-            "drowned_cantor"
-          ],
-          "dropChance": 0.5
+            "fieldZoneId": "frostveil_tundra",
+            "poiId": "wp_frostveil_tundra"
+          }
+        },
+        {
+          "objectiveId": "obj_talk_npc_fld_frostveil_scout",
+          "type": "talk_to_npc",
+          "targetId": "npc_fld_frostveil_scout",
+          "areaNumber": 1,
+          "requiredCount": 1,
+          "description": "Report to Frostwarden Astrid",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "frostveil_tundra",
+            "npcId": "npc_fld_frostveil_scout"
+          }
+        },
+        {
+          "objectiveId": "obj_defeat_boreal_wendigo",
+          "type": "defeat_enemy",
+          "targetId": "boreal_wendigo",
+          "areaNumber": 2,
+          "requiredCount": 10,
+          "description": "Defeat 10 Boreal Wendigos",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "frostveil_tundra",
+            "campId": "camp_frostveil_4"
+          }
         }
       ],
       "introDialogueCard": {
-        "cardId": "quest_sunken_causeway_1_intro",
-        "speakerMayorId": "aurelius_vance",
-        "speakerName": "Lord Chancellor Aurelius Vance",
-        "speakerTitle": "Lord Chancellor",
-        "cityId": "solstice",
+        "cardId": "quest_sunhaven_2_1_intro",
+        "speakerMayorId": "cassian_dawn",
+        "speakerName": "High Steward Cassian Dawn",
+        "speakerTitle": "High Steward",
+        "cityId": "sunhaven",
         "lines": [
-          "Floodwater from the southern sluiceways is seeping into the Grand Bazaar.",
-          "Bring back Sluice Shards so our artificers can trace the breach."
+          "The Solar Construct is down, yet the northern thaw-line keeps creeping back toward our oasis.",
+          "Carry a hearth-brand to Frostwarden Astrid and drive the wendigo packs off the ice."
         ]
       },
       "completionDialogueCard": {
-        "cardId": "quest_sunken_causeway_1_comp",
-        "speakerMayorId": "aurelius_vance",
-        "speakerName": "Lord Chancellor Aurelius Vance",
-        "speakerTitle": "Lord Chancellor",
-        "cityId": "solstice",
+        "cardId": "quest_sunhaven_2_1_comp",
+        "speakerMayorId": "cassian_dawn",
+        "speakerName": "High Steward Cassian Dawn",
+        "speakerTitle": "High Steward",
+        "cityId": "sunhaven",
         "lines": [
-          "These shards pulse with Water and Earth harmonics—something is holding the gate shut.",
-          "Prepare to confront the Causeway Warden."
+          "The tundra beacons burn steady again. Sunhaven is warm tonight because of you.",
+          "Dean Voss reports the apex rifts are stirring past Lv 100. Visit her when you are ready."
         ]
       },
       "reward": {
-        "xp": 850,
-        "gold": 260,
-        "rewardItems": [],
+        "xp": 419328,
+        "gold": 7583,
+        "rewardItems": [
+          {
+            "definitionId": "lesser_forge_cube",
+            "quantity": 2
+          }
+        ],
         "grantsLetterToSolstice": false
       },
       "wiki": {
-        "wikiDescription": "Sluicegate Survey: Lv 6-10 Solstice shared-zone quest.",
-        "lore": "Investigate the breached aqueducts of Sunken Causeway.",
-        "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 6+).",
+        "wikiDescription": "Quest 2.1 — Embers on the Rime: Lv 71-80 Act II progression quest in sunhaven.",
+        "lore": "Bridges Sunhaven's Solar Construct arc to the Frostveil Tundra expedition.",
+        "acquisitionSource": "Offered by High Steward Cassian Dawn in sunhaven (Lv 71+).",
         "tags": [
-          "solstice_quest",
-          "sunken_causeway",
-          "lv_6_10"
+          "act_two_quest",
+          "sunhaven",
+          "lv_71_80",
+          "frostveil_tundra",
+          "sunhaven",
+          "bridge"
         ]
       }
     }
@@ -1741,9 +2396,9 @@
     "id": "quest_sunken_causeway_2",
     "name": "Breach of the Floodworks",
     "wiki": {
-      "wikiDescription": "Breach of the Floodworks: Lv 8-10 Solstice shared-zone quest.",
+      "wikiDescription": "Breach of the Floodworks: Lv 9-12 Solstice shared-zone quest.",
       "lore": "Slay Thalossos, the Mire-Bell to open the descent toward Emberroot Hollows.",
-      "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 8+).",
+      "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 9+).",
       "tags": [
         "boss",
         "lv_6_10",
@@ -1766,8 +2421,8 @@
       "mayorId": "aurelius_vance",
       "zoneId": "sunken_causeway",
       "title": "Breach of the Floodworks",
-      "minLevel": 8,
-      "maxRecommendedLevel": 10,
+      "minLevel": 9,
+      "maxRecommendedLevel": 12,
       "objectives": [
         {
           "objectiveId": "obj_boss_thalossos_mire_bell",
@@ -1805,20 +2460,20 @@
         ]
       },
       "reward": {
-        "xp": 1400,
-        "gold": 400,
+        "xp": 326,
+        "gold": 211,
         "rewardItems": [
           {
-            "definitionId": "forge_cube",
+            "definitionId": "lesser_forge_cube",
             "quantity": 2
           }
         ],
         "grantsLetterToSolstice": false
       },
       "wiki": {
-        "wikiDescription": "Breach of the Floodworks: Lv 8-10 Solstice shared-zone quest.",
+        "wikiDescription": "Breach of the Floodworks: Lv 9-12 Solstice shared-zone quest.",
         "lore": "Slay Thalossos, the Mire-Bell to open the descent toward Emberroot Hollows.",
-        "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 8+).",
+        "acquisitionSource": "Offered by Lord Chancellor Aurelius Vance in Solstice (Lv 9+).",
         "tags": [
           "solstice_quest",
           "sunken_causeway",
@@ -1833,8 +2488,8 @@
     "id": "quest_vesperwood_1_1",
     "name": "Quest 1.1 — Rustle in the Canopy",
     "wiki": {
-      "wikiDescription": "Quest 1.1 — Rustle in the Canopy: Lv 11-16 storyline quest in vesperwood.",
-      "lore": "Scout Whispering Boughs and pacify encroaching Zephyr Sprites.",
+      "wikiDescription": "Quest 1.1 — Rustle in the Canopy: Lv 11-15 storyline quest in vesperwood.",
+      "lore": "Scout Crossroads Basin and pacify encroaching Charwood Idols.",
       "acquisitionSource": "Offered by Warden-Mayor Sylvan Reed in vesperwood.",
       "tags": [
         "act_one_quest",
@@ -1844,9 +2499,9 @@
     },
     "resolvedLinks": [
       {
-        "id": "dew_mote",
+        "id": "charwood_idol",
         "kind": "enemy",
-        "name": "Dew Mote"
+        "name": "Charwood Idol"
       }
     ],
     "data": {
@@ -1857,19 +2512,19 @@
       "mayorId": "sylvan_reed",
       "title": "Quest 1.1 — Rustle in the Canopy",
       "minLevel": 11,
-      "maxRecommendedLevel": 16,
+      "maxRecommendedLevel": 15,
       "objectives": [
         {
-          "objectiveId": "obj_defeat_dew_mote",
+          "objectiveId": "obj_defeat_charwood_idol",
           "type": "defeat_enemy",
-          "targetId": "dew_mote",
+          "targetId": "charwood_idol",
           "areaNumber": 1,
           "requiredCount": 10,
-          "description": "Defeat 10 Dew Motes",
+          "description": "Defeat 10 Charwood Idols",
           "location": {
             "kind": "field_zone",
-            "fieldZoneId": "whispering_boughs",
-            "campId": "camp_whispering_1"
+            "fieldZoneId": "crossroads_basin",
+            "campId": "camp_crossroads_1"
           }
         },
         {
@@ -1893,7 +2548,7 @@
         "cityId": "vesperwood",
         "lines": [
           "Don't jump—I've been standing behind you for three minutes.",
-          "The Whispering Boughs trails are stirring, and Steel Watch offered to fix our canopy with a hammer. Scout it first."
+          "The Crossroads Basin trails are stirring, and Steel Watch offered to fix our road with a hammer. Scout it first."
         ]
       },
       "completionDialogueCard": {
@@ -1903,19 +2558,19 @@
         "speakerTitle": "Warden-Mayor",
         "cityId": "vesperwood",
         "lines": [
-          "The boughs are settled for now, but the wind carries strange omens toward Crossroads Basin.",
-          "Clean your blades and prepare for the marsh road ahead."
+          "The milestone road is settled for now, but the wind carries strange omens toward the marsh.",
+          "Clean your blades and prepare for the road ahead."
         ]
       },
       "reward": {
-        "xp": 1400,
-        "gold": 350,
+        "xp": 404,
+        "gold": 235,
         "rewardItems": [],
         "grantsLetterToSolstice": false
       },
       "wiki": {
-        "wikiDescription": "Quest 1.1 — Rustle in the Canopy: Lv 11-16 storyline quest in vesperwood.",
-        "lore": "Scout Whispering Boughs and pacify encroaching Zephyr Sprites.",
+        "wikiDescription": "Quest 1.1 — Rustle in the Canopy: Lv 11-15 storyline quest in vesperwood.",
+        "lore": "Scout Crossroads Basin and pacify encroaching Charwood Idols.",
         "acquisitionSource": "Offered by Warden-Mayor Sylvan Reed in vesperwood.",
         "tags": [
           "act_one_quest",
@@ -1930,7 +2585,7 @@
     "id": "quest_vesperwood_1_2",
     "name": "Quest 1.2 — Briar & Marsh",
     "wiki": {
-      "wikiDescription": "Quest 1.2 — Briar & Marsh: Lv 17-23 storyline quest in vesperwood.",
+      "wikiDescription": "Quest 1.2 — Briar & Marsh: Lv 16-21 storyline quest in vesperwood.",
       "lore": "Traverse Crossroads Basin trails and collect high-canopy Gale Plumes.",
       "acquisitionSource": "Offered by Warden-Mayor Sylvan Reed in vesperwood.",
       "tags": [
@@ -1947,8 +2602,8 @@
       "cityId": "vesperwood",
       "mayorId": "sylvan_reed",
       "title": "Quest 1.2 — Briar & Marsh",
-      "minLevel": 17,
-      "maxRecommendedLevel": 23,
+      "minLevel": 16,
+      "maxRecommendedLevel": 21,
       "objectives": [
         {
           "objectiveId": "obj_collect_gale_plume",
@@ -1959,11 +2614,11 @@
           "description": "Collect 6 Gale Plumes",
           "location": {
             "kind": "field_zone",
-            "fieldZoneId": "whispering_boughs",
-            "campId": "camp_whispering_3"
+            "fieldZoneId": "crossroads_basin",
+            "campId": "camp_crossroads_4"
           },
           "sourceEnemyIds": [
-            "galedart_hawk"
+            "aether_gyro"
           ],
           "dropChance": 0.5
         },
@@ -2003,18 +2658,18 @@
         ]
       },
       "reward": {
-        "xp": 2800,
-        "gold": 650,
+        "xp": 643,
+        "gold": 297,
         "rewardItems": [
           {
-            "definitionId": "forge_cube",
+            "definitionId": "lesser_forge_cube",
             "quantity": 2
           }
         ],
         "grantsLetterToSolstice": false
       },
       "wiki": {
-        "wikiDescription": "Quest 1.2 — Briar & Marsh: Lv 17-23 storyline quest in vesperwood.",
+        "wikiDescription": "Quest 1.2 — Briar & Marsh: Lv 16-21 storyline quest in vesperwood.",
         "lore": "Traverse Crossroads Basin trails and collect high-canopy Gale Plumes.",
         "acquisitionSource": "Offered by Warden-Mayor Sylvan Reed in vesperwood.",
         "tags": [
@@ -2030,7 +2685,7 @@
     "id": "quest_vesperwood_1_3",
     "name": "Quest 1.3 — Sovereign of the Fen",
     "wiki": {
-      "wikiDescription": "Quest 1.3 — Sovereign of the Fen: Lv 24-30 storyline quest in vesperwood.",
+      "wikiDescription": "Quest 1.3 — Sovereign of the Fen: Lv 25-30 storyline quest in vesperwood.",
       "lore": "Defeat Morvath in the Sunken Marshlands Rift to secure the Lv 11-30 Vesperwood frontier.",
       "acquisitionSource": "Offered by Warden-Mayor Sylvan Reed in vesperwood.",
       "tags": [
@@ -2053,7 +2708,7 @@
       "cityId": "vesperwood",
       "mayorId": "sylvan_reed",
       "title": "Quest 1.3 — Sovereign of the Fen",
-      "minLevel": 24,
+      "minLevel": 25,
       "maxRecommendedLevel": 30,
       "objectives": [
         {
@@ -2092,8 +2747,8 @@
         ]
       },
       "reward": {
-        "xp": 4800,
-        "gold": 1200,
+        "xp": 1615,
+        "gold": 471,
         "rewardItems": [
           {
             "definitionId": "v3_ring_dex_lv30",
@@ -2103,13 +2758,242 @@
         "grantsLetterToSolstice": true
       },
       "wiki": {
-        "wikiDescription": "Quest 1.3 — Sovereign of the Fen: Lv 24-30 storyline quest in vesperwood.",
+        "wikiDescription": "Quest 1.3 — Sovereign of the Fen: Lv 25-30 storyline quest in vesperwood.",
         "lore": "Defeat Morvath in the Sunken Marshlands Rift to secure the Lv 11-30 Vesperwood frontier.",
         "acquisitionSource": "Offered by Warden-Mayor Sylvan Reed in vesperwood.",
         "tags": [
           "act_one_quest",
           "vesperwood",
           "stage_3"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "quest",
+    "id": "quest_vesperwood_2_1",
+    "name": "Quest 2.1 — Lanterns in the Mire",
+    "wiki": {
+      "wikiDescription": "Quest 2.1 — Lanterns in the Mire: Lv 22-26 Act II progression quest in vesperwood.",
+      "lore": "Vesperwood rangers clear false fen-lights and silt constructs along the Sunken Marshlands causeway.",
+      "acquisitionSource": "Offered by Warden-Mayor Sylvan Reed in vesperwood (Lv 22+).",
+      "tags": [
+        "act_two_quest",
+        "lv_22_25",
+        "sunken_marshlands",
+        "vesperwood"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "bog_dredger",
+        "kind": "enemy",
+        "name": "Bog Dredger"
+      }
+    ],
+    "data": {
+      "questId": "quest_vesperwood_2_1",
+      "act": 2,
+      "stage": 4,
+      "cityId": "vesperwood",
+      "mayorId": "sylvan_reed",
+      "title": "Quest 2.1 — Lanterns in the Mire",
+      "minLevel": 22,
+      "maxRecommendedLevel": 26,
+      "objectives": [
+        {
+          "objectiveId": "obj_collect_fen_lantern_core",
+          "type": "collect_rift_drop",
+          "targetId": "fen_lantern_core",
+          "areaNumber": 2,
+          "requiredCount": 5,
+          "description": "Collect 5 Fen-Lantern Cores",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "sunken_marshlands",
+            "campId": "camp_sunken_2"
+          },
+          "sourceEnemyIds": [
+            "fen_lantern"
+          ],
+          "dropChance": 0.6
+        },
+        {
+          "objectiveId": "obj_defeat_bog_dredger",
+          "type": "defeat_enemy",
+          "targetId": "bog_dredger",
+          "areaNumber": 2,
+          "requiredCount": 8,
+          "description": "Defeat 8 Bog Dredgers",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "sunken_marshlands",
+            "campId": "camp_sunken_3"
+          }
+        }
+      ],
+      "introDialogueCard": {
+        "cardId": "quest_vesperwood_2_1_intro",
+        "speakerMayorId": "sylvan_reed",
+        "speakerName": "Warden-Mayor Sylvan Reed",
+        "speakerTitle": "Warden-Mayor",
+        "cityId": "vesperwood",
+        "lines": [
+          "False marsh-lights around the Sunken Belltower have been luring supply mules straight into bog-dredger ambushes.",
+          "Snatch five Fen-Lantern Cores and clear the dredgers off the causeway before Morvath floods the whole eastern basin."
+        ]
+      },
+      "completionDialogueCard": {
+        "cardId": "quest_vesperwood_2_1_comp",
+        "speakerMayorId": "sylvan_reed",
+        "speakerName": "Warden-Mayor Sylvan Reed",
+        "speakerTitle": "Warden-Mayor",
+        "cityId": "vesperwood",
+        "lines": [
+          "Those lantern cores smell like wet lightning, and the causeway slabs are walkable again.",
+          "Wear this Strider Cloak for the mire—Morvath will not wait much longer."
+        ]
+      },
+      "reward": {
+        "xp": 1133,
+        "gold": 394,
+        "rewardItems": [
+          {
+            "definitionId": "v3_back_strider_lv15",
+            "quantity": 1
+          },
+          {
+            "definitionId": "ore_t2",
+            "quantity": 6
+          }
+        ],
+        "grantsLetterToSolstice": false
+      },
+      "wiki": {
+        "wikiDescription": "Quest 2.1 — Lanterns in the Mire: Lv 22-26 Act II progression quest in vesperwood.",
+        "lore": "Vesperwood rangers clear false fen-lights and silt constructs along the Sunken Marshlands causeway.",
+        "acquisitionSource": "Offered by Warden-Mayor Sylvan Reed in vesperwood (Lv 22+).",
+        "tags": [
+          "act_two_quest",
+          "vesperwood",
+          "lv_22_25",
+          "sunken_marshlands",
+          "vesperwood"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "quest",
+    "id": "quest_vesperwood_2_2",
+    "name": "Quest 2.2 — Tidegate Reclamation",
+    "wiki": {
+      "wikiDescription": "Quest 2.2 — Tidegate Reclamation: Lv 28-32 Act II progression quest in vesperwood.",
+      "lore": "Secures the eastern Tidegate pass into Emberroot Thicket and grants the Fen-Warden title.",
+      "acquisitionSource": "Offered by Warden-Mayor Sylvan Reed in vesperwood (Lv 28+).",
+      "tags": [
+        "act_two_quest",
+        "lv_27_30",
+        "sunken_marshlands",
+        "title",
+        "vesperwood"
+      ]
+    },
+    "resolvedLinks": [
+      {
+        "id": "rotbloom_shambler",
+        "kind": "enemy",
+        "name": "Rotbloom Shambler"
+      }
+    ],
+    "data": {
+      "questId": "quest_vesperwood_2_2",
+      "act": 2,
+      "stage": 5,
+      "cityId": "vesperwood",
+      "mayorId": "sylvan_reed",
+      "title": "Quest 2.2 — Tidegate Reclamation",
+      "minLevel": 28,
+      "maxRecommendedLevel": 32,
+      "objectives": [
+        {
+          "objectiveId": "obj_defeat_rotbloom_shambler",
+          "type": "defeat_enemy",
+          "targetId": "rotbloom_shambler",
+          "areaNumber": 3,
+          "requiredCount": 10,
+          "description": "Defeat 10 Rotbloom Shamblers",
+          "location": {
+            "kind": "field_zone",
+            "fieldZoneId": "sunken_marshlands",
+            "campId": "camp_sunken_5"
+          }
+        },
+        {
+          "objectiveId": "obj_clear_area_3",
+          "type": "clear_rift_area",
+          "targetId": "sunken_marshlands_delve",
+          "areaNumber": 3,
+          "requiredCount": 1,
+          "description": "Clear the Sunken Marshlands Rift",
+          "location": {
+            "kind": "delve",
+            "delveZoneId": "sunken_marshlands_delve"
+          }
+        }
+      ],
+      "introDialogueCard": {
+        "cardId": "quest_vesperwood_2_2_intro",
+        "speakerMayorId": "sylvan_reed",
+        "speakerName": "Warden-Mayor Sylvan Reed",
+        "speakerTitle": "Warden-Mayor",
+        "cityId": "vesperwood",
+        "lines": [
+          "Even with Morvath toppled, spore-hulks have clogged the eastern Tidegate Ruins leading toward Emberroot Thicket.",
+          "Sweep the Tidegate, run Sunken Marshlands Rift once more, and give Steel Watch no excuse to complain about damp boots."
+        ]
+      },
+      "completionDialogueCard": {
+        "cardId": "quest_vesperwood_2_2_comp",
+        "speakerMayorId": "sylvan_reed",
+        "speakerName": "Warden-Mayor Sylvan Reed",
+        "speakerTitle": "Warden-Mayor",
+        "cityId": "vesperwood",
+        "lines": [
+          "The eastern pass is open dry to Emberroot Thicket. Wear the Fen-Warden mark with quiet pride.",
+          "Forge-Mayor Hilda Ironheart in Steel Watch is rallying veterans at Lv 31 for the cinder-woods ahead."
+        ]
+      },
+      "reward": {
+        "xp": 2321,
+        "gold": 564,
+        "rewardItems": [
+          {
+            "definitionId": "lesser_forge_cube",
+            "quantity": 2
+          },
+          {
+            "definitionId": "ore_t2",
+            "quantity": 8
+          }
+        ],
+        "grantsLetterToSolstice": false,
+        "titleReward": {
+          "titleId": "title_quest_fen_warden",
+          "displayTitle": "Fen-Warden"
+        }
+      },
+      "wiki": {
+        "wikiDescription": "Quest 2.2 — Tidegate Reclamation: Lv 28-32 Act II progression quest in vesperwood.",
+        "lore": "Secures the eastern Tidegate pass into Emberroot Thicket and grants the Fen-Warden title.",
+        "acquisitionSource": "Offered by Warden-Mayor Sylvan Reed in vesperwood (Lv 28+).",
+        "tags": [
+          "act_two_quest",
+          "vesperwood",
+          "lv_27_30",
+          "sunken_marshlands",
+          "vesperwood",
+          "title"
         ]
       }
     }

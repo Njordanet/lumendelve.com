@@ -1,6 +1,47 @@
 [
   {
     "kind": "achievement",
+    "id": "ach_apex_challenger",
+    "name": "Apex Challenger",
+    "wiki": {
+      "wikiDescription": "Clear any Rift Delve solo or in a group with the Apex Dare challenge active.",
+      "lore": "Only delvers who welcome a boss at full fury earn the gilded mark beside their name.",
+      "acquisitionSource": "Toggle Apex Dare at the Lumen Gate and defeat the delve realm boss.",
+      "tags": [
+        "achievement",
+        "apex_dare",
+        "boss",
+        "combat"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "achievementId": "ach_apex_challenger",
+      "name": "Apex Challenger",
+      "category": "combat",
+      "targetCount": 1,
+      "points": 25,
+      "titleReward": {
+        "titleId": "title_apex_challenger",
+        "displayTitle": "Apex Challenger",
+        "grantsCombatStats": false
+      },
+      "wiki": {
+        "wikiDescription": "Clear any Rift Delve solo or in a group with the Apex Dare challenge active.",
+        "lore": "Only delvers who welcome a boss at full fury earn the gilded mark beside their name.",
+        "acquisitionSource": "Toggle Apex Dare at the Lumen Gate and defeat the delve realm boss.",
+        "tags": [
+          "achievement",
+          "combat",
+          "combat",
+          "apex_dare",
+          "boss"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "achievement",
     "id": "ach_bestiary_master_20",
     "name": "Lorekeeper of Beasts",
     "wiki": {
@@ -111,7 +152,7 @@
     "id": "ach_bounty_10",
     "name": "Contract Regular",
     "wiki": {
-      "wikiDescription": "Complete 10 daily or weekly bounties.",
+      "wikiDescription": "Complete 10 daily bounties.",
       "lore": "Guild quartermasters keep your requisitions at the top of the stack.",
       "acquisitionSource": "Bounties: claim 10 bounties.",
       "tags": [
@@ -128,7 +169,7 @@
       "targetCount": 10,
       "points": 15,
       "wiki": {
-        "wikiDescription": "Complete 10 daily or weekly bounties.",
+        "wikiDescription": "Complete 10 daily bounties.",
         "lore": "Guild quartermasters keep your requisitions at the top of the stack.",
         "acquisitionSource": "Bounties: claim 10 bounties.",
         "tags": [
@@ -1016,7 +1057,7 @@
     "id": "ach_reroll_1",
     "name": "Second Edge",
     "wiki": {
-      "wikiDescription": "Reroll a gear affix using Rune Dust.",
+      "wikiDescription": "Reroll a gear affix using Lumen Dust.",
       "lore": "Careful etching swaps an unwanted trait for sharper fortune.",
       "acquisitionSource": "Forge: reroll 1 affix.",
       "tags": [
@@ -1033,7 +1074,7 @@
       "targetCount": 1,
       "points": 10,
       "wiki": {
-        "wikiDescription": "Reroll a gear affix using Rune Dust.",
+        "wikiDescription": "Reroll a gear affix using Lumen Dust.",
         "lore": "Careful etching swaps an unwanted trait for sharper fortune.",
         "acquisitionSource": "Forge: reroll 1 affix.",
         "tags": [
@@ -1128,7 +1169,7 @@
     "id": "ach_salvage_10",
     "name": "Dust Collector",
     "wiki": {
-      "wikiDescription": "Salvage 10 items into Upgrade Dust and materials.",
+      "wikiDescription": "Salvage 10 items into Lumen Dust and materials.",
       "lore": "Old blades feed tomorrow’s masterworks.",
       "acquisitionSource": "Forge: salvage 10 items.",
       "tags": [
@@ -1145,7 +1186,7 @@
       "targetCount": 10,
       "points": 10,
       "wiki": {
-        "wikiDescription": "Salvage 10 items into Upgrade Dust and materials.",
+        "wikiDescription": "Salvage 10 items into Lumen Dust and materials.",
         "lore": "Old blades feed tomorrow’s masterworks.",
         "acquisitionSource": "Forge: salvage 10 items.",
         "tags": [
@@ -1343,7 +1384,7 @@
     "name": "Tier 3 Tactician",
     "wiki": {
       "wikiDescription": "Clear any Rift at Tier 3 or higher.",
-      "lore": "Tier 3 introduces relentless enemy glyph rotations.",
+      "lore": "Tier 3 introduces relentless enemy skill rotations.",
       "acquisitionSource": "Delve: clear Rift Tier 3+.",
       "tags": [
         "achievement",
@@ -1360,7 +1401,7 @@
       "points": 20,
       "wiki": {
         "wikiDescription": "Clear any Rift at Tier 3 or higher.",
-        "lore": "Tier 3 introduces relentless enemy glyph rotations.",
+        "lore": "Tier 3 introduces relentless enemy skill rotations.",
         "acquisitionSource": "Delve: clear Rift Tier 3+.",
         "tags": [
           "achievement",
@@ -1598,6 +1639,124 @@
           "exploration",
           "exploration",
           "vault"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "achievement",
+    "id": "ach_wardrobe_100",
+    "name": "Well Dressed",
+    "wiki": {
+      "wikiDescription": "Unlock 100 looks in your Wardrobe.",
+      "lore": "Tailors in every city know your measurements by heart.",
+      "acquisitionSource": "Wardrobe: Transmute items at the Forge to unlock 100 looks.",
+      "tags": [
+        "achievement",
+        "collection",
+        "transmute",
+        "wardrobe"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "achievementId": "ach_wardrobe_100",
+      "name": "Well Dressed",
+      "category": "collection",
+      "targetCount": 100,
+      "points": 25,
+      "titleReward": {
+        "titleId": "title_well_dressed",
+        "displayTitle": "the Well Dressed",
+        "grantsCombatStats": false
+      },
+      "wiki": {
+        "wikiDescription": "Unlock 100 looks in your Wardrobe.",
+        "lore": "Tailors in every city know your measurements by heart.",
+        "acquisitionSource": "Wardrobe: Transmute items at the Forge to unlock 100 looks.",
+        "tags": [
+          "achievement",
+          "collection",
+          "collection",
+          "wardrobe",
+          "transmute"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "achievement",
+    "id": "ach_wardrobe_25",
+    "name": "First Fittings",
+    "wiki": {
+      "wikiDescription": "Unlock 25 looks in your Wardrobe.",
+      "lore": "The Forge keeps a pattern of every piece you give back to the fire.",
+      "acquisitionSource": "Wardrobe: Transmute items at the Forge to unlock 25 looks.",
+      "tags": [
+        "achievement",
+        "collection",
+        "transmute",
+        "wardrobe"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "achievementId": "ach_wardrobe_25",
+      "name": "First Fittings",
+      "category": "collection",
+      "targetCount": 25,
+      "points": 10,
+      "wiki": {
+        "wikiDescription": "Unlock 25 looks in your Wardrobe.",
+        "lore": "The Forge keeps a pattern of every piece you give back to the fire.",
+        "acquisitionSource": "Wardrobe: Transmute items at the Forge to unlock 25 looks.",
+        "tags": [
+          "achievement",
+          "collection",
+          "collection",
+          "wardrobe",
+          "transmute"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "achievement",
+    "id": "ach_wardrobe_250",
+    "name": "Keeper of a Thousand Cloaks",
+    "wiki": {
+      "wikiDescription": "Unlock 250 looks in your Wardrobe.",
+      "lore": "Few adventurers have sacrificed so much steel for so much style.",
+      "acquisitionSource": "Wardrobe: Transmute items at the Forge to unlock 250 looks.",
+      "tags": [
+        "achievement",
+        "collection",
+        "transmute",
+        "wardrobe"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "achievementId": "ach_wardrobe_250",
+      "name": "Keeper of a Thousand Cloaks",
+      "category": "collection",
+      "targetCount": 250,
+      "points": 40,
+      "titleReward": {
+        "titleId": "title_wardrobe_master",
+        "displayTitle": "Wardrobe Master",
+        "grantsCombatStats": false
+      },
+      "wiki": {
+        "wikiDescription": "Unlock 250 looks in your Wardrobe.",
+        "lore": "Few adventurers have sacrificed so much steel for so much style.",
+        "acquisitionSource": "Wardrobe: Transmute items at the Forge to unlock 250 looks.",
+        "tags": [
+          "achievement",
+          "collection",
+          "collection",
+          "wardrobe",
+          "transmute"
         ]
       }
     }

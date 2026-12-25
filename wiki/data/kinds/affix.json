@@ -108,96 +108,6 @@
   },
   {
     "kind": "affix",
-    "id": "affix_bonus_casts",
-    "name": "of Deep Reservoir",
-    "wiki": {
-      "wikiDescription": "Grants +1 to +2 bonus Spell Casts on Gloves.",
-      "lore": "Woven conduits store extra charges in the palms.",
-      "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
-      "tags": [
-        "affix",
-        "bonusCasts",
-        "lv_1_20",
-        "lv_21_100",
-        "stat_role"
-      ]
-    },
-    "resolvedLinks": [],
-    "data": {
-      "affixId": "affix_bonus_casts",
-      "name": "of Deep Reservoir",
-      "statKey": "bonusCasts",
-      "allowedSlots": [
-        "gloves"
-      ],
-      "weight": 30,
-      "tiers": [
-        {
-          "tier": 3,
-          "minItemLevel": 9,
-          "maxItemLevel": 12,
-          "minRoll": 1,
-          "maxRoll": 1
-        },
-        {
-          "tier": 4,
-          "minItemLevel": 13,
-          "maxItemLevel": 16,
-          "minRoll": 1,
-          "maxRoll": 1
-        },
-        {
-          "tier": 5,
-          "minItemLevel": 17,
-          "maxItemLevel": 20,
-          "minRoll": 1,
-          "maxRoll": 2
-        },
-        {
-          "tier": 5,
-          "minItemLevel": 21,
-          "maxItemLevel": 40,
-          "minRoll": 1,
-          "maxRoll": 2
-        },
-        {
-          "tier": 5,
-          "minItemLevel": 41,
-          "maxItemLevel": 60,
-          "minRoll": 2,
-          "maxRoll": 2
-        },
-        {
-          "tier": 5,
-          "minItemLevel": 61,
-          "maxItemLevel": 80,
-          "minRoll": 2,
-          "maxRoll": 3
-        },
-        {
-          "tier": 5,
-          "minItemLevel": 81,
-          "maxItemLevel": 100,
-          "minRoll": 2,
-          "maxRoll": 3
-        }
-      ],
-      "wiki": {
-        "wikiDescription": "Grants +1 to +2 bonus Spell Casts on Gloves.",
-        "lore": "Woven conduits store extra charges in the palms.",
-        "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
-        "tags": [
-          "affix",
-          "bonusCasts",
-          "stat_role",
-          "lv_1_20",
-          "lv_21_100"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "affix",
     "id": "affix_cast_speed",
     "name": "of Flow",
     "wiki": {
@@ -297,6 +207,96 @@
         "tags": [
           "affix",
           "castSpeedPct",
+          "stat_role",
+          "lv_1_20",
+          "lv_21_100"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "affix",
+    "id": "affix_cooldown_reduction",
+    "name": "of Flowing Focus",
+    "wiki": {
+      "wikiDescription": "Grants +2% to +6% Cooldown Reduction on Gloves.",
+      "lore": "Woven conduits channel faster skill recovery through the palms.",
+      "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
+      "tags": [
+        "affix",
+        "cooldownReductionPct",
+        "lv_1_20",
+        "lv_21_100",
+        "stat_role"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "affixId": "affix_cooldown_reduction",
+      "name": "of Flowing Focus",
+      "statKey": "cooldownReductionPct",
+      "allowedSlots": [
+        "gloves"
+      ],
+      "weight": 30,
+      "tiers": [
+        {
+          "tier": 3,
+          "minItemLevel": 9,
+          "maxItemLevel": 12,
+          "minRoll": 0.02,
+          "maxRoll": 0.025
+        },
+        {
+          "tier": 4,
+          "minItemLevel": 13,
+          "maxItemLevel": 16,
+          "minRoll": 0.025,
+          "maxRoll": 0.03
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 17,
+          "maxItemLevel": 20,
+          "minRoll": 0.03,
+          "maxRoll": 0.035
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 21,
+          "maxItemLevel": 40,
+          "minRoll": 0.035,
+          "maxRoll": 0.04
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 41,
+          "maxItemLevel": 60,
+          "minRoll": 0.04,
+          "maxRoll": 0.045
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 61,
+          "maxItemLevel": 80,
+          "minRoll": 0.045,
+          "maxRoll": 0.055
+        },
+        {
+          "tier": 5,
+          "minItemLevel": 81,
+          "maxItemLevel": 100,
+          "minRoll": 0.05,
+          "maxRoll": 0.06
+        }
+      ],
+      "wiki": {
+        "wikiDescription": "Grants +2% to +6% Cooldown Reduction on Gloves.",
+        "lore": "Woven conduits channel faster skill recovery through the palms.",
+        "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
+        "tags": [
+          "affix",
+          "cooldownReductionPct",
           "stat_role",
           "lv_1_20",
           "lv_21_100"
@@ -416,7 +416,7 @@
     "id": "affix_dex",
     "name": "of Precision",
     "wiki": {
-      "wikiDescription": "Increases Dexterity, boosting Speed Bar fill, crit, dodge, accuracy, and bow/dagger attack.",
+      "wikiDescription": "Increases Dexterity, boosting bow damage, crit chance, attack speed, dodge, and block.",
       "lore": "Balanced to a hairbreadth for swift strikes.",
       "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
       "tags": [
@@ -508,7 +508,7 @@
         }
       ],
       "wiki": {
-        "wikiDescription": "Increases Dexterity, boosting Speed Bar fill, crit, dodge, accuracy, and bow/dagger attack.",
+        "wikiDescription": "Increases Dexterity, boosting bow damage, crit chance, attack speed, dodge, and block.",
         "lore": "Balanced to a hairbreadth for swift strikes.",
         "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
         "tags": [
@@ -743,7 +743,7 @@
     "id": "affix_heal_power",
     "name": "of Grace",
     "wiki": {
-      "wikiDescription": "Increases Healing Power on restoration glyphs.",
+      "wikiDescription": "Increases Healing Power on restoration skills.",
       "lore": "Warm Dawnlit solder mends torn resolve.",
       "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
       "tags": [
@@ -832,7 +832,7 @@
         }
       ],
       "wiki": {
-        "wikiDescription": "Increases Healing Power on restoration glyphs.",
+        "wikiDescription": "Increases Healing Power on restoration skills.",
         "lore": "Warm Dawnlit solder mends torn resolve.",
         "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
         "tags": [
@@ -965,7 +965,7 @@
     "id": "affix_int",
     "name": "of Insight",
     "wiki": {
-      "wikiDescription": "Increases Intelligence, boosting magic attack, magic defense, healing power, and bonus spell casts.",
+      "wikiDescription": "Increases Intelligence, boosting magic attack, magic defense, and healing power.",
       "lore": "Etched with fine lumen filaments that clarify thought.",
       "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
       "tags": [
@@ -1058,7 +1058,7 @@
         }
       ],
       "wiki": {
-        "wikiDescription": "Increases Intelligence, boosting magic attack, magic defense, healing power, and bonus spell casts.",
+        "wikiDescription": "Increases Intelligence, boosting magic attack, magic defense, and healing power.",
         "lore": "Etched with fine lumen filaments that clarify thought.",
         "acquisitionSource": "Uncommon, Rare, Epic, and Mythic gear drops across Lv 1–100 Rift zones and field areas.",
         "tags": [

@@ -1,1 +1,594 @@
-[]
+[
+  {
+    "kind": "item",
+    "id": "gather_mat_cotton_t1",
+    "name": "Raw Cotton",
+    "wiki": {
+      "wikiDescription": "Tier 1 (Lv 1–25) raw cotton used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 1–25 frontiers.",
+      "acquisitionSource": "Foraging cotton patches in the field or delves; salvaging light/medium armor or back pieces at The Forge.",
+      "tags": [
+        "cotton",
+        "gathering",
+        "raw",
+        "tier1"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "cotton_t1",
+      "marketId": "cotton_t1",
+      "name": "Raw Cotton",
+      "tier": 1,
+      "line": "cotton",
+      "marketBaseGold": 9,
+      "npcGold": 5,
+      "wiki": {
+        "wikiDescription": "Tier 1 (Lv 1–25) raw cotton used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 1–25 frontiers.",
+        "acquisitionSource": "Foraging cotton patches in the field or delves; salvaging light/medium armor or back pieces at The Forge.",
+        "tags": [
+          "gathering",
+          "raw",
+          "cotton",
+          "tier1"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "item",
+    "id": "gather_mat_cotton_t2",
+    "name": "Woven Cotton",
+    "wiki": {
+      "wikiDescription": "Tier 2 (Lv 26–50) raw cotton used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 26–50 frontiers.",
+      "acquisitionSource": "Foraging cotton patches in the field or delves; salvaging light/medium armor or back pieces at The Forge.",
+      "tags": [
+        "cotton",
+        "gathering",
+        "raw",
+        "tier2"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "cotton_t2",
+      "marketId": "cotton_t2",
+      "name": "Woven Cotton",
+      "tier": 2,
+      "line": "cotton",
+      "marketBaseGold": 14,
+      "npcGold": 8,
+      "wiki": {
+        "wikiDescription": "Tier 2 (Lv 26–50) raw cotton used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 26–50 frontiers.",
+        "acquisitionSource": "Foraging cotton patches in the field or delves; salvaging light/medium armor or back pieces at The Forge.",
+        "tags": [
+          "gathering",
+          "raw",
+          "cotton",
+          "tier2"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "item",
+    "id": "gather_mat_cotton_t3",
+    "name": "Silk Cotton",
+    "wiki": {
+      "wikiDescription": "Tier 3 (Lv 51–75) raw cotton used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 51–75 frontiers.",
+      "acquisitionSource": "Foraging cotton patches in the field or delves; salvaging light/medium armor or back pieces at The Forge.",
+      "tags": [
+        "cotton",
+        "gathering",
+        "raw",
+        "tier3"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "cotton_t3",
+      "marketId": "cotton_t3",
+      "name": "Silk Cotton",
+      "tier": 3,
+      "line": "cotton",
+      "marketBaseGold": 19,
+      "npcGold": 11,
+      "wiki": {
+        "wikiDescription": "Tier 3 (Lv 51–75) raw cotton used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 51–75 frontiers.",
+        "acquisitionSource": "Foraging cotton patches in the field or delves; salvaging light/medium armor or back pieces at The Forge.",
+        "tags": [
+          "gathering",
+          "raw",
+          "cotton",
+          "tier3"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "item",
+    "id": "gather_mat_cotton_t4",
+    "name": "Starweave Cotton",
+    "wiki": {
+      "wikiDescription": "Tier 4 (Lv 76–100) raw cotton used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 76–100 frontiers.",
+      "acquisitionSource": "Foraging cotton patches in the field or delves; salvaging light/medium armor or back pieces at The Forge.",
+      "tags": [
+        "cotton",
+        "gathering",
+        "raw",
+        "tier4"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "cotton_t4",
+      "marketId": "cotton_t4",
+      "name": "Starweave Cotton",
+      "tier": 4,
+      "line": "cotton",
+      "marketBaseGold": 23,
+      "npcGold": 14,
+      "wiki": {
+        "wikiDescription": "Tier 4 (Lv 76–100) raw cotton used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 76–100 frontiers.",
+        "acquisitionSource": "Foraging cotton patches in the field or delves; salvaging light/medium armor or back pieces at The Forge.",
+        "tags": [
+          "gathering",
+          "raw",
+          "cotton",
+          "tier4"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "item",
+    "id": "gather_mat_herb_t1",
+    "name": "Sunleaf Herb",
+    "wiki": {
+      "wikiDescription": "Tier 1 (Lv 1–25) raw herb used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 1–25 frontiers.",
+      "acquisitionSource": "Foraging herb patches in the field or delves; occasional drops from botanical and beast monsters.",
+      "tags": [
+        "gathering",
+        "herb",
+        "raw",
+        "tier1"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "herb_t1",
+      "marketId": "herb_t1",
+      "name": "Sunleaf Herb",
+      "tier": 1,
+      "line": "herb",
+      "marketBaseGold": 9,
+      "npcGold": 5,
+      "wiki": {
+        "wikiDescription": "Tier 1 (Lv 1–25) raw herb used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 1–25 frontiers.",
+        "acquisitionSource": "Foraging herb patches in the field or delves; occasional drops from botanical and beast monsters.",
+        "tags": [
+          "gathering",
+          "raw",
+          "herb",
+          "tier1"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "item",
+    "id": "gather_mat_herb_t2",
+    "name": "Duskbloom Herb",
+    "wiki": {
+      "wikiDescription": "Tier 2 (Lv 26–50) raw herb used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 26–50 frontiers.",
+      "acquisitionSource": "Foraging herb patches in the field or delves; occasional drops from botanical and beast monsters.",
+      "tags": [
+        "gathering",
+        "herb",
+        "raw",
+        "tier2"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "herb_t2",
+      "marketId": "herb_t2",
+      "name": "Duskbloom Herb",
+      "tier": 2,
+      "line": "herb",
+      "marketBaseGold": 14,
+      "npcGold": 8,
+      "wiki": {
+        "wikiDescription": "Tier 2 (Lv 26–50) raw herb used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 26–50 frontiers.",
+        "acquisitionSource": "Foraging herb patches in the field or delves; occasional drops from botanical and beast monsters.",
+        "tags": [
+          "gathering",
+          "raw",
+          "herb",
+          "tier2"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "item",
+    "id": "gather_mat_herb_t3",
+    "name": "Moonpetal Herb",
+    "wiki": {
+      "wikiDescription": "Tier 3 (Lv 51–75) raw herb used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 51–75 frontiers.",
+      "acquisitionSource": "Foraging herb patches in the field or delves; occasional drops from botanical and beast monsters.",
+      "tags": [
+        "gathering",
+        "herb",
+        "raw",
+        "tier3"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "herb_t3",
+      "marketId": "herb_t3",
+      "name": "Moonpetal Herb",
+      "tier": 3,
+      "line": "herb",
+      "marketBaseGold": 19,
+      "npcGold": 11,
+      "wiki": {
+        "wikiDescription": "Tier 3 (Lv 51–75) raw herb used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 51–75 frontiers.",
+        "acquisitionSource": "Foraging herb patches in the field or delves; occasional drops from botanical and beast monsters.",
+        "tags": [
+          "gathering",
+          "raw",
+          "herb",
+          "tier3"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "item",
+    "id": "gather_mat_herb_t4",
+    "name": "Astralroot Herb",
+    "wiki": {
+      "wikiDescription": "Tier 4 (Lv 76–100) raw herb used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 76–100 frontiers.",
+      "acquisitionSource": "Foraging herb patches in the field or delves; occasional drops from botanical and beast monsters.",
+      "tags": [
+        "gathering",
+        "herb",
+        "raw",
+        "tier4"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "herb_t4",
+      "marketId": "herb_t4",
+      "name": "Astralroot Herb",
+      "tier": 4,
+      "line": "herb",
+      "marketBaseGold": 23,
+      "npcGold": 14,
+      "wiki": {
+        "wikiDescription": "Tier 4 (Lv 76–100) raw herb used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 76–100 frontiers.",
+        "acquisitionSource": "Foraging herb patches in the field or delves; occasional drops from botanical and beast monsters.",
+        "tags": [
+          "gathering",
+          "raw",
+          "herb",
+          "tier4"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "item",
+    "id": "gather_mat_ore_t1",
+    "name": "Copper Ore",
+    "wiki": {
+      "wikiDescription": "Tier 1 (Lv 1–25) raw ore used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 1–25 frontiers.",
+      "acquisitionSource": "Mining veins in the field or delves; salvaging metal weapons, heavy armor, shields, or accessories at The Forge.",
+      "tags": [
+        "gathering",
+        "ore",
+        "raw",
+        "tier1"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "1",
+      "marketId": "ore_t1",
+      "name": "Copper Ore",
+      "tier": 1,
+      "line": "ore",
+      "marketBaseGold": 14,
+      "npcGold": 8,
+      "wiki": {
+        "wikiDescription": "Tier 1 (Lv 1–25) raw ore used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 1–25 frontiers.",
+        "acquisitionSource": "Mining veins in the field or delves; salvaging metal weapons, heavy armor, shields, or accessories at The Forge.",
+        "tags": [
+          "gathering",
+          "raw",
+          "ore",
+          "tier1"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "item",
+    "id": "gather_mat_ore_t2",
+    "name": "Iron Ore",
+    "wiki": {
+      "wikiDescription": "Tier 2 (Lv 26–50) raw ore used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 26–50 frontiers.",
+      "acquisitionSource": "Mining veins in the field or delves; salvaging metal weapons, heavy armor, shields, or accessories at The Forge.",
+      "tags": [
+        "gathering",
+        "ore",
+        "raw",
+        "tier2"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "2",
+      "marketId": "ore_t2",
+      "name": "Iron Ore",
+      "tier": 2,
+      "line": "ore",
+      "marketBaseGold": 20,
+      "npcGold": 12,
+      "wiki": {
+        "wikiDescription": "Tier 2 (Lv 26–50) raw ore used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 26–50 frontiers.",
+        "acquisitionSource": "Mining veins in the field or delves; salvaging metal weapons, heavy armor, shields, or accessories at The Forge.",
+        "tags": [
+          "gathering",
+          "raw",
+          "ore",
+          "tier2"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "item",
+    "id": "gather_mat_ore_t3",
+    "name": "Mithril Ore",
+    "wiki": {
+      "wikiDescription": "Tier 3 (Lv 51–75) raw ore used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 51–75 frontiers.",
+      "acquisitionSource": "Mining veins in the field or delves; salvaging metal weapons, heavy armor, shields, or accessories at The Forge.",
+      "tags": [
+        "gathering",
+        "ore",
+        "raw",
+        "tier3"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "3",
+      "marketId": "ore_t3",
+      "name": "Mithril Ore",
+      "tier": 3,
+      "line": "ore",
+      "marketBaseGold": 28,
+      "npcGold": 17,
+      "wiki": {
+        "wikiDescription": "Tier 3 (Lv 51–75) raw ore used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 51–75 frontiers.",
+        "acquisitionSource": "Mining veins in the field or delves; salvaging metal weapons, heavy armor, shields, or accessories at The Forge.",
+        "tags": [
+          "gathering",
+          "raw",
+          "ore",
+          "tier3"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "item",
+    "id": "gather_mat_ore_t4",
+    "name": "Lumenite Ore",
+    "wiki": {
+      "wikiDescription": "Tier 4 (Lv 76–100) raw ore used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 76–100 frontiers.",
+      "acquisitionSource": "Mining veins in the field or delves; salvaging metal weapons, heavy armor, shields, or accessories at The Forge.",
+      "tags": [
+        "gathering",
+        "ore",
+        "raw",
+        "tier4"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "4",
+      "marketId": "ore_t4",
+      "name": "Lumenite Ore",
+      "tier": 4,
+      "line": "ore",
+      "marketBaseGold": 34,
+      "npcGold": 20,
+      "wiki": {
+        "wikiDescription": "Tier 4 (Lv 76–100) raw ore used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 76–100 frontiers.",
+        "acquisitionSource": "Mining veins in the field or delves; salvaging metal weapons, heavy armor, shields, or accessories at The Forge.",
+        "tags": [
+          "gathering",
+          "raw",
+          "ore",
+          "tier4"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "item",
+    "id": "gather_mat_wood_t1",
+    "name": "Pine Log",
+    "wiki": {
+      "wikiDescription": "Tier 1 (Lv 1–25) raw wood used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 1–25 frontiers.",
+      "acquisitionSource": "Woodcutting trees in the field or delves; salvaging bows, wands, staves, or Lumen Rods at The Forge.",
+      "tags": [
+        "gathering",
+        "raw",
+        "tier1",
+        "wood"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "wood_t1",
+      "marketId": "wood_t1",
+      "name": "Pine Log",
+      "tier": 1,
+      "line": "wood",
+      "marketBaseGold": 14,
+      "npcGold": 8,
+      "wiki": {
+        "wikiDescription": "Tier 1 (Lv 1–25) raw wood used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 1–25 frontiers.",
+        "acquisitionSource": "Woodcutting trees in the field or delves; salvaging bows, wands, staves, or Lumen Rods at The Forge.",
+        "tags": [
+          "gathering",
+          "raw",
+          "wood",
+          "tier1"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "item",
+    "id": "gather_mat_wood_t2",
+    "name": "Ash Log",
+    "wiki": {
+      "wikiDescription": "Tier 2 (Lv 26–50) raw wood used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 26–50 frontiers.",
+      "acquisitionSource": "Woodcutting trees in the field or delves; salvaging bows, wands, staves, or Lumen Rods at The Forge.",
+      "tags": [
+        "gathering",
+        "raw",
+        "tier2",
+        "wood"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "wood_t2",
+      "marketId": "wood_t2",
+      "name": "Ash Log",
+      "tier": 2,
+      "line": "wood",
+      "marketBaseGold": 20,
+      "npcGold": 12,
+      "wiki": {
+        "wikiDescription": "Tier 2 (Lv 26–50) raw wood used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 26–50 frontiers.",
+        "acquisitionSource": "Woodcutting trees in the field or delves; salvaging bows, wands, staves, or Lumen Rods at The Forge.",
+        "tags": [
+          "gathering",
+          "raw",
+          "wood",
+          "tier2"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "item",
+    "id": "gather_mat_wood_t3",
+    "name": "Ironbark Log",
+    "wiki": {
+      "wikiDescription": "Tier 3 (Lv 51–75) raw wood used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 51–75 frontiers.",
+      "acquisitionSource": "Woodcutting trees in the field or delves; salvaging bows, wands, staves, or Lumen Rods at The Forge.",
+      "tags": [
+        "gathering",
+        "raw",
+        "tier3",
+        "wood"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "wood_t3",
+      "marketId": "wood_t3",
+      "name": "Ironbark Log",
+      "tier": 3,
+      "line": "wood",
+      "marketBaseGold": 28,
+      "npcGold": 17,
+      "wiki": {
+        "wikiDescription": "Tier 3 (Lv 51–75) raw wood used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 51–75 frontiers.",
+        "acquisitionSource": "Woodcutting trees in the field or delves; salvaging bows, wands, staves, or Lumen Rods at The Forge.",
+        "tags": [
+          "gathering",
+          "raw",
+          "wood",
+          "tier3"
+        ]
+      }
+    }
+  },
+  {
+    "kind": "item",
+    "id": "gather_mat_wood_t4",
+    "name": "Elderheart Log",
+    "wiki": {
+      "wikiDescription": "Tier 4 (Lv 76–100) raw wood used directly with no refining.",
+      "lore": "Gathered raw across Lumendelve's Lv 76–100 frontiers.",
+      "acquisitionSource": "Woodcutting trees in the field or delves; salvaging bows, wands, staves, or Lumen Rods at The Forge.",
+      "tags": [
+        "gathering",
+        "raw",
+        "tier4",
+        "wood"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "walletKey": "wood_t4",
+      "marketId": "wood_t4",
+      "name": "Elderheart Log",
+      "tier": 4,
+      "line": "wood",
+      "marketBaseGold": 34,
+      "npcGold": 20,
+      "wiki": {
+        "wikiDescription": "Tier 4 (Lv 76–100) raw wood used directly with no refining.",
+        "lore": "Gathered raw across Lumendelve's Lv 76–100 frontiers.",
+        "acquisitionSource": "Woodcutting trees in the field or delves; salvaging bows, wands, staves, or Lumen Rods at The Forge.",
+        "tags": [
+          "gathering",
+          "raw",
+          "wood",
+          "tier4"
+        ]
+      }
+    }
+  }
+]

@@ -1,2 +1,5 @@
 User-agent: *
 Disallow: /studio/
+Disallow: /downloads/
+
+Sitemap: https://lumendelve.com/sitemap.xml

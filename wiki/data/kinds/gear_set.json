@@ -6,7 +6,7 @@
     "wiki": {
       "wikiDescription": "Astra Set: Lv 100 Astralyst (Acolyte) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "acolyte",
         "astralyst",
@@ -74,35 +74,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +6%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.06,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Move Speed +10%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +6%, Block +10%, Attack Speed +12%, Crit Chance +12%",
         "statBonuses": {
-          "moveSpeedPct": 0.1,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.06,
+          "blockChance": 0.1,
+          "attackSpeedPct": 0.12,
+          "critChance": 0.12
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%, Attack +5%",
+        "description": "Max HP +15%, Damage +15%, Crit Damage +25%, Armor Pierce +10%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05,
-          "atkPct": 0.05
+          "critDamage": 0.25,
+          "armorPierceRatio": 0.1
         }
       },
       "wiki": {
         "wikiDescription": "Astra Set: Lv 100 Astralyst (Acolyte) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "acolyte",
@@ -122,7 +123,7 @@
     "wiki": {
       "wikiDescription": "Astran Set: Lv 100 Astralyst (Acolyte) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "acolyte",
         "astralyst",
@@ -190,35 +191,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +6%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.06,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Move Speed +10%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +6%, Block +10%, Attack Speed +12%, Crit Chance +12%",
         "statBonuses": {
-          "moveSpeedPct": 0.1,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.06,
+          "blockChance": 0.1,
+          "attackSpeedPct": 0.12,
+          "critChance": 0.12
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%, Attack +5%",
+        "description": "Max HP +15%, Damage +15%, Crit Damage +25%, Armor Pierce +10%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05,
-          "atkPct": 0.05
+          "critDamage": 0.25,
+          "armorPierceRatio": 0.1
         }
       },
       "wiki": {
         "wikiDescription": "Astran Set: Lv 100 Astralyst (Acolyte) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "acolyte",
@@ -520,26 +522,28 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "STA +15, Def +32",
+        "description": "STR +15, Attack Speed +10%",
         "statBonuses": {
-          "sta": 15,
-          "physDef": 32
+          "str": 15,
+          "attackSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Skill Damage +10%, Def +32",
+        "description": "Crit Chance +15%, Skill Damage +15%, Def +45",
         "statBonuses": {
-          "skillDmgPct": 0.1,
-          "physDef": 32
+          "critChance": 0.15,
+          "skillDmgPct": 0.15,
+          "physDef": 45
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +15%, Attack Speed +9%",
+        "description": "Crit Damage +25%, Attack Speed +5%, Def +55",
         "statBonuses": {
-          "hpPct": 0.15,
-          "attackSpeedPct": 0.09
+          "critDamage": 0.25,
+          "attackSpeedPct": 0.05,
+          "physDef": 55
         }
       },
       "wiki": {
@@ -633,26 +637,28 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "STA +15, Def +32",
+        "description": "STR +15, Attack Speed +10%",
         "statBonuses": {
-          "sta": 15,
-          "physDef": 32
+          "str": 15,
+          "attackSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Skill Damage +10%, Def +32",
+        "description": "Crit Chance +15%, Skill Damage +15%, Def +45",
         "statBonuses": {
-          "skillDmgPct": 0.1,
-          "physDef": 32
+          "critChance": 0.15,
+          "skillDmgPct": 0.15,
+          "physDef": 45
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +15%, Attack Speed +9%",
+        "description": "Crit Damage +25%, Attack Speed +5%, Def +55",
         "statBonuses": {
-          "hpPct": 0.15,
-          "attackSpeedPct": 0.09
+          "critDamage": 0.25,
+          "attackSpeedPct": 0.05,
+          "physDef": 55
         }
       },
       "wiki": {
@@ -726,7 +732,7 @@
       "name": "Cantor Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "cantor_helmet",
@@ -746,25 +752,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +15, Def +32",
+        "description": "Max HP +10%, Magic Def +10%",
         "statBonuses": {
-          "int": 15,
-          "physDef": 32
+          "hpPct": 0.1,
+          "magicDefPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Heal Power +10%, Def +43",
+        "description": "STA +15, Def +8%, Block +8%, Cooldown Reduction +15%",
         "statBonuses": {
-          "healPowerBonus": 0.1,
-          "physDef": 43
+          "sta": 15,
+          "defPct": 0.08,
+          "blockChance": 0.08,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Cast Speed +20%",
+        "description": "Max HP +10%, Damage Reduction +8%, Heal Power +15%",
         "statBonuses": {
-          "castSpeedPct": 0.2
+          "hpPct": 0.1,
+          "damageReductionPct": 0.08,
+          "healPowerBonus": 0.15
         }
       },
       "wiki": {
@@ -838,7 +848,7 @@
       "name": "Cantora Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "cantora_helmet",
@@ -858,25 +868,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +15, Def +32",
+        "description": "Max HP +10%, Magic Def +10%",
         "statBonuses": {
-          "int": 15,
-          "physDef": 32
+          "hpPct": 0.1,
+          "magicDefPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Heal Power +10%, Def +43",
+        "description": "STA +15, Def +8%, Block +8%, Cooldown Reduction +15%",
         "statBonuses": {
-          "healPowerBonus": 0.1,
-          "physDef": 43
+          "sta": 15,
+          "defPct": 0.08,
+          "blockChance": 0.08,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Cast Speed +20%",
+        "description": "Max HP +10%, Damage Reduction +8%, Heal Power +15%",
         "statBonuses": {
-          "castSpeedPct": 0.2
+          "hpPct": 0.1,
+          "damageReductionPct": 0.08,
+          "healPowerBonus": 0.15
         }
       },
       "wiki": {
@@ -1116,7 +1130,7 @@
     "wiki": {
       "wikiDescription": "Citadan Set: Lv 100 Aegis (Squire) heavy armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "aegis",
         "gear_set",
@@ -1184,36 +1198,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +6%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.06,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Skill Damage +5%, Crit Chance +10%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +6%, Block +10%, Crit Chance +10%, Attack Speed +10%",
         "statBonuses": {
-          "skillDmgPct": 0.05,
+          "damageReductionPct": 0.06,
+          "blockChance": 0.1,
           "critChance": 0.1,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "attackSpeedPct": 0.1
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%, Skill Damage +5%",
+        "description": "Max HP +15%, Damage +15%, Skill Damage +12%, Crit Damage +20%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05,
-          "skillDmgPct": 0.05
+          "skillDmgPct": 0.12,
+          "critDamage": 0.2
         }
       },
       "wiki": {
         "wikiDescription": "Citadan Set: Lv 100 Aegis (Squire) heavy armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "squire",
@@ -1233,7 +1247,7 @@
     "wiki": {
       "wikiDescription": "Citadella Set: Lv 100 Aegis (Squire) heavy armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "aegis",
         "female",
@@ -1301,36 +1315,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +6%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.06,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Skill Damage +5%, Crit Chance +10%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +6%, Block +10%, Crit Chance +10%, Attack Speed +10%",
         "statBonuses": {
-          "skillDmgPct": 0.05,
+          "damageReductionPct": 0.06,
+          "blockChance": 0.1,
           "critChance": 0.1,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "attackSpeedPct": 0.1
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%, Skill Damage +5%",
+        "description": "Max HP +15%, Damage +15%, Skill Damage +12%, Crit Damage +20%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05,
-          "skillDmgPct": 0.05
+          "skillDmgPct": 0.12,
+          "critDamage": 0.2
         }
       },
       "wiki": {
         "wikiDescription": "Citadella Set: Lv 100 Aegis (Squire) heavy armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "squire",
@@ -1418,26 +1432,28 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "DEX +15, Def +34",
+        "description": "STR +15, Attack Speed +10%",
         "statBonuses": {
-          "dex": 15,
-          "physDef": 34
+          "str": 15,
+          "attackSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Skill Damage +10%, Def +37",
+        "description": "Crit Chance +15%, Skill Damage +10%, Attack +6%",
         "statBonuses": {
+          "critChance": 0.15,
           "skillDmgPct": 0.1,
-          "physDef": 37
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +15%, Attack Speed +9%",
+        "description": "Crit Damage +40%, Crit Chance +5%, Attack Speed +10%",
         "statBonuses": {
-          "hpPct": 0.15,
-          "attackSpeedPct": 0.09
+          "critDamage": 0.4,
+          "critChance": 0.05,
+          "attackSpeedPct": 0.1
         }
       },
       "wiki": {
@@ -1531,26 +1547,28 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "DEX +15, Def +34",
+        "description": "STR +15, Attack Speed +10%",
         "statBonuses": {
-          "dex": 15,
-          "physDef": 34
+          "str": 15,
+          "attackSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Skill Damage +10%, Def +37",
+        "description": "Crit Chance +15%, Skill Damage +10%, Attack +6%",
         "statBonuses": {
+          "critChance": 0.15,
           "skillDmgPct": 0.1,
-          "physDef": 37
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +15%, Attack Speed +9%",
+        "description": "Crit Damage +40%, Crit Chance +5%, Attack Speed +10%",
         "statBonuses": {
-          "hpPct": 0.15,
-          "attackSpeedPct": 0.09
+          "critDamage": 0.4,
+          "critChance": 0.05,
+          "attackSpeedPct": 0.1
         }
       },
       "wiki": {
@@ -1576,7 +1594,7 @@
     "wiki": {
       "wikiDescription": "Cyclar Set: Lv 100 Zephyr (Scout) medium armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "gear_set",
         "lv_100",
@@ -1644,34 +1662,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Attack +5%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Block +10%, Attack Speed +15%, Crit Chance +10%",
         "statBonuses": {
-          "atkPct": 0.05,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "blockChance": 0.1,
+          "attackSpeedPct": 0.15,
+          "critChance": 0.1
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%",
+        "description": "Max HP +15%, Damage +15%, Crit Damage +25%, Armor Pierce +10%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05
+          "critDamage": 0.25,
+          "armorPierceRatio": 0.1
         }
       },
       "wiki": {
         "wikiDescription": "Cyclar Set: Lv 100 Zephyr (Scout) medium armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "scout",
@@ -1691,7 +1711,7 @@
     "wiki": {
       "wikiDescription": "Cyclara Set: Lv 100 Zephyr (Scout) medium armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "female",
         "gear_set",
@@ -1759,34 +1779,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Attack +5%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Block +10%, Attack Speed +15%, Crit Chance +10%",
         "statBonuses": {
-          "atkPct": 0.05,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "blockChance": 0.1,
+          "attackSpeedPct": 0.15,
+          "critChance": 0.1
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%",
+        "description": "Max HP +15%, Damage +15%, Crit Damage +25%, Armor Pierce +10%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05
+          "critDamage": 0.25,
+          "armorPierceRatio": 0.1
         }
       },
       "wiki": {
         "wikiDescription": "Cyclara Set: Lv 100 Zephyr (Scout) medium armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "scout",
@@ -1888,8 +1910,8 @@
         "piecesRequired": 6,
         "description": "Move Speed +10%, Attack Move Speed +10%",
         "statBonuses": {
-          "attackSpeedPct": 0.1,
-          "moveSpeedPct": 0.1
+          "moveSpeedPct": 0.1,
+          "attackSpeedPct": 0.1
         }
       },
       "wiki": {
@@ -1996,8 +2018,8 @@
         "piecesRequired": 6,
         "description": "Move Speed +10%, Attack Move Speed +10%",
         "statBonuses": {
-          "attackSpeedPct": 0.1,
-          "moveSpeedPct": 0.1
+          "moveSpeedPct": 0.1,
+          "attackSpeedPct": 0.1
         }
       },
       "wiki": {
@@ -2011,236 +2033,6 @@
           "lv_30",
           "female",
           "main"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
-    "id": "set_edda",
-    "name": "Edda Set",
-    "wiki": {
-      "wikiDescription": "Edda Set: Lv 90 defensive Zephyr (Scout) medium armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "female",
-        "gear_set",
-        "guard",
-        "lv_90",
-        "medium",
-        "scout",
-        "zephyr"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "edda_boots",
-        "kind": "gear",
-        "name": "Edda Boots"
-      },
-      {
-        "id": "edda_chest",
-        "kind": "gear",
-        "name": "Edda Jerkin"
-      },
-      {
-        "id": "edda_gloves",
-        "kind": "gear",
-        "name": "Edda Grips"
-      },
-      {
-        "id": "edda_helmet",
-        "kind": "gear",
-        "name": "Edda Hood"
-      },
-      {
-        "id": "edda_legs",
-        "kind": "gear",
-        "name": "Edda Leggings"
-      },
-      {
-        "id": "edda_shoulders",
-        "kind": "gear",
-        "name": "Edda Mantle"
-      }
-    ],
-    "data": {
-      "setId": "set_edda",
-      "name": "Edda Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "edda_helmet",
-        "edda_shoulders",
-        "edda_chest",
-        "edda_legs",
-        "edda_gloves",
-        "edda_boots"
-      ],
-      "classLock": [
-        "scout"
-      ],
-      "specLock": [
-        "zephyr"
-      ],
-      "gender": "female",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Move Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "blockChance": 0.05,
-          "magicDefPct": 0.07,
-          "moveSpeedPct": 0.1
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%, Attack Speed +20%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05,
-          "attackSpeedPct": 0.2
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Edda Set: Lv 90 defensive Zephyr (Scout) medium armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "scout",
-          "zephyr",
-          "medium",
-          "lv_90",
-          "female",
-          "guard"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
-    "id": "set_eddon",
-    "name": "Eddon Set",
-    "wiki": {
-      "wikiDescription": "Eddon Set: Lv 90 defensive Zephyr (Scout) medium armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "gear_set",
-        "guard",
-        "lv_90",
-        "male",
-        "medium",
-        "scout",
-        "zephyr"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "eddon_boots",
-        "kind": "gear",
-        "name": "Eddon Boots"
-      },
-      {
-        "id": "eddon_chest",
-        "kind": "gear",
-        "name": "Eddon Jerkin"
-      },
-      {
-        "id": "eddon_gloves",
-        "kind": "gear",
-        "name": "Eddon Grips"
-      },
-      {
-        "id": "eddon_helmet",
-        "kind": "gear",
-        "name": "Eddon Hood"
-      },
-      {
-        "id": "eddon_legs",
-        "kind": "gear",
-        "name": "Eddon Leggings"
-      },
-      {
-        "id": "eddon_shoulders",
-        "kind": "gear",
-        "name": "Eddon Mantle"
-      }
-    ],
-    "data": {
-      "setId": "set_eddon",
-      "name": "Eddon Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "eddon_helmet",
-        "eddon_shoulders",
-        "eddon_chest",
-        "eddon_legs",
-        "eddon_gloves",
-        "eddon_boots"
-      ],
-      "classLock": [
-        "scout"
-      ],
-      "specLock": [
-        "zephyr"
-      ],
-      "gender": "male",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Move Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "blockChance": 0.05,
-          "magicDefPct": 0.07,
-          "moveSpeedPct": 0.1
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%, Attack Speed +20%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05,
-          "attackSpeedPct": 0.2
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Eddon Set: Lv 90 defensive Zephyr (Scout) medium armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "scout",
-          "zephyr",
-          "medium",
-          "lv_90",
-          "male",
-          "guard"
         ]
       }
     }
@@ -2300,7 +2092,7 @@
       "name": "Embera Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "embera_helmet",
@@ -2320,26 +2112,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +15, Def +35",
+        "description": "Max HP +10%, Magic Def +10%",
         "statBonuses": {
-          "int": 15,
-          "physDef": 35
+          "hpPct": 0.1,
+          "magicDefPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Max HP +15%, STA +15, Def +43",
+        "description": "STA +15, Def +8%, Block +8%, Cooldown Reduction +15%",
         "statBonuses": {
-          "hpPct": 0.15,
           "sta": 15,
-          "physDef": 43
+          "defPct": 0.08,
+          "blockChance": 0.08,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Cast Speed +15%",
+        "description": "Max HP +8%, Damage Reduction +8%, Cast Speed +10%",
         "statBonuses": {
-          "castSpeedPct": 0.15
+          "hpPct": 0.08,
+          "damageReductionPct": 0.08,
+          "castSpeedPct": 0.1
         }
       },
       "wiki": {
@@ -2413,7 +2208,7 @@
       "name": "Emberan Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "emberan_helmet",
@@ -2433,26 +2228,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +15, Def +35",
+        "description": "Max HP +10%, Magic Def +10%",
         "statBonuses": {
-          "int": 15,
-          "physDef": 35
+          "hpPct": 0.1,
+          "magicDefPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Max HP +15%, STA +15, Def +43",
+        "description": "STA +15, Def +8%, Block +8%, Cooldown Reduction +15%",
         "statBonuses": {
-          "hpPct": 0.15,
           "sta": 15,
-          "physDef": 43
+          "defPct": 0.08,
+          "blockChance": 0.08,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Cast Speed +15%",
+        "description": "Max HP +8%, Damage Reduction +8%, Cast Speed +10%",
         "statBonuses": {
-          "castSpeedPct": 0.15
+          "hpPct": 0.08,
+          "damageReductionPct": 0.08,
+          "castSpeedPct": 0.1
         }
       },
       "wiki": {
@@ -2467,234 +2265,6 @@
           "lv_75",
           "male",
           "main"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
-    "id": "set_faceta",
-    "name": "Faceta Set",
-    "wiki": {
-      "wikiDescription": "Faceta Set: Lv 90 defensive Prismancer (Arcanist) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "arcanist",
-        "female",
-        "gear_set",
-        "guard",
-        "light",
-        "lv_90",
-        "prismancer"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "faceta_boots",
-        "kind": "gear",
-        "name": "Faceta Slippers"
-      },
-      {
-        "id": "faceta_chest",
-        "kind": "gear",
-        "name": "Faceta Robe"
-      },
-      {
-        "id": "faceta_gloves",
-        "kind": "gear",
-        "name": "Faceta Gloves"
-      },
-      {
-        "id": "faceta_helmet",
-        "kind": "gear",
-        "name": "Faceta Circlet"
-      },
-      {
-        "id": "faceta_legs",
-        "kind": "gear",
-        "name": "Faceta Leggings"
-      },
-      {
-        "id": "faceta_shoulders",
-        "kind": "gear",
-        "name": "Faceta Shawl"
-      }
-    ],
-    "data": {
-      "setId": "set_faceta",
-      "name": "Faceta Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "faceta_helmet",
-        "faceta_shoulders",
-        "faceta_chest",
-        "faceta_legs",
-        "faceta_gloves",
-        "faceta_boots"
-      ],
-      "classLock": [
-        "arcanist"
-      ],
-      "specLock": [
-        "prismancer"
-      ],
-      "gender": "female",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Cast Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "castSpeedPct": 0.1,
-          "blockChance": 0.05,
-          "magicDefPct": 0.07
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Faceta Set: Lv 90 defensive Prismancer (Arcanist) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "arcanist",
-          "prismancer",
-          "light",
-          "lv_90",
-          "female",
-          "guard"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
-    "id": "set_facetan",
-    "name": "Facetan Set",
-    "wiki": {
-      "wikiDescription": "Facetan Set: Lv 90 defensive Prismancer (Arcanist) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "arcanist",
-        "gear_set",
-        "guard",
-        "light",
-        "lv_90",
-        "male",
-        "prismancer"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "facetan_boots",
-        "kind": "gear",
-        "name": "Facetan Slippers"
-      },
-      {
-        "id": "facetan_chest",
-        "kind": "gear",
-        "name": "Facetan Robe"
-      },
-      {
-        "id": "facetan_gloves",
-        "kind": "gear",
-        "name": "Facetan Gloves"
-      },
-      {
-        "id": "facetan_helmet",
-        "kind": "gear",
-        "name": "Facetan Circlet"
-      },
-      {
-        "id": "facetan_legs",
-        "kind": "gear",
-        "name": "Facetan Leggings"
-      },
-      {
-        "id": "facetan_shoulders",
-        "kind": "gear",
-        "name": "Facetan Shawl"
-      }
-    ],
-    "data": {
-      "setId": "set_facetan",
-      "name": "Facetan Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "facetan_helmet",
-        "facetan_shoulders",
-        "facetan_chest",
-        "facetan_legs",
-        "facetan_gloves",
-        "facetan_boots"
-      ],
-      "classLock": [
-        "arcanist"
-      ],
-      "specLock": [
-        "prismancer"
-      ],
-      "gender": "male",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Cast Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "castSpeedPct": 0.1,
-          "blockChance": 0.05,
-          "magicDefPct": 0.07
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Facetan Set: Lv 90 defensive Prismancer (Arcanist) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "arcanist",
-          "prismancer",
-          "light",
-          "lv_90",
-          "male",
-          "guard"
         ]
       }
     }
@@ -2754,7 +2324,7 @@
       "name": "Fletcha Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "fletcha_helmet",
@@ -2774,26 +2344,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Attack +599, Def +34",
+        "description": "Max HP +10%, Def +8%",
         "statBonuses": {
-          "physAtk": 599,
-          "physDef": 34
+          "hpPct": 0.1,
+          "defPct": 0.08
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Crit Chance +10%, Def +45",
+        "description": "STA +15, Magic Def +8%, Block +8%, Cooldown Reduction +15%",
         "statBonuses": {
-          "critChance": 0.1,
-          "physDef": 45
+          "sta": 15,
+          "magicDefPct": 0.08,
+          "blockChance": 0.08,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Damage +30%, Attack Speed +15%",
+        "description": "Max HP +8%, Damage Reduction +8%, Dodge +8%",
         "statBonuses": {
-          "critDamage": 0.3,
-          "attackSpeedPct": 0.15
+          "hpPct": 0.08,
+          "damageReductionPct": 0.08,
+          "dodgeChance": 0.08
         }
       },
       "wiki": {
@@ -2867,7 +2440,7 @@
       "name": "Fletchan Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "fletchan_helmet",
@@ -2887,26 +2460,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Attack +599, Def +34",
+        "description": "Max HP +10%, Def +8%",
         "statBonuses": {
-          "physAtk": 599,
-          "physDef": 34
+          "hpPct": 0.1,
+          "defPct": 0.08
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Crit Chance +10%, Def +45",
+        "description": "STA +15, Magic Def +8%, Block +8%, Cooldown Reduction +15%",
         "statBonuses": {
-          "critChance": 0.1,
-          "physDef": 45
+          "sta": 15,
+          "magicDefPct": 0.08,
+          "blockChance": 0.08,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Damage +30%, Attack Speed +15%",
+        "description": "Max HP +8%, Damage Reduction +8%, Dodge +8%",
         "statBonuses": {
-          "critDamage": 0.3,
-          "attackSpeedPct": 0.15
+          "hpPct": 0.08,
+          "damageReductionPct": 0.08,
+          "dodgeChance": 0.08
         }
       },
       "wiki": {
@@ -3000,26 +2576,28 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "STR +15, Def +26",
+        "description": "DEX +15, Attack Speed +10%",
         "statBonuses": {
-          "str": 15,
-          "physDef": 26
+          "dex": 15,
+          "attackSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Skill Damage +10%, Def +35",
+        "description": "Crit Chance +12%, Skill Damage +12%, Attack +6%",
         "statBonuses": {
-          "skillDmgPct": 0.1,
-          "physDef": 35
+          "critChance": 0.12,
+          "skillDmgPct": 0.12,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +15%, Attack Speed +15%",
+        "description": "Crit Damage +40%, Crit Chance +6%, Attack Speed +10%",
         "statBonuses": {
-          "hpPct": 0.15,
-          "attackSpeedPct": 0.15
+          "critDamage": 0.4,
+          "critChance": 0.06,
+          "attackSpeedPct": 0.1
         }
       },
       "wiki": {
@@ -3113,26 +2691,28 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "STR +15, Def +26",
+        "description": "DEX +15, Attack Speed +10%",
         "statBonuses": {
-          "str": 15,
-          "physDef": 26
+          "dex": 15,
+          "attackSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Skill Damage +10%, Def +35",
+        "description": "Crit Chance +12%, Skill Damage +12%, Attack +6%",
         "statBonuses": {
-          "skillDmgPct": 0.1,
-          "physDef": 35
+          "critChance": 0.12,
+          "skillDmgPct": 0.12,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +15%, Attack Speed +15%",
+        "description": "Crit Damage +40%, Crit Chance +6%, Attack Speed +10%",
         "statBonuses": {
-          "hpPct": 0.15,
-          "attackSpeedPct": 0.15
+          "critDamage": 0.4,
+          "critChance": 0.06,
+          "attackSpeedPct": 0.1
         }
       },
       "wiki": {
@@ -3372,7 +2952,7 @@
     "wiki": {
       "wikiDescription": "Halon Set: Lv 90 Luminar (Acolyte) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "acolyte",
         "gear_set",
@@ -3420,7 +3000,7 @@
       "name": "Halon Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "halon_helmet",
@@ -3440,31 +3020,33 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +22, Def +39",
+        "description": "INT +18, Cast Speed +12%",
         "statBonuses": {
-          "int": 22,
-          "physDef": 39
+          "int": 18,
+          "castSpeedPct": 0.12
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Heal Power +15%, Def +51",
+        "description": "Skill Damage +16%, Cooldown Reduction +14%",
         "statBonuses": {
-          "healPowerBonus": 0.15,
-          "physDef": 51
+          "skillDmgPct": 0.16,
+          "cooldownReductionPct": 0.14
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Cast Speed +30%",
+        "description": "Damage +10%, Heal Power +16%, Cast Speed +6%",
         "statBonuses": {
-          "castSpeedPct": 0.3
+          "damagePct": 0.1,
+          "healPowerBonus": 0.16,
+          "castSpeedPct": 0.06
         }
       },
       "wiki": {
         "wikiDescription": "Halon Set: Lv 90 Luminar (Acolyte) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "acolyte",
@@ -3484,7 +3066,7 @@
     "wiki": {
       "wikiDescription": "Halona Set: Lv 90 Luminar (Acolyte) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "acolyte",
         "female",
@@ -3532,7 +3114,7 @@
       "name": "Halona Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "halona_helmet",
@@ -3552,31 +3134,33 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +22, Def +39",
+        "description": "INT +18, Cast Speed +12%",
         "statBonuses": {
-          "int": 22,
-          "physDef": 39
+          "int": 18,
+          "castSpeedPct": 0.12
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Heal Power +15%, Def +51",
+        "description": "Skill Damage +16%, Cooldown Reduction +14%",
         "statBonuses": {
-          "healPowerBonus": 0.15,
-          "physDef": 51
+          "skillDmgPct": 0.16,
+          "cooldownReductionPct": 0.14
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Cast Speed +30%",
+        "description": "Damage +10%, Heal Power +16%, Cast Speed +6%",
         "statBonuses": {
-          "castSpeedPct": 0.3
+          "damagePct": 0.1,
+          "healPowerBonus": 0.16,
+          "castSpeedPct": 0.06
         }
       },
       "wiki": {
         "wikiDescription": "Halona Set: Lv 90 Luminar (Acolyte) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "acolyte",
@@ -3585,236 +3169,6 @@
           "lv_90",
           "female",
           "main"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
-    "id": "set_holda",
-    "name": "Holda Set",
-    "wiki": {
-      "wikiDescription": "Holda Set: Lv 90 defensive Aegis (Squire) heavy armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "aegis",
-        "female",
-        "gear_set",
-        "guard",
-        "heavy",
-        "lv_90",
-        "squire"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "holda_boots",
-        "kind": "gear",
-        "name": "Holda Sabatons"
-      },
-      {
-        "id": "holda_chest",
-        "kind": "gear",
-        "name": "Holda Cuirass"
-      },
-      {
-        "id": "holda_gloves",
-        "kind": "gear",
-        "name": "Holda Gauntlets"
-      },
-      {
-        "id": "holda_helmet",
-        "kind": "gear",
-        "name": "Holda Helm"
-      },
-      {
-        "id": "holda_legs",
-        "kind": "gear",
-        "name": "Holda Greaves"
-      },
-      {
-        "id": "holda_shoulders",
-        "kind": "gear",
-        "name": "Holda Pauldrons"
-      }
-    ],
-    "data": {
-      "setId": "set_holda",
-      "name": "Holda Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "holda_helmet",
-        "holda_shoulders",
-        "holda_chest",
-        "holda_legs",
-        "holda_gloves",
-        "holda_boots"
-      ],
-      "classLock": [
-        "squire"
-      ],
-      "specLock": [
-        "aegis"
-      ],
-      "gender": "female",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Move Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "blockChance": 0.05,
-          "magicDefPct": 0.07,
-          "moveSpeedPct": 0.1
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%, Attack Speed +12%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05,
-          "attackSpeedPct": 0.12
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Holda Set: Lv 90 defensive Aegis (Squire) heavy armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "squire",
-          "aegis",
-          "heavy",
-          "lv_90",
-          "female",
-          "guard"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
-    "id": "set_holdan",
-    "name": "Holdan Set",
-    "wiki": {
-      "wikiDescription": "Holdan Set: Lv 90 defensive Aegis (Squire) heavy armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "aegis",
-        "gear_set",
-        "guard",
-        "heavy",
-        "lv_90",
-        "male",
-        "squire"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "holdan_boots",
-        "kind": "gear",
-        "name": "Holdan Sabatons"
-      },
-      {
-        "id": "holdan_chest",
-        "kind": "gear",
-        "name": "Holdan Cuirass"
-      },
-      {
-        "id": "holdan_gloves",
-        "kind": "gear",
-        "name": "Holdan Gauntlets"
-      },
-      {
-        "id": "holdan_helmet",
-        "kind": "gear",
-        "name": "Holdan Helm"
-      },
-      {
-        "id": "holdan_legs",
-        "kind": "gear",
-        "name": "Holdan Greaves"
-      },
-      {
-        "id": "holdan_shoulders",
-        "kind": "gear",
-        "name": "Holdan Pauldrons"
-      }
-    ],
-    "data": {
-      "setId": "set_holdan",
-      "name": "Holdan Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "holdan_helmet",
-        "holdan_shoulders",
-        "holdan_chest",
-        "holdan_legs",
-        "holdan_gloves",
-        "holdan_boots"
-      ],
-      "classLock": [
-        "squire"
-      ],
-      "specLock": [
-        "aegis"
-      ],
-      "gender": "male",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Move Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "blockChance": 0.05,
-          "magicDefPct": 0.07,
-          "moveSpeedPct": 0.1
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%, Attack Speed +12%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05,
-          "attackSpeedPct": 0.12
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Holdan Set: Lv 90 defensive Aegis (Squire) heavy armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "squire",
-          "aegis",
-          "heavy",
-          "lv_90",
-          "male",
-          "guard"
         ]
       }
     }
@@ -3894,25 +3248,26 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Cast Speed +10%, Def +26",
+        "description": "INT +15, Cast Speed +10%",
         "statBonuses": {
-          "castSpeedPct": 0.1,
-          "physDef": 26
+          "int": 15,
+          "castSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Skill Damage +10%, Def +35",
+        "description": "Skill Damage +15%, Cooldown Reduction +15%",
         "statBonuses": {
-          "skillDmgPct": 0.1,
-          "physDef": 35
+          "skillDmgPct": 0.15,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +15%",
+        "description": "Cast Speed +10%, Heal Power +10%",
         "statBonuses": {
-          "hpPct": 0.15
+          "castSpeedPct": 0.1,
+          "healPowerBonus": 0.1
         }
       },
       "wiki": {
@@ -4006,25 +3361,26 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Cast Speed +10%, Def +26",
+        "description": "INT +15, Cast Speed +10%",
         "statBonuses": {
-          "castSpeedPct": 0.1,
-          "physDef": 26
+          "int": 15,
+          "castSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Skill Damage +10%, Def +35",
+        "description": "Skill Damage +15%, Cooldown Reduction +15%",
         "statBonuses": {
-          "skillDmgPct": 0.1,
-          "physDef": 35
+          "skillDmgPct": 0.15,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +15%",
+        "description": "Cast Speed +10%, Heal Power +10%",
         "statBonuses": {
-          "hpPct": 0.15
+          "castSpeedPct": 0.1,
+          "healPowerBonus": 0.1
         }
       },
       "wiki": {
@@ -4098,7 +3454,7 @@
       "name": "Judica Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "judica_helmet",
@@ -4118,26 +3474,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +10, STR +10, Def +34",
+        "description": "Max HP +10%, Def +10%",
         "statBonuses": {
-          "int": 10,
-          "str": 10,
-          "physDef": 34
+          "hpPct": 0.1,
+          "defPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Skill Damage +10%, Def +35",
+        "description": "STA +15, Magic Def +10%, Block +10%, Cooldown Reduction +15%",
         "statBonuses": {
-          "skillDmgPct": 0.1,
-          "physDef": 35
+          "sta": 15,
+          "magicDefPct": 0.1,
+          "blockChance": 0.1,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +15%",
+        "description": "Max HP +10%, Damage Reduction +8%, Reflect +10%",
         "statBonuses": {
-          "hpPct": 0.15
+          "hpPct": 0.1,
+          "damageReductionPct": 0.08,
+          "reflectPct": 0.1
         }
       },
       "wiki": {
@@ -4211,7 +3570,7 @@
       "name": "Judicar Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "judicar_helmet",
@@ -4231,26 +3590,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +10, STR +10, Def +34",
+        "description": "Max HP +10%, Def +10%",
         "statBonuses": {
-          "int": 10,
-          "str": 10,
-          "physDef": 34
+          "hpPct": 0.1,
+          "defPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Skill Damage +10%, Def +35",
+        "description": "STA +15, Magic Def +10%, Block +10%, Cooldown Reduction +15%",
         "statBonuses": {
-          "skillDmgPct": 0.1,
-          "physDef": 35
+          "sta": 15,
+          "magicDefPct": 0.1,
+          "blockChance": 0.1,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +15%",
+        "description": "Max HP +10%, Damage Reduction +8%, Reflect +10%",
         "statBonuses": {
-          "hpPct": 0.15
+          "hpPct": 0.1,
+          "damageReductionPct": 0.08,
+          "reflectPct": 0.1
         }
       },
       "wiki": {
@@ -4344,25 +3706,28 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +15, Def +26",
+        "description": "INT +15, Cast Speed +10%",
         "statBonuses": {
           "int": 15,
-          "physDef": 26
+          "castSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Cooldown Reduction +15%, Def +35",
+        "description": "Crit Chance +12%, Skill Damage +15%, Attack +6%",
         "statBonuses": {
-          "cooldownReductionPct": 0.15,
-          "physDef": 35
+          "critChance": 0.12,
+          "skillDmgPct": 0.15,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Cast Speed +15%",
+        "description": "Crit Damage +35%, Crit Chance +6%, Cast Speed +10%",
         "statBonuses": {
-          "castSpeedPct": 0.15
+          "critDamage": 0.35,
+          "critChance": 0.06,
+          "castSpeedPct": 0.1
         }
       },
       "wiki": {
@@ -4456,25 +3821,28 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +15, Def +26",
+        "description": "INT +15, Cast Speed +10%",
         "statBonuses": {
           "int": 15,
-          "physDef": 26
+          "castSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Cooldown Reduction +15%, Def +35",
+        "description": "Crit Chance +12%, Skill Damage +15%, Attack +6%",
         "statBonuses": {
-          "cooldownReductionPct": 0.15,
-          "physDef": 35
+          "critChance": 0.12,
+          "skillDmgPct": 0.15,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Cast Speed +15%",
+        "description": "Crit Damage +35%, Crit Chance +6%, Cast Speed +10%",
         "statBonuses": {
-          "castSpeedPct": 0.15
+          "critDamage": 0.35,
+          "critChance": 0.06,
+          "castSpeedPct": 0.1
         }
       },
       "wiki": {
@@ -4500,7 +3868,7 @@
     "wiki": {
       "wikiDescription": "Oracla Set: Lv 100 Mindweaver (Arcanist) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "arcanist",
         "female",
@@ -4568,34 +3936,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Cast Speed +15%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Block +10%, Cast Speed +15%, Cooldown Reduction +12%",
         "statBonuses": {
+          "damageReductionPct": 0.05,
+          "blockChance": 0.1,
           "castSpeedPct": 0.15,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "cooldownReductionPct": 0.12
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%",
+        "description": "Max HP +15%, Damage +15%, Skill Damage +15%, Armor Pierce +10%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05
+          "skillDmgPct": 0.15,
+          "armorPierceRatio": 0.1
         }
       },
       "wiki": {
         "wikiDescription": "Oracla Set: Lv 100 Mindweaver (Arcanist) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "arcanist",
@@ -4615,7 +3985,7 @@
     "wiki": {
       "wikiDescription": "Oraclon Set: Lv 100 Mindweaver (Arcanist) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "arcanist",
         "gear_set",
@@ -4683,34 +4053,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Cast Speed +15%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Block +10%, Cast Speed +15%, Cooldown Reduction +12%",
         "statBonuses": {
+          "damageReductionPct": 0.05,
+          "blockChance": 0.1,
           "castSpeedPct": 0.15,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "cooldownReductionPct": 0.12
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%",
+        "description": "Max HP +15%, Damage +15%, Skill Damage +15%, Armor Pierce +10%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05
+          "skillDmgPct": 0.15,
+          "armorPierceRatio": 0.1
         }
       },
       "wiki": {
         "wikiDescription": "Oraclon Set: Lv 100 Mindweaver (Arcanist) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "arcanist",
@@ -4798,25 +4170,27 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +15, Def +29",
+        "description": "INT +15, Cast Speed +10%",
         "statBonuses": {
           "int": 15,
-          "physDef": 29
+          "castSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Cooldown Reduction +15%, Def +42",
+        "description": "Crit Chance +15%, Skill Damage +15%, Attack +8%",
         "statBonuses": {
-          "cooldownReductionPct": 0.15,
-          "physDef": 42
+          "critChance": 0.15,
+          "skillDmgPct": 0.15,
+          "atkPct": 0.08
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Cast Speed +15%",
+        "description": "Crit Damage +30%, Cast Speed +10%",
         "statBonuses": {
-          "castSpeedPct": 0.15
+          "critDamage": 0.3,
+          "castSpeedPct": 0.1
         }
       },
       "wiki": {
@@ -4910,25 +4284,27 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +15, Def +29",
+        "description": "INT +15, Cast Speed +10%",
         "statBonuses": {
           "int": 15,
-          "physDef": 29
+          "castSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Cooldown Reduction +15%, Def +42",
+        "description": "Crit Chance +15%, Skill Damage +15%, Attack +8%",
         "statBonuses": {
-          "cooldownReductionPct": 0.15,
-          "physDef": 42
+          "critChance": 0.15,
+          "skillDmgPct": 0.15,
+          "atkPct": 0.08
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Cast Speed +15%",
+        "description": "Crit Damage +30%, Cast Speed +10%",
         "statBonuses": {
-          "castSpeedPct": 0.15
+          "critDamage": 0.3,
+          "castSpeedPct": 0.1
         }
       },
       "wiki": {
@@ -4954,7 +4330,7 @@
     "wiki": {
       "wikiDescription": "Psiona Set: Lv 90 Mindweaver (Arcanist) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "arcanist",
         "female",
@@ -5002,7 +4378,7 @@
       "name": "Psiona Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "psiona_helmet",
@@ -5022,31 +4398,34 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +22, Def +37",
+        "description": "INT +18, Cast Speed +12%",
         "statBonuses": {
-          "int": 22,
-          "physDef": 37
+          "int": 18,
+          "castSpeedPct": 0.12
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Cooldown Reduction +17.5%, Def +51",
+        "description": "Cooldown Reduction +10%, Skill Damage +16%, Attack +6%",
         "statBonuses": {
-          "cooldownReductionPct": 0.175,
-          "physDef": 51
+          "cooldownReductionPct": 0.1,
+          "skillDmgPct": 0.16,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Cast Speed +20%",
+        "description": "Damage +10%, Crit Damage +24%, Armor Pierce +8%",
         "statBonuses": {
-          "castSpeedPct": 0.2
+          "damagePct": 0.1,
+          "critDamage": 0.24,
+          "armorPierceRatio": 0.08
         }
       },
       "wiki": {
         "wikiDescription": "Psiona Set: Lv 90 Mindweaver (Arcanist) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "arcanist",
@@ -5066,7 +4445,7 @@
     "wiki": {
       "wikiDescription": "Psionar Set: Lv 90 Mindweaver (Arcanist) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "arcanist",
         "gear_set",
@@ -5114,7 +4493,7 @@
       "name": "Psionar Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "psionar_helmet",
@@ -5134,31 +4513,34 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +22, Def +37",
+        "description": "INT +18, Cast Speed +12%",
         "statBonuses": {
-          "int": 22,
-          "physDef": 37
+          "int": 18,
+          "castSpeedPct": 0.12
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Cooldown Reduction +17.5%, Def +51",
+        "description": "Cooldown Reduction +10%, Skill Damage +16%, Attack +6%",
         "statBonuses": {
-          "cooldownReductionPct": 0.175,
-          "physDef": 51
+          "cooldownReductionPct": 0.1,
+          "skillDmgPct": 0.16,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Cast Speed +20%",
+        "description": "Damage +10%, Crit Damage +24%, Armor Pierce +8%",
         "statBonuses": {
-          "castSpeedPct": 0.2
+          "damagePct": 0.1,
+          "critDamage": 0.24,
+          "armorPierceRatio": 0.08
         }
       },
       "wiki": {
         "wikiDescription": "Psionar Set: Lv 90 Mindweaver (Arcanist) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "arcanist",
@@ -5178,7 +4560,7 @@
     "wiki": {
       "wikiDescription": "Quarra Set: Lv 90 Wayfinder (Scout) medium armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "female",
         "gear_set",
@@ -5226,7 +4608,7 @@
       "name": "Quarra Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "quarra_helmet",
@@ -5246,32 +4628,34 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "DEX +22, Def +37",
+        "description": "DEX +18, Crit Chance +10%",
         "statBonuses": {
-          "dex": 22,
-          "physDef": 37
+          "dex": 18,
+          "critChance": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Crit Chance +15%, Def +51",
+        "description": "Attack Speed +12%, Skill Damage +14%, Attack +6%",
         "statBonuses": {
-          "critChance": 0.15,
-          "physDef": 51
+          "attackSpeedPct": 0.12,
+          "skillDmgPct": 0.14,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Damage +45%, Attack Speed +20%",
+        "description": "Damage +10%, Crit Damage +28%, Armor Pierce +8%",
         "statBonuses": {
-          "critDamage": 0.45,
-          "attackSpeedPct": 0.2
+          "damagePct": 0.1,
+          "critDamage": 0.28,
+          "armorPierceRatio": 0.08
         }
       },
       "wiki": {
         "wikiDescription": "Quarra Set: Lv 90 Wayfinder (Scout) medium armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "scout",
@@ -5291,7 +4675,7 @@
     "wiki": {
       "wikiDescription": "Quarrin Set: Lv 90 Wayfinder (Scout) medium armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "gear_set",
         "lv_90",
@@ -5339,7 +4723,7 @@
       "name": "Quarrin Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "quarrin_helmet",
@@ -5359,32 +4743,34 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "DEX +22, Def +37",
+        "description": "DEX +18, Crit Chance +10%",
         "statBonuses": {
-          "dex": 22,
-          "physDef": 37
+          "dex": 18,
+          "critChance": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Crit Chance +15%, Def +51",
+        "description": "Attack Speed +12%, Skill Damage +14%, Attack +6%",
         "statBonuses": {
-          "critChance": 0.15,
-          "physDef": 51
+          "attackSpeedPct": 0.12,
+          "skillDmgPct": 0.14,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Damage +45%, Attack Speed +20%",
+        "description": "Damage +10%, Crit Damage +28%, Armor Pierce +8%",
         "statBonuses": {
-          "critDamage": 0.45,
-          "attackSpeedPct": 0.2
+          "damagePct": 0.1,
+          "critDamage": 0.28,
+          "armorPierceRatio": 0.08
         }
       },
       "wiki": {
         "wikiDescription": "Quarrin Set: Lv 90 Wayfinder (Scout) medium armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "scout",
@@ -5452,7 +4838,7 @@
       "name": "Rampar Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "rampar_helmet",
@@ -5472,26 +4858,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Accuracy +15%, Def +39",
+        "description": "Max HP +10%, Def +10%",
         "statBonuses": {
-          "accuracyPct": 0.15,
-          "physDef": 39
+          "hpPct": 0.1,
+          "defPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Move Speed +10%, Def +39",
+        "description": "STA +15, Magic Def +10%, Block +10%, Cooldown Reduction +15%",
         "statBonuses": {
-          "physDef": 39,
-          "moveSpeedPct": 0.1
+          "sta": 15,
+          "magicDefPct": 0.1,
+          "blockChance": 0.1,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Chance +15%, Attack Speed +9%",
+        "description": "Max HP +10%, Damage Reduction +8%, Reflect +12%",
         "statBonuses": {
-          "critChance": 0.15,
-          "attackSpeedPct": 0.09
+          "hpPct": 0.1,
+          "damageReductionPct": 0.08,
+          "reflectPct": 0.12
         }
       },
       "wiki": {
@@ -5565,7 +4954,7 @@
       "name": "Ramparra Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "ramparra_helmet",
@@ -5585,26 +4974,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Accuracy +15%, Def +39",
+        "description": "Max HP +10%, Def +10%",
         "statBonuses": {
-          "accuracyPct": 0.15,
-          "physDef": 39
+          "hpPct": 0.1,
+          "defPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Move Speed +10%, Def +39",
+        "description": "STA +15, Magic Def +10%, Block +10%, Cooldown Reduction +15%",
         "statBonuses": {
-          "physDef": 39,
-          "moveSpeedPct": 0.1
+          "sta": 15,
+          "magicDefPct": 0.1,
+          "blockChance": 0.1,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Chance +15%, Attack Speed +9%",
+        "description": "Max HP +10%, Damage Reduction +8%, Reflect +12%",
         "statBonuses": {
-          "critChance": 0.15,
-          "attackSpeedPct": 0.09
+          "hpPct": 0.1,
+          "damageReductionPct": 0.08,
+          "reflectPct": 0.12
         }
       },
       "wiki": {
@@ -5630,7 +5022,7 @@
     "wiki": {
       "wikiDescription": "Ravok Set: Lv 90 Reaver (Squire) heavy armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "gear_set",
         "heavy",
@@ -5678,7 +5070,7 @@
       "name": "Ravok Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "ravok_helmet",
@@ -5698,32 +5090,34 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "STR +22, Def +46",
+        "description": "STR +18, Attack Speed +10%",
         "statBonuses": {
-          "str": 22,
-          "physDef": 46
+          "str": 18,
+          "attackSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Move Speed +15%, Def +53",
+        "description": "Crit Chance +14%, Skill Damage +12%, Attack +6%",
         "statBonuses": {
-          "physDef": 53,
-          "moveSpeedPct": 0.15
+          "critChance": 0.14,
+          "skillDmgPct": 0.12,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Chance +20%, Attack Speed +12%",
+        "description": "Damage +10%, Crit Damage +30%, Armor Pierce +8%",
         "statBonuses": {
-          "critChance": 0.2,
-          "attackSpeedPct": 0.12
+          "damagePct": 0.1,
+          "critDamage": 0.3,
+          "armorPierceRatio": 0.08
         }
       },
       "wiki": {
         "wikiDescription": "Ravok Set: Lv 90 Reaver (Squire) heavy armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "squire",
@@ -5743,7 +5137,7 @@
     "wiki": {
       "wikiDescription": "Ravoka Set: Lv 90 Reaver (Squire) heavy armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "female",
         "gear_set",
@@ -5791,7 +5185,7 @@
       "name": "Ravoka Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "ravoka_helmet",
@@ -5811,32 +5205,34 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "STR +22, Def +46",
+        "description": "STR +18, Attack Speed +10%",
         "statBonuses": {
-          "str": 22,
-          "physDef": 46
+          "str": 18,
+          "attackSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Move Speed +15%, Def +53",
+        "description": "Crit Chance +14%, Skill Damage +12%, Attack +6%",
         "statBonuses": {
-          "physDef": 53,
-          "moveSpeedPct": 0.15
+          "critChance": 0.14,
+          "skillDmgPct": 0.12,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Chance +20%, Attack Speed +12%",
+        "description": "Damage +10%, Crit Damage +30%, Armor Pierce +8%",
         "statBonuses": {
-          "critChance": 0.2,
-          "attackSpeedPct": 0.12
+          "damagePct": 0.1,
+          "critDamage": 0.3,
+          "armorPierceRatio": 0.08
         }
       },
       "wiki": {
         "wikiDescription": "Ravoka Set: Lv 90 Reaver (Squire) heavy armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "squire",
@@ -5856,7 +5252,7 @@
     "wiki": {
       "wikiDescription": "Refracta Set: Lv 90 Prismancer (Arcanist) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "arcanist",
         "female",
@@ -5904,7 +5300,7 @@
       "name": "Refracta Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "refracta_helmet",
@@ -5924,31 +5320,34 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +22, Def +39",
+        "description": "INT +18, Cast Speed +12%",
         "statBonuses": {
-          "int": 22,
-          "physDef": 39
+          "int": 18,
+          "castSpeedPct": 0.12
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Move Speed +10%, Def +51",
+        "description": "Crit Chance +12%, Skill Damage +14%, Attack +6%",
         "statBonuses": {
-          "moveSpeedPct": 0.1,
-          "physDef": 51
+          "critChance": 0.12,
+          "skillDmgPct": 0.14,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Cast Speed +20%",
+        "description": "Damage +10%, Crit Damage +24%, Cast Speed +6%",
         "statBonuses": {
-          "castSpeedPct": 0.2
+          "damagePct": 0.1,
+          "critDamage": 0.24,
+          "castSpeedPct": 0.06
         }
       },
       "wiki": {
         "wikiDescription": "Refracta Set: Lv 90 Prismancer (Arcanist) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "arcanist",
@@ -5968,7 +5367,7 @@
     "wiki": {
       "wikiDescription": "Refractor Set: Lv 90 Prismancer (Arcanist) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "arcanist",
         "gear_set",
@@ -6016,7 +5415,7 @@
       "name": "Refractor Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "refractor_helmet",
@@ -6036,31 +5435,34 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "INT +22, Def +39",
+        "description": "INT +18, Cast Speed +12%",
         "statBonuses": {
-          "int": 22,
-          "physDef": 39
+          "int": 18,
+          "castSpeedPct": 0.12
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Move Speed +10%, Def +51",
+        "description": "Crit Chance +12%, Skill Damage +14%, Attack +6%",
         "statBonuses": {
-          "moveSpeedPct": 0.1,
-          "physDef": 51
+          "critChance": 0.12,
+          "skillDmgPct": 0.14,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Cast Speed +20%",
+        "description": "Damage +10%, Crit Damage +24%, Cast Speed +6%",
         "statBonuses": {
-          "castSpeedPct": 0.2
+          "damagePct": 0.1,
+          "critDamage": 0.24,
+          "castSpeedPct": 0.06
         }
       },
       "wiki": {
         "wikiDescription": "Refractor Set: Lv 90 Prismancer (Arcanist) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "arcanist",
@@ -6128,7 +5530,7 @@
       "name": "Revera Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "revera_helmet",
@@ -6148,25 +5550,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Cast Speed +8%, Def +57",
+        "description": "Max HP +10%, Magic Def +10%",
         "statBonuses": {
-          "castSpeedPct": 0.08,
-          "physDef": 57
+          "hpPct": 0.1,
+          "magicDefPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Reflect +10%, Def +53",
+        "description": "STA +15, Def +8%, Block +8%, Cooldown Reduction +15%",
         "statBonuses": {
-          "reflectPct": 0.1,
-          "physDef": 53
+          "sta": 15,
+          "defPct": 0.08,
+          "blockChance": 0.08,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +15%",
+        "description": "Max HP +10%, Damage Reduction +8%, Reflect +12%",
         "statBonuses": {
-          "hpPct": 0.15
+          "hpPct": 0.1,
+          "damageReductionPct": 0.08,
+          "reflectPct": 0.12
         }
       },
       "wiki": {
@@ -6240,7 +5646,7 @@
       "name": "Reverin Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "reverin_helmet",
@@ -6260,25 +5666,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Cast Speed +8%, Def +57",
+        "description": "Max HP +10%, Magic Def +10%",
         "statBonuses": {
-          "castSpeedPct": 0.08,
-          "physDef": 57
+          "hpPct": 0.1,
+          "magicDefPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Reflect +10%, Def +53",
+        "description": "STA +15, Def +8%, Block +8%, Cooldown Reduction +15%",
         "statBonuses": {
-          "reflectPct": 0.1,
-          "physDef": 53
+          "sta": 15,
+          "defPct": 0.08,
+          "blockChance": 0.08,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +15%",
+        "description": "Max HP +10%, Damage Reduction +8%, Reflect +12%",
         "statBonuses": {
-          "hpPct": 0.15
+          "hpPct": 0.1,
+          "damageReductionPct": 0.08,
+          "reflectPct": 0.12
         }
       },
       "wiki": {
@@ -6520,7 +5930,7 @@
     "wiki": {
       "wikiDescription": "Ruinar Set: Lv 100 Reaver (Squire) heavy armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "gear_set",
         "heavy",
@@ -6588,37 +5998,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Dodge +10%, Crit Chance +10%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Block +10%, Crit Chance +12%, Attack Speed +12%",
         "statBonuses": {
-          "dodgeChance": 0.1,
-          "critChance": 0.1,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "blockChance": 0.1,
+          "critChance": 0.12,
+          "attackSpeedPct": 0.12
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%, Skill Damage +5%, Armor Pierce +10%",
+        "description": "Max HP +15%, Damage +15%, Armor Pierce +12%, Crit Damage +25%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05,
-          "skillDmgPct": 0.05,
-          "armorPierceRatio": 0.1
+          "armorPierceRatio": 0.12,
+          "critDamage": 0.25
         }
       },
       "wiki": {
         "wikiDescription": "Ruinar Set: Lv 100 Reaver (Squire) heavy armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "squire",
@@ -6638,7 +6047,7 @@
     "wiki": {
       "wikiDescription": "Ruinara Set: Lv 100 Reaver (Squire) heavy armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "female",
         "gear_set",
@@ -6706,37 +6115,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Dodge +10%, Crit Chance +10%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Block +10%, Crit Chance +12%, Attack Speed +12%",
         "statBonuses": {
-          "dodgeChance": 0.1,
-          "critChance": 0.1,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "blockChance": 0.1,
+          "critChance": 0.12,
+          "attackSpeedPct": 0.12
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%, Skill Damage +5%, Armor Pierce +10%",
+        "description": "Max HP +15%, Damage +15%, Armor Pierce +12%, Crit Damage +25%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05,
-          "skillDmgPct": 0.05,
-          "armorPierceRatio": 0.1
+          "armorPierceRatio": 0.12,
+          "critDamage": 0.25
         }
       },
       "wiki": {
         "wikiDescription": "Ruinara Set: Lv 100 Reaver (Squire) heavy armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "squire",
@@ -6751,242 +6159,12 @@
   },
   {
     "kind": "gear_set",
-    "id": "set_scarra",
-    "name": "Scarra Set",
-    "wiki": {
-      "wikiDescription": "Scarra Set: Lv 90 defensive Reaver (Squire) heavy armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "female",
-        "gear_set",
-        "guard",
-        "heavy",
-        "lv_90",
-        "reaver",
-        "squire"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "scarra_boots",
-        "kind": "gear",
-        "name": "Scarra Sabatons"
-      },
-      {
-        "id": "scarra_chest",
-        "kind": "gear",
-        "name": "Scarra Cuirass"
-      },
-      {
-        "id": "scarra_gloves",
-        "kind": "gear",
-        "name": "Scarra Gauntlets"
-      },
-      {
-        "id": "scarra_helmet",
-        "kind": "gear",
-        "name": "Scarra Helm"
-      },
-      {
-        "id": "scarra_legs",
-        "kind": "gear",
-        "name": "Scarra Greaves"
-      },
-      {
-        "id": "scarra_shoulders",
-        "kind": "gear",
-        "name": "Scarra Pauldrons"
-      }
-    ],
-    "data": {
-      "setId": "set_scarra",
-      "name": "Scarra Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "scarra_helmet",
-        "scarra_shoulders",
-        "scarra_chest",
-        "scarra_legs",
-        "scarra_gloves",
-        "scarra_boots"
-      ],
-      "classLock": [
-        "squire"
-      ],
-      "specLock": [
-        "reaver"
-      ],
-      "gender": "female",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Move Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "blockChance": 0.05,
-          "magicDefPct": 0.07,
-          "moveSpeedPct": 0.1
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%, Attack Speed +12%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05,
-          "attackSpeedPct": 0.12
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Scarra Set: Lv 90 defensive Reaver (Squire) heavy armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "squire",
-          "reaver",
-          "heavy",
-          "lv_90",
-          "female",
-          "guard"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
-    "id": "set_scarron",
-    "name": "Scarron Set",
-    "wiki": {
-      "wikiDescription": "Scarron Set: Lv 90 defensive Reaver (Squire) heavy armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "gear_set",
-        "guard",
-        "heavy",
-        "lv_90",
-        "male",
-        "reaver",
-        "squire"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "scarron_boots",
-        "kind": "gear",
-        "name": "Scarron Sabatons"
-      },
-      {
-        "id": "scarron_chest",
-        "kind": "gear",
-        "name": "Scarron Cuirass"
-      },
-      {
-        "id": "scarron_gloves",
-        "kind": "gear",
-        "name": "Scarron Gauntlets"
-      },
-      {
-        "id": "scarron_helmet",
-        "kind": "gear",
-        "name": "Scarron Helm"
-      },
-      {
-        "id": "scarron_legs",
-        "kind": "gear",
-        "name": "Scarron Greaves"
-      },
-      {
-        "id": "scarron_shoulders",
-        "kind": "gear",
-        "name": "Scarron Pauldrons"
-      }
-    ],
-    "data": {
-      "setId": "set_scarron",
-      "name": "Scarron Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "scarron_helmet",
-        "scarron_shoulders",
-        "scarron_chest",
-        "scarron_legs",
-        "scarron_gloves",
-        "scarron_boots"
-      ],
-      "classLock": [
-        "squire"
-      ],
-      "specLock": [
-        "reaver"
-      ],
-      "gender": "male",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Move Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "blockChance": 0.05,
-          "magicDefPct": 0.07,
-          "moveSpeedPct": 0.1
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%, Attack Speed +12%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05,
-          "attackSpeedPct": 0.12
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Scarron Set: Lv 90 defensive Reaver (Squire) heavy armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "squire",
-          "reaver",
-          "heavy",
-          "lv_90",
-          "male",
-          "guard"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
     "id": "set_solara",
     "name": "Solara Set",
     "wiki": {
       "wikiDescription": "Solara Set: Lv 100 Luminar (Acolyte) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "acolyte",
         "female",
@@ -7054,35 +6232,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +6%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.06,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Cast Speed +10%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +6%, Block +10%, Cast Speed +15%, Heal Power +15%",
         "statBonuses": {
-          "castSpeedPct": 0.1,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.06,
+          "blockChance": 0.1,
+          "castSpeedPct": 0.15,
+          "healPowerBonus": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%, Heal Power +10%",
+        "description": "Max HP +15%, Damage +15%, Heal Power +10%, Cooldown Reduction +12%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05,
-          "healPowerBonus": 0.1
+          "healPowerBonus": 0.1,
+          "cooldownReductionPct": 0.12
         }
       },
       "wiki": {
         "wikiDescription": "Solara Set: Lv 100 Luminar (Acolyte) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "acolyte",
@@ -7102,7 +6281,7 @@
     "wiki": {
       "wikiDescription": "Solaran Set: Lv 100 Luminar (Acolyte) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "acolyte",
         "gear_set",
@@ -7170,35 +6349,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +6%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.06,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Cast Speed +10%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +6%, Block +10%, Cast Speed +15%, Heal Power +15%",
         "statBonuses": {
-          "castSpeedPct": 0.1,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.06,
+          "blockChance": 0.1,
+          "castSpeedPct": 0.15,
+          "healPowerBonus": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%, Heal Power +10%",
+        "description": "Max HP +15%, Damage +15%, Heal Power +10%, Cooldown Reduction +12%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05,
-          "healPowerBonus": 0.1
+          "healPowerBonus": 0.1,
+          "cooldownReductionPct": 0.12
         }
       },
       "wiki": {
         "wikiDescription": "Solaran Set: Lv 100 Luminar (Acolyte) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "acolyte",
@@ -7218,7 +6398,7 @@
     "wiki": {
       "wikiDescription": "Spectra Set: Lv 100 Prismancer (Arcanist) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "arcanist",
         "female",
@@ -7286,34 +6466,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Cast Speed +15%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Block +10%, Cast Speed +15%, Skill Damage +12%",
         "statBonuses": {
+          "damageReductionPct": 0.05,
+          "blockChance": 0.1,
           "castSpeedPct": 0.15,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "skillDmgPct": 0.12
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%",
+        "description": "Max HP +15%, Damage +15%, Crit Chance +10%, Crit Damage +20%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05
+          "critChance": 0.1,
+          "critDamage": 0.2
         }
       },
       "wiki": {
         "wikiDescription": "Spectra Set: Lv 100 Prismancer (Arcanist) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "arcanist",
@@ -7333,7 +6515,7 @@
     "wiki": {
       "wikiDescription": "Spectran Set: Lv 100 Prismancer (Arcanist) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "arcanist",
         "gear_set",
@@ -7401,34 +6583,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Cast Speed +15%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Block +10%, Cast Speed +15%, Skill Damage +12%",
         "statBonuses": {
+          "damageReductionPct": 0.05,
+          "blockChance": 0.1,
           "castSpeedPct": 0.15,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "skillDmgPct": 0.12
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%",
+        "description": "Max HP +15%, Damage +15%, Crit Chance +10%, Crit Damage +20%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05
+          "critChance": 0.1,
+          "critDamage": 0.2
         }
       },
       "wiki": {
         "wikiDescription": "Spectran Set: Lv 100 Prismancer (Arcanist) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "arcanist",
@@ -7496,7 +6680,7 @@
       "name": "Sundera Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "sundera_helmet",
@@ -7516,27 +6700,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Accuracy +10%, Def +41",
+        "description": "Max HP +10%, Def +8%",
         "statBonuses": {
-          "accuracyPct": 0.1,
-          "physDef": 41
+          "hpPct": 0.1,
+          "defPct": 0.08
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Crit Chance +10%, Def +45",
+        "description": "STA +15, Magic Def +8%, Block +10%, Cooldown Reduction +15%",
         "statBonuses": {
-          "critChance": 0.1,
-          "physDef": 45
+          "sta": 15,
+          "magicDefPct": 0.08,
+          "blockChance": 0.1,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "STR +15, Crit Chance +5%, Attack Speed +9%",
+        "description": "Max HP +10%, Damage Reduction +8%, Reflect +10%",
         "statBonuses": {
-          "str": 15,
-          "critChance": 0.05,
-          "attackSpeedPct": 0.09
+          "hpPct": 0.1,
+          "damageReductionPct": 0.08,
+          "reflectPct": 0.1
         }
       },
       "wiki": {
@@ -7610,7 +6796,7 @@
       "name": "Sunderan Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "sunderan_helmet",
@@ -7630,27 +6816,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Accuracy +10%, Def +41",
+        "description": "Max HP +10%, Def +8%",
         "statBonuses": {
-          "accuracyPct": 0.1,
-          "physDef": 41
+          "hpPct": 0.1,
+          "defPct": 0.08
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Crit Chance +10%, Def +45",
+        "description": "STA +15, Magic Def +8%, Block +10%, Cooldown Reduction +15%",
         "statBonuses": {
-          "critChance": 0.1,
-          "physDef": 45
+          "sta": 15,
+          "magicDefPct": 0.08,
+          "blockChance": 0.1,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "STR +15, Crit Chance +5%, Attack Speed +9%",
+        "description": "Max HP +10%, Damage Reduction +8%, Reflect +10%",
         "statBonuses": {
-          "str": 15,
-          "critChance": 0.05,
-          "attackSpeedPct": 0.09
+          "hpPct": 0.1,
+          "damageReductionPct": 0.08,
+          "reflectPct": 0.1
         }
       },
       "wiki": {
@@ -7724,7 +6912,7 @@
       "name": "Swifta Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "swifta_helmet",
@@ -7744,26 +6932,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Accuracy +15%, Def +34",
+        "description": "Max HP +10%, Def +8%",
         "statBonuses": {
-          "accuracyPct": 0.15,
-          "physDef": 34
+          "hpPct": 0.1,
+          "defPct": 0.08
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "STR +15, Def +43",
+        "description": "STA +15, Magic Def +8%, Block +8%, Cooldown Reduction +15%",
         "statBonuses": {
-          "str": 15,
-          "physDef": 43
+          "sta": 15,
+          "magicDefPct": 0.08,
+          "blockChance": 0.08,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Damage +30%, Attack Speed +15%",
+        "description": "Max HP +8%, Damage Reduction +8%, Dodge +8%",
         "statBonuses": {
-          "critDamage": 0.3,
-          "attackSpeedPct": 0.15
+          "hpPct": 0.08,
+          "damageReductionPct": 0.08,
+          "dodgeChance": 0.08
         }
       },
       "wiki": {
@@ -7837,7 +7028,7 @@
       "name": "Swiftan Set",
       "levelRange": [
         75,
-        89
+        99
       ],
       "pieceBaseIds": [
         "swiftan_helmet",
@@ -7857,26 +7048,29 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Accuracy +15%, Def +34",
+        "description": "Max HP +10%, Def +8%",
         "statBonuses": {
-          "accuracyPct": 0.15,
-          "physDef": 34
+          "hpPct": 0.1,
+          "defPct": 0.08
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "STR +15, Def +43",
+        "description": "STA +15, Magic Def +8%, Block +8%, Cooldown Reduction +15%",
         "statBonuses": {
-          "str": 15,
-          "physDef": 43
+          "sta": 15,
+          "magicDefPct": 0.08,
+          "blockChance": 0.08,
+          "cooldownReductionPct": 0.15
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Damage +30%, Attack Speed +15%",
+        "description": "Max HP +8%, Damage Reduction +8%, Dodge +8%",
         "statBonuses": {
-          "critDamage": 0.3,
-          "attackSpeedPct": 0.15
+          "hpPct": 0.08,
+          "damageReductionPct": 0.08,
+          "dodgeChance": 0.08
         }
       },
       "wiki": {
@@ -7902,7 +7096,7 @@
     "wiki": {
       "wikiDescription": "Tempesta Set: Lv 90 Zephyr (Scout) medium armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "female",
         "gear_set",
@@ -7950,7 +7144,7 @@
       "name": "Tempesta Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "tempesta_helmet",
@@ -7970,32 +7164,34 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Move Speed +10%, Def +37",
+        "description": "DEX +18, Attack Speed +12%",
         "statBonuses": {
-          "physDef": 37,
-          "moveSpeedPct": 0.1
+          "dex": 18,
+          "attackSpeedPct": 0.12
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Crit Chance +15%, Def +51",
+        "description": "Crit Chance +12%, Skill Damage +12%, Attack +6%",
         "statBonuses": {
-          "critChance": 0.15,
-          "physDef": 51
+          "critChance": 0.12,
+          "skillDmgPct": 0.12,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Damage +40%, Attack Speed +20%",
+        "description": "Damage +10%, Crit Damage +30%, Armor Pierce +8%",
         "statBonuses": {
-          "critDamage": 0.4,
-          "attackSpeedPct": 0.2
+          "damagePct": 0.1,
+          "critDamage": 0.3,
+          "armorPierceRatio": 0.08
         }
       },
       "wiki": {
         "wikiDescription": "Tempesta Set: Lv 90 Zephyr (Scout) medium armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "scout",
@@ -8015,7 +7211,7 @@
     "wiki": {
       "wikiDescription": "Tempestor Set: Lv 90 Zephyr (Scout) medium armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "gear_set",
         "lv_90",
@@ -8063,7 +7259,7 @@
       "name": "Tempestor Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "tempestor_helmet",
@@ -8083,32 +7279,34 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Move Speed +10%, Def +37",
+        "description": "DEX +18, Attack Speed +12%",
         "statBonuses": {
-          "physDef": 37,
-          "moveSpeedPct": 0.1
+          "dex": 18,
+          "attackSpeedPct": 0.12
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Crit Chance +15%, Def +51",
+        "description": "Crit Chance +12%, Skill Damage +12%, Attack +6%",
         "statBonuses": {
-          "critChance": 0.15,
-          "physDef": 51
+          "critChance": 0.12,
+          "skillDmgPct": 0.12,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Damage +40%, Attack Speed +20%",
+        "description": "Damage +10%, Crit Damage +30%, Armor Pierce +8%",
         "statBonuses": {
-          "critDamage": 0.4,
-          "attackSpeedPct": 0.2
+          "damagePct": 0.1,
+          "critDamage": 0.3,
+          "armorPierceRatio": 0.08
         }
       },
       "wiki": {
         "wikiDescription": "Tempestor Set: Lv 90 Zephyr (Scout) medium armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "scout",
@@ -8339,236 +7537,6 @@
   },
   {
     "kind": "gear_set",
-    "id": "set_thornwal",
-    "name": "Thornwal Set",
-    "wiki": {
-      "wikiDescription": "Thornwal Set: Lv 90 defensive Wayfinder (Scout) medium armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "gear_set",
-        "guard",
-        "lv_90",
-        "male",
-        "medium",
-        "scout",
-        "wayfinder"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "thornwal_boots",
-        "kind": "gear",
-        "name": "Thornwal Boots"
-      },
-      {
-        "id": "thornwal_chest",
-        "kind": "gear",
-        "name": "Thornwal Jerkin"
-      },
-      {
-        "id": "thornwal_gloves",
-        "kind": "gear",
-        "name": "Thornwal Grips"
-      },
-      {
-        "id": "thornwal_helmet",
-        "kind": "gear",
-        "name": "Thornwal Hood"
-      },
-      {
-        "id": "thornwal_legs",
-        "kind": "gear",
-        "name": "Thornwal Leggings"
-      },
-      {
-        "id": "thornwal_shoulders",
-        "kind": "gear",
-        "name": "Thornwal Mantle"
-      }
-    ],
-    "data": {
-      "setId": "set_thornwal",
-      "name": "Thornwal Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "thornwal_helmet",
-        "thornwal_shoulders",
-        "thornwal_chest",
-        "thornwal_legs",
-        "thornwal_gloves",
-        "thornwal_boots"
-      ],
-      "classLock": [
-        "scout"
-      ],
-      "specLock": [
-        "wayfinder"
-      ],
-      "gender": "male",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Move Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "blockChance": 0.05,
-          "magicDefPct": 0.07,
-          "moveSpeedPct": 0.1
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%, Attack Speed +20%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05,
-          "attackSpeedPct": 0.2
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Thornwal Set: Lv 90 defensive Wayfinder (Scout) medium armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "scout",
-          "wayfinder",
-          "medium",
-          "lv_90",
-          "male",
-          "guard"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
-    "id": "set_thornwen",
-    "name": "Thornwen Set",
-    "wiki": {
-      "wikiDescription": "Thornwen Set: Lv 90 defensive Wayfinder (Scout) medium armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "female",
-        "gear_set",
-        "guard",
-        "lv_90",
-        "medium",
-        "scout",
-        "wayfinder"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "thornwen_boots",
-        "kind": "gear",
-        "name": "Thornwen Boots"
-      },
-      {
-        "id": "thornwen_chest",
-        "kind": "gear",
-        "name": "Thornwen Jerkin"
-      },
-      {
-        "id": "thornwen_gloves",
-        "kind": "gear",
-        "name": "Thornwen Grips"
-      },
-      {
-        "id": "thornwen_helmet",
-        "kind": "gear",
-        "name": "Thornwen Hood"
-      },
-      {
-        "id": "thornwen_legs",
-        "kind": "gear",
-        "name": "Thornwen Leggings"
-      },
-      {
-        "id": "thornwen_shoulders",
-        "kind": "gear",
-        "name": "Thornwen Mantle"
-      }
-    ],
-    "data": {
-      "setId": "set_thornwen",
-      "name": "Thornwen Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "thornwen_helmet",
-        "thornwen_shoulders",
-        "thornwen_chest",
-        "thornwen_legs",
-        "thornwen_gloves",
-        "thornwen_boots"
-      ],
-      "classLock": [
-        "scout"
-      ],
-      "specLock": [
-        "wayfinder"
-      ],
-      "gender": "female",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Move Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "blockChance": 0.05,
-          "magicDefPct": 0.07,
-          "moveSpeedPct": 0.1
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%, Attack Speed +20%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05,
-          "attackSpeedPct": 0.2
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Thornwen Set: Lv 90 defensive Wayfinder (Scout) medium armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "scout",
-          "wayfinder",
-          "medium",
-          "lv_90",
-          "female",
-          "guard"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
     "id": "set_tida",
     "name": "Tida Set",
     "wiki": {
@@ -8642,25 +7610,28 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Accuracy +15%, Def +27",
+        "description": "STR +15, Attack Speed +10%",
         "statBonuses": {
-          "accuracyPct": 0.15,
-          "physDef": 27
+          "str": 15,
+          "attackSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Cast Speed +15%, Def +29",
+        "description": "Crit Chance +12%, Skill Damage +15%, Attack +6%",
         "statBonuses": {
-          "physDef": 29,
-          "castSpeedPct": 0.15
+          "critChance": 0.12,
+          "skillDmgPct": 0.15,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Chance +15%",
+        "description": "Crit Damage +35%, Crit Chance +6%, Attack Speed +8%",
         "statBonuses": {
-          "critChance": 0.15
+          "critDamage": 0.35,
+          "critChance": 0.06,
+          "attackSpeedPct": 0.08
         }
       },
       "wiki": {
@@ -8754,25 +7725,28 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Accuracy +15%, Def +27",
+        "description": "STR +15, Attack Speed +10%",
         "statBonuses": {
-          "accuracyPct": 0.15,
-          "physDef": 27
+          "str": 15,
+          "attackSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Cast Speed +15%, Def +29",
+        "description": "Crit Chance +12%, Skill Damage +15%, Attack +6%",
         "statBonuses": {
-          "physDef": 29,
-          "castSpeedPct": 0.15
+          "critChance": 0.12,
+          "skillDmgPct": 0.15,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Chance +15%",
+        "description": "Crit Damage +35%, Crit Chance +6%, Attack Speed +8%",
         "statBonuses": {
-          "critChance": 0.15
+          "critDamage": 0.35,
+          "critChance": 0.06,
+          "attackSpeedPct": 0.08
         }
       },
       "wiki": {
@@ -8866,26 +7840,27 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "DEX +15, Def +27",
+        "description": "DEX +15, Crit Chance +10%",
         "statBonuses": {
           "dex": 15,
-          "physDef": 27
+          "critChance": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Skill Damage +10%, Def +37",
+        "description": "Attack Speed +15%, Skill Damage +15%, Attack +8%",
         "statBonuses": {
-          "skillDmgPct": 0.1,
-          "physDef": 37
+          "attackSpeedPct": 0.15,
+          "skillDmgPct": 0.15,
+          "atkPct": 0.08
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +15%, Attack Speed +15%",
+        "description": "Crit Damage +35%, Crit Chance +10%",
         "statBonuses": {
-          "hpPct": 0.15,
-          "attackSpeedPct": 0.15
+          "critDamage": 0.35,
+          "critChance": 0.1
         }
       },
       "wiki": {
@@ -8979,26 +7954,27 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "DEX +15, Def +27",
+        "description": "DEX +15, Crit Chance +10%",
         "statBonuses": {
           "dex": 15,
-          "physDef": 27
+          "critChance": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Skill Damage +10%, Def +37",
+        "description": "Attack Speed +15%, Skill Damage +15%, Attack +8%",
         "statBonuses": {
-          "skillDmgPct": 0.1,
-          "physDef": 37
+          "attackSpeedPct": 0.15,
+          "skillDmgPct": 0.15,
+          "atkPct": 0.08
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +15%, Attack Speed +15%",
+        "description": "Crit Damage +35%, Crit Chance +10%",
         "statBonuses": {
-          "hpPct": 0.15,
-          "attackSpeedPct": 0.15
+          "critDamage": 0.35,
+          "critChance": 0.1
         }
       },
       "wiki": {
@@ -9024,7 +8000,7 @@
     "wiki": {
       "wikiDescription": "Vantor Set: Lv 90 Aegis (Squire) heavy armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "aegis",
         "gear_set",
@@ -9072,7 +8048,7 @@
       "name": "Vantor Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "vantor_helmet",
@@ -9092,32 +8068,33 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Move Speed +20%, Def +44",
+        "description": "STR +18, Attack Speed +10%",
         "statBonuses": {
-          "physDef": 44,
-          "moveSpeedPct": 0.2
+          "str": 18,
+          "attackSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Crit Chance +20%, Def +44",
+        "description": "Crit Chance +14%, Skill Damage +14%",
         "statBonuses": {
-          "critChance": 0.2,
-          "physDef": 44
+          "critChance": 0.14,
+          "skillDmgPct": 0.14
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Damage +25%, Attack Speed +12%",
+        "description": "Damage +10%, Crit Damage +24%, Attack Speed +6%",
         "statBonuses": {
-          "critDamage": 0.25,
-          "attackSpeedPct": 0.12
+          "damagePct": 0.1,
+          "critDamage": 0.24,
+          "attackSpeedPct": 0.06
         }
       },
       "wiki": {
         "wikiDescription": "Vantor Set: Lv 90 Aegis (Squire) heavy armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "squire",
@@ -9137,7 +8114,7 @@
     "wiki": {
       "wikiDescription": "Vantora Set: Lv 90 Aegis (Squire) heavy armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "aegis",
         "female",
@@ -9185,7 +8162,7 @@
       "name": "Vantora Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "vantora_helmet",
@@ -9205,32 +8182,33 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Move Speed +20%, Def +44",
+        "description": "STR +18, Attack Speed +10%",
         "statBonuses": {
-          "physDef": 44,
-          "moveSpeedPct": 0.2
+          "str": 18,
+          "attackSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Crit Chance +20%, Def +44",
+        "description": "Crit Chance +14%, Skill Damage +14%",
         "statBonuses": {
-          "critChance": 0.2,
-          "physDef": 44
+          "critChance": 0.14,
+          "skillDmgPct": 0.14
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Damage +25%, Attack Speed +12%",
+        "description": "Damage +10%, Crit Damage +24%, Attack Speed +6%",
         "statBonuses": {
-          "critDamage": 0.25,
-          "attackSpeedPct": 0.12
+          "damagePct": 0.1,
+          "critDamage": 0.24,
+          "attackSpeedPct": 0.06
         }
       },
       "wiki": {
         "wikiDescription": "Vantora Set: Lv 90 Aegis (Squire) heavy armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Forged in the Steel Watch armories for the wall's sworn defenders.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "squire",
@@ -9245,240 +8223,12 @@
   },
   {
     "kind": "gear_set",
-    "id": "set_veila",
-    "name": "Veila Set",
-    "wiki": {
-      "wikiDescription": "Veila Set: Lv 90 defensive Mindweaver (Arcanist) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "arcanist",
-        "female",
-        "gear_set",
-        "guard",
-        "light",
-        "lv_90",
-        "mindweaver"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "veila_boots",
-        "kind": "gear",
-        "name": "Veila Slippers"
-      },
-      {
-        "id": "veila_chest",
-        "kind": "gear",
-        "name": "Veila Robe"
-      },
-      {
-        "id": "veila_gloves",
-        "kind": "gear",
-        "name": "Veila Gloves"
-      },
-      {
-        "id": "veila_helmet",
-        "kind": "gear",
-        "name": "Veila Circlet"
-      },
-      {
-        "id": "veila_legs",
-        "kind": "gear",
-        "name": "Veila Leggings"
-      },
-      {
-        "id": "veila_shoulders",
-        "kind": "gear",
-        "name": "Veila Shawl"
-      }
-    ],
-    "data": {
-      "setId": "set_veila",
-      "name": "Veila Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "veila_helmet",
-        "veila_shoulders",
-        "veila_chest",
-        "veila_legs",
-        "veila_gloves",
-        "veila_boots"
-      ],
-      "classLock": [
-        "arcanist"
-      ],
-      "specLock": [
-        "mindweaver"
-      ],
-      "gender": "female",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Cast Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "castSpeedPct": 0.1,
-          "blockChance": 0.05,
-          "magicDefPct": 0.07
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Veila Set: Lv 90 defensive Mindweaver (Arcanist) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "arcanist",
-          "mindweaver",
-          "light",
-          "lv_90",
-          "female",
-          "guard"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
-    "id": "set_veilan",
-    "name": "Veilan Set",
-    "wiki": {
-      "wikiDescription": "Veilan Set: Lv 90 defensive Mindweaver (Arcanist) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "arcanist",
-        "gear_set",
-        "guard",
-        "light",
-        "lv_90",
-        "male",
-        "mindweaver"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "veilan_boots",
-        "kind": "gear",
-        "name": "Veilan Slippers"
-      },
-      {
-        "id": "veilan_chest",
-        "kind": "gear",
-        "name": "Veilan Robe"
-      },
-      {
-        "id": "veilan_gloves",
-        "kind": "gear",
-        "name": "Veilan Gloves"
-      },
-      {
-        "id": "veilan_helmet",
-        "kind": "gear",
-        "name": "Veilan Circlet"
-      },
-      {
-        "id": "veilan_legs",
-        "kind": "gear",
-        "name": "Veilan Leggings"
-      },
-      {
-        "id": "veilan_shoulders",
-        "kind": "gear",
-        "name": "Veilan Shawl"
-      }
-    ],
-    "data": {
-      "setId": "set_veilan",
-      "name": "Veilan Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "veilan_helmet",
-        "veilan_shoulders",
-        "veilan_chest",
-        "veilan_legs",
-        "veilan_gloves",
-        "veilan_boots"
-      ],
-      "classLock": [
-        "arcanist"
-      ],
-      "specLock": [
-        "mindweaver"
-      ],
-      "gender": "male",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Cast Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "castSpeedPct": 0.1,
-          "blockChance": 0.05,
-          "magicDefPct": 0.07
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Veilan Set: Lv 90 defensive Mindweaver (Arcanist) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Woven in Runewick's spires with rune-thread that hums under candlewick light.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "arcanist",
-          "mindweaver",
-          "light",
-          "lv_90",
-          "male",
-          "guard"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
     "id": "set_vespar",
     "name": "Vespar Set",
     "wiki": {
       "wikiDescription": "Vespar Set: Lv 100 Wayfinder (Scout) medium armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "gear_set",
         "lv_100",
@@ -9546,36 +8296,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Attack +5%, Armor Pierce +10%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Block +10%, Crit Chance +12%, Armor Pierce +12%",
         "statBonuses": {
-          "atkPct": 0.05,
-          "armorPierceRatio": 0.1,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "blockChance": 0.1,
+          "critChance": 0.12,
+          "armorPierceRatio": 0.12
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%, Crit Damage +10%",
+        "description": "Max HP +15%, Damage +15%, Crit Damage +25%, Attack Speed +10%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05,
-          "critDamage": 0.1
+          "critDamage": 0.25,
+          "attackSpeedPct": 0.1
         }
       },
       "wiki": {
         "wikiDescription": "Vespar Set: Lv 100 Wayfinder (Scout) medium armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "scout",
@@ -9595,7 +8345,7 @@
     "wiki": {
       "wikiDescription": "Vespara Set: Lv 100 Wayfinder (Scout) medium armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-      "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
       "tags": [
         "female",
         "gear_set",
@@ -9663,36 +8413,36 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Max HP +10%",
         "statBonuses": {
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "hpPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Attack +5%, Armor Pierce +10%, Block +5%, Damage Reduction +5%",
+        "description": "Damage Reduction +5%, Block +10%, Crit Chance +12%, Armor Pierce +12%",
         "statBonuses": {
-          "atkPct": 0.05,
-          "armorPierceRatio": 0.1,
-          "blockChance": 0.05,
-          "damageReductionPct": 0.05
+          "damageReductionPct": 0.05,
+          "blockChance": 0.1,
+          "critChance": 0.12,
+          "armorPierceRatio": 0.12
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Max HP +25%, Damage +15%, Damage Reduction +5%, Block +5%, Crit Damage +10%",
+        "description": "Max HP +15%, Damage +15%, Crit Damage +25%, Attack Speed +10%",
         "statBonuses": {
-          "hpPct": 0.25,
+          "hpPct": 0.15,
           "damagePct": 0.15,
-          "damageReductionPct": 0.05,
-          "blockChance": 0.05,
-          "critDamage": 0.1
+          "critDamage": 0.25,
+          "attackSpeedPct": 0.1
         }
       },
       "wiki": {
         "wikiDescription": "Vespara Set: Lv 100 Wayfinder (Scout) medium armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Stitched in Vesperwood from wind-cured hide and dusk-dyed cloth.",
-        "acquisitionSource": "Lv 100+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 90+ Realm Bosses and Lv 95–100 Elites / Sealed Vaults.",
         "tags": [
           "gear_set",
           "scout",
@@ -9701,462 +8451,6 @@
           "lv_100",
           "female",
           "main"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
-    "id": "set_vigila",
-    "name": "Vigila Set",
-    "wiki": {
-      "wikiDescription": "Vigila Set: Lv 90 defensive Luminar (Acolyte) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "acolyte",
-        "female",
-        "gear_set",
-        "guard",
-        "light",
-        "luminar",
-        "lv_90"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "vigila_boots",
-        "kind": "gear",
-        "name": "Vigila Slippers"
-      },
-      {
-        "id": "vigila_chest",
-        "kind": "gear",
-        "name": "Vigila Robe"
-      },
-      {
-        "id": "vigila_gloves",
-        "kind": "gear",
-        "name": "Vigila Gloves"
-      },
-      {
-        "id": "vigila_helmet",
-        "kind": "gear",
-        "name": "Vigila Circlet"
-      },
-      {
-        "id": "vigila_legs",
-        "kind": "gear",
-        "name": "Vigila Leggings"
-      },
-      {
-        "id": "vigila_shoulders",
-        "kind": "gear",
-        "name": "Vigila Shawl"
-      }
-    ],
-    "data": {
-      "setId": "set_vigila",
-      "name": "Vigila Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "vigila_helmet",
-        "vigila_shoulders",
-        "vigila_chest",
-        "vigila_legs",
-        "vigila_gloves",
-        "vigila_boots"
-      ],
-      "classLock": [
-        "acolyte"
-      ],
-      "specLock": [
-        "luminar"
-      ],
-      "gender": "female",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Cast Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "castSpeedPct": 0.1,
-          "blockChance": 0.05,
-          "magicDefPct": 0.07
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Vigila Set: Lv 90 defensive Luminar (Acolyte) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "acolyte",
-          "luminar",
-          "light",
-          "lv_90",
-          "female",
-          "guard"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
-    "id": "set_vigilan",
-    "name": "Vigilan Set",
-    "wiki": {
-      "wikiDescription": "Vigilan Set: Lv 90 defensive Luminar (Acolyte) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "acolyte",
-        "gear_set",
-        "guard",
-        "light",
-        "luminar",
-        "lv_90",
-        "male"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "vigilan_boots",
-        "kind": "gear",
-        "name": "Vigilan Slippers"
-      },
-      {
-        "id": "vigilan_chest",
-        "kind": "gear",
-        "name": "Vigilan Robe"
-      },
-      {
-        "id": "vigilan_gloves",
-        "kind": "gear",
-        "name": "Vigilan Gloves"
-      },
-      {
-        "id": "vigilan_helmet",
-        "kind": "gear",
-        "name": "Vigilan Circlet"
-      },
-      {
-        "id": "vigilan_legs",
-        "kind": "gear",
-        "name": "Vigilan Leggings"
-      },
-      {
-        "id": "vigilan_shoulders",
-        "kind": "gear",
-        "name": "Vigilan Shawl"
-      }
-    ],
-    "data": {
-      "setId": "set_vigilan",
-      "name": "Vigilan Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "vigilan_helmet",
-        "vigilan_shoulders",
-        "vigilan_chest",
-        "vigilan_legs",
-        "vigilan_gloves",
-        "vigilan_boots"
-      ],
-      "classLock": [
-        "acolyte"
-      ],
-      "specLock": [
-        "luminar"
-      ],
-      "gender": "male",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Cast Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "castSpeedPct": 0.1,
-          "blockChance": 0.05,
-          "magicDefPct": 0.07
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Vigilan Set: Lv 90 defensive Luminar (Acolyte) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "acolyte",
-          "luminar",
-          "light",
-          "lv_90",
-          "male",
-          "guard"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
-    "id": "set_wardel",
-    "name": "Wardel Set",
-    "wiki": {
-      "wikiDescription": "Wardel Set: Lv 90 defensive Astralyst (Acolyte) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "acolyte",
-        "astralyst",
-        "gear_set",
-        "guard",
-        "light",
-        "lv_90",
-        "male"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "wardel_boots",
-        "kind": "gear",
-        "name": "Wardel Slippers"
-      },
-      {
-        "id": "wardel_chest",
-        "kind": "gear",
-        "name": "Wardel Robe"
-      },
-      {
-        "id": "wardel_gloves",
-        "kind": "gear",
-        "name": "Wardel Gloves"
-      },
-      {
-        "id": "wardel_helmet",
-        "kind": "gear",
-        "name": "Wardel Circlet"
-      },
-      {
-        "id": "wardel_legs",
-        "kind": "gear",
-        "name": "Wardel Leggings"
-      },
-      {
-        "id": "wardel_shoulders",
-        "kind": "gear",
-        "name": "Wardel Shawl"
-      }
-    ],
-    "data": {
-      "setId": "set_wardel",
-      "name": "Wardel Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "wardel_helmet",
-        "wardel_shoulders",
-        "wardel_chest",
-        "wardel_legs",
-        "wardel_gloves",
-        "wardel_boots"
-      ],
-      "classLock": [
-        "acolyte"
-      ],
-      "specLock": [
-        "astralyst"
-      ],
-      "gender": "male",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Move Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "blockChance": 0.05,
-          "magicDefPct": 0.07,
-          "moveSpeedPct": 0.1
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Wardel Set: Lv 90 defensive Astralyst (Acolyte) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "acolyte",
-          "astralyst",
-          "light",
-          "lv_90",
-          "male",
-          "guard"
-        ]
-      }
-    }
-  },
-  {
-    "kind": "gear_set",
-    "id": "set_wardella",
-    "name": "Wardella Set",
-    "wiki": {
-      "wikiDescription": "Wardella Set: Lv 90 defensive Astralyst (Acolyte) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-      "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-      "tags": [
-        "acolyte",
-        "astralyst",
-        "female",
-        "gear_set",
-        "guard",
-        "light",
-        "lv_90"
-      ]
-    },
-    "resolvedLinks": [
-      {
-        "id": "wardella_boots",
-        "kind": "gear",
-        "name": "Wardella Slippers"
-      },
-      {
-        "id": "wardella_chest",
-        "kind": "gear",
-        "name": "Wardella Robe"
-      },
-      {
-        "id": "wardella_gloves",
-        "kind": "gear",
-        "name": "Wardella Gloves"
-      },
-      {
-        "id": "wardella_helmet",
-        "kind": "gear",
-        "name": "Wardella Circlet"
-      },
-      {
-        "id": "wardella_legs",
-        "kind": "gear",
-        "name": "Wardella Leggings"
-      },
-      {
-        "id": "wardella_shoulders",
-        "kind": "gear",
-        "name": "Wardella Shawl"
-      }
-    ],
-    "data": {
-      "setId": "set_wardella",
-      "name": "Wardella Set",
-      "levelRange": [
-        90,
-        99
-      ],
-      "pieceBaseIds": [
-        "wardella_helmet",
-        "wardella_shoulders",
-        "wardella_chest",
-        "wardella_legs",
-        "wardella_gloves",
-        "wardella_boots"
-      ],
-      "classLock": [
-        "acolyte"
-      ],
-      "specLock": [
-        "astralyst"
-      ],
-      "gender": "female",
-      "variant": "guard",
-      "twoPieceBonus": {
-        "piecesRequired": 2,
-        "description": "Def +7%",
-        "statBonuses": {
-          "defPct": 0.07
-        }
-      },
-      "fourPieceBonus": {
-        "piecesRequired": 4,
-        "description": "Move Speed +10%, Block +5%, Magic Def +7%",
-        "statBonuses": {
-          "blockChance": 0.05,
-          "magicDefPct": 0.07,
-          "moveSpeedPct": 0.1
-        }
-      },
-      "sixPieceBonus": {
-        "piecesRequired": 6,
-        "description": "Max HP +15%, Crit Resist +10%, Block +5%",
-        "statBonuses": {
-          "hpPct": 0.15,
-          "critResist": 0.1,
-          "blockChance": 0.05
-        }
-      },
-      "wiki": {
-        "wikiDescription": "Wardella Set: Lv 90 defensive Astralyst (Acolyte) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
-        "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
-        "tags": [
-          "gear_set",
-          "acolyte",
-          "astralyst",
-          "light",
-          "lv_90",
-          "female",
-          "guard"
         ]
       }
     }
@@ -10250,8 +8544,8 @@
         "piecesRequired": 6,
         "description": "Move Speed +15%, Attack Move Speed +6%",
         "statBonuses": {
-          "attackSpeedPct": 0.06,
-          "moveSpeedPct": 0.15
+          "moveSpeedPct": 0.15,
+          "attackSpeedPct": 0.06
         }
       },
       "wiki": {
@@ -10358,8 +8652,8 @@
         "piecesRequired": 6,
         "description": "Move Speed +15%, Attack Move Speed +6%",
         "statBonuses": {
-          "attackSpeedPct": 0.06,
-          "moveSpeedPct": 0.15
+          "moveSpeedPct": 0.15,
+          "attackSpeedPct": 0.06
         }
       },
       "wiki": {
@@ -10448,9 +8742,9 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Bonus Casts +1, Def +18",
+        "description": "Cooldown Reduction +5%, Def +18",
         "statBonuses": {
-          "bonusCasts": 1,
+          "cooldownReductionPct": 0.05,
           "physDef": 18
         }
       },
@@ -10555,9 +8849,9 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Bonus Casts +1, Def +18",
+        "description": "Cooldown Reduction +5%, Def +18",
         "statBonuses": {
-          "bonusCasts": 1,
+          "cooldownReductionPct": 0.05,
           "physDef": 18
         }
       },
@@ -10598,7 +8892,7 @@
     "wiki": {
       "wikiDescription": "Zenitha Set: Lv 90 Astralyst (Acolyte) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "acolyte",
         "astralyst",
@@ -10646,7 +8940,7 @@
       "name": "Zenitha Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "zenitha_helmet",
@@ -10666,32 +8960,34 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Move Speed +10%, Def +37",
+        "description": "STR +18, Attack Speed +10%",
         "statBonuses": {
-          "physDef": 37,
-          "moveSpeedPct": 0.1
+          "str": 18,
+          "attackSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Crit Chance +20%, Def +51",
+        "description": "Crit Chance +12%, Skill Damage +14%, Attack +6%",
         "statBonuses": {
-          "critChance": 0.2,
-          "physDef": 51
+          "critChance": 0.12,
+          "skillDmgPct": 0.14,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Damage +40%, Cast Speed +10%",
+        "description": "Damage +10%, Crit Damage +28%, Armor Pierce +8%",
         "statBonuses": {
-          "critDamage": 0.4,
-          "castSpeedPct": 0.1
+          "damagePct": 0.1,
+          "critDamage": 0.28,
+          "armorPierceRatio": 0.08
         }
       },
       "wiki": {
         "wikiDescription": "Zenitha Set: Lv 90 Astralyst (Acolyte) light armor set (female), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "acolyte",
@@ -10711,7 +9007,7 @@
     "wiki": {
       "wikiDescription": "Zenithor Set: Lv 90 Astralyst (Acolyte) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
       "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-      "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+      "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
       "tags": [
         "acolyte",
         "astralyst",
@@ -10759,7 +9055,7 @@
       "name": "Zenithor Set",
       "levelRange": [
         90,
-        99
+        90
       ],
       "pieceBaseIds": [
         "zenithor_helmet",
@@ -10779,32 +9075,34 @@
       "variant": "main",
       "twoPieceBonus": {
         "piecesRequired": 2,
-        "description": "Move Speed +10%, Def +37",
+        "description": "STR +18, Attack Speed +10%",
         "statBonuses": {
-          "physDef": 37,
-          "moveSpeedPct": 0.1
+          "str": 18,
+          "attackSpeedPct": 0.1
         }
       },
       "fourPieceBonus": {
         "piecesRequired": 4,
-        "description": "Crit Chance +20%, Def +51",
+        "description": "Crit Chance +12%, Skill Damage +14%, Attack +6%",
         "statBonuses": {
-          "critChance": 0.2,
-          "physDef": 51
+          "critChance": 0.12,
+          "skillDmgPct": 0.14,
+          "atkPct": 0.06
         }
       },
       "sixPieceBonus": {
         "piecesRequired": 6,
-        "description": "Crit Damage +40%, Cast Speed +10%",
+        "description": "Damage +10%, Crit Damage +28%, Armor Pierce +8%",
         "statBonuses": {
-          "critDamage": 0.4,
-          "castSpeedPct": 0.1
+          "damagePct": 0.1,
+          "critDamage": 0.28,
+          "armorPierceRatio": 0.08
         }
       },
       "wiki": {
         "wikiDescription": "Zenithor Set: Lv 90 Astralyst (Acolyte) light armor set (male), 6 pieces with 2/4/6-piece bonuses.",
         "lore": "Blessed under the Sunhaven bells and trimmed in dawn-gold thread.",
-        "acquisitionSource": "Lv 90+ delve drops (more often from bosses, elites and sealed vaults).",
+        "acquisitionSource": "Lv 85+ field, elite, chest, and delve drops (Lv 90–100 non-prestige rare set pool).",
         "tags": [
           "gear_set",
           "acolyte",

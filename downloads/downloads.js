@@ -7,10 +7,35 @@
 
   const FALLBACK_MANIFEST = {
     launcherVersion: '1.1.0',
-    clientVersion: '0.50.0',
+    clientVersion: '0.104.5',
     sizeLabel: '2.5 MB',
     minMacOS: '14.0+',
   };
+
+  // Self-contained mobile nav drawer (decoupled from root site JS)
+  const navToggle = document.getElementById('nav-toggle');
+  const mobileDrawer = document.getElementById('mobile-drawer');
+  if (navToggle && mobileDrawer) {
+    const setDrawerOpen = function (open) {
+      mobileDrawer.classList.toggle('is-open', open);
+      mobileDrawer.setAttribute('aria-hidden', open ? 'false' : 'true');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.body.style.overflow = open ? 'hidden' : '';
+    };
+    navToggle.addEventListener('click', function () {
+      setDrawerOpen(!mobileDrawer.classList.contains('is-open'));
+    });
+    mobileDrawer.querySelectorAll('[data-drawer-close]').forEach(function (el) {
+      el.addEventListener('click', function () {
+        setDrawerOpen(false);
+      });
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && mobileDrawer.classList.contains('is-open')) {
+        setDrawerOpen(false);
+      }
+    });
+  }
 
   const stage = document.getElementById('download-stage');
   const gateCard = stage ? stage.querySelector('.gate-card') : null;
