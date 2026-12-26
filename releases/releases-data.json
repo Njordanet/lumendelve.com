@@ -1,14 +1,62 @@
 {
-  "generatedAt": "2026-12-26T04:40:57.765Z",
-  "latestVersion": "0.106.0",
+  "generatedAt": "2026-12-26T17:00:44.657Z",
+  "latestVersion": "0.107.0",
   "latestDate": "2026-12-26",
-  "totalReleases": 205,
+  "totalReleases": 206,
   "counts": {
     "major": 0,
-    "minor": 106,
+    "minor": 107,
     "patch": 99
   },
   "releases": [
+    {
+      "version": "0.107.0",
+      "build": null,
+      "date": "2026-12-26",
+      "sections": [
+        {
+          "heading": "Improved",
+          "items": [
+            {
+              "lead": "Skills With Real Weight",
+              "text": "Most class skills now have a longer wind-up, up to about 1.1 seconds, before they land. Damage and cooldowns were adjusted so each weapon deals about the same damage over a fight as before. Heals, blocks and movement skills are still instant, and a movement skill can cut a wind-up short."
+            },
+            {
+              "lead": "Effects That Follow Your Weapon",
+              "text": "Skill effects now gather on and trail from the weapon or hands that make them, for all four classes, and go off when the hit lands. You also see other players wind up their skills."
+            },
+            {
+              "lead": "Bigger Two-Handed Swords",
+              "text": "Two-handed swords are 30% larger, with a new basic attack of wide, crossing sweeps that flow into each other."
+            },
+            {
+              "lead": "Wider Dual Sword Skills",
+              "text": "Dual sword skills use the whole body and swing wider, and the biggest skills are calmer and easier to read."
+            },
+            {
+              "lead": "Bow at Rest",
+              "text": "Scouts now hold the bow relaxed at their side while standing."
+            },
+            {
+              "lead": "Shoulders and Toes",
+              "text": "Heroes' shoulders move with their arms, and their feet bend at the toes when they step."
+            }
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "items": [
+            {
+              "text": "An error that could appear when a hero changed gear while a status effect was showing."
+            }
+          ]
+        }
+      ],
+      "type": "minor",
+      "id": "v0.107.0",
+      "itemCount": 7,
+      "headline": "Skills With Real Weight"
+    },
     {
       "version": "0.106.0",
       "build": null,
