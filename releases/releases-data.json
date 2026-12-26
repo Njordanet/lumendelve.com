@@ -1,14 +1,34 @@
 {
-  "generatedAt": "2026-12-26T17:00:44.657Z",
-  "latestVersion": "0.107.0",
+  "generatedAt": "2026-12-26T17:34:25.899Z",
+  "latestVersion": "0.107.1",
   "latestDate": "2026-12-26",
-  "totalReleases": 206,
+  "totalReleases": 207,
   "counts": {
     "major": 0,
     "minor": 107,
-    "patch": 99
+    "patch": 100
   },
   "releases": [
+    {
+      "version": "0.107.1",
+      "build": null,
+      "date": "2026-12-26",
+      "sections": [
+        {
+          "heading": "Fixed",
+          "items": [
+            {
+              "lead": "Other Players' Real Gear",
+              "text": "Players you meet in the field or in a delve now show their own armor, weapons, hair and face, even if you never saw them in town. If they change gear while you are together, you see the change."
+            }
+          ]
+        }
+      ],
+      "type": "patch",
+      "id": "v0.107.1",
+      "itemCount": 1,
+      "headline": "Other Players' Real Gear"
+    },
     {
       "version": "0.107.0",
       "build": null,
