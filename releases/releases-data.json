@@ -1,14 +1,38 @@
 {
-  "generatedAt": "2026-12-26T17:34:25.899Z",
-  "latestVersion": "0.107.1",
+  "generatedAt": "2026-12-26T18:25:18.637Z",
+  "latestVersion": "0.107.2",
   "latestDate": "2026-12-26",
-  "totalReleases": 207,
+  "totalReleases": 208,
   "counts": {
     "major": 0,
     "minor": 107,
-    "patch": 100
+    "patch": 101
   },
   "releases": [
+    {
+      "version": "0.107.2",
+      "build": null,
+      "date": "2026-12-26",
+      "sections": [
+        {
+          "heading": "Fixed",
+          "items": [
+            {
+              "lead": "Bow Handling",
+              "text": "The bow no longer spins around when you switch between your combat stance, running and shooting. Bow skills raise and lower the bow in one clean motion."
+            },
+            {
+              "lead": "Lumen Rod Handling",
+              "text": "The rod stays in the same hold when you start or stop walking, instead of flipping over."
+            }
+          ]
+        }
+      ],
+      "type": "patch",
+      "id": "v0.107.2",
+      "itemCount": 2,
+      "headline": "Bow Handling"
+    },
     {
       "version": "0.107.1",
       "build": null,
