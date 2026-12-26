@@ -1,14 +1,74 @@
 {
-  "generatedAt": "2026-12-25T18:06:44.715Z",
-  "latestVersion": "0.105.1",
-  "latestDate": "2026-12-25",
-  "totalReleases": 204,
+  "generatedAt": "2026-12-26T04:40:57.765Z",
+  "latestVersion": "0.106.0",
+  "latestDate": "2026-12-26",
+  "totalReleases": 205,
   "counts": {
     "major": 0,
-    "minor": 105,
+    "minor": 106,
     "patch": 99
   },
   "releases": [
+    {
+      "version": "0.106.0",
+      "build": null,
+      "date": "2026-12-26",
+      "sections": [
+        {
+          "heading": "Added",
+          "items": [
+            {
+              "lead": "Emotes and Sitting in Town",
+              "text": "A new button above Run opens six emotes (Wave, Bow, Laugh, Clap, Point and Dance) and Sit. Your weapons go on your back while you do them, and other players in town see them too. On a controller, you can add emotes to the quick wheel."
+            },
+            {
+              "lead": "Livelier Heroes",
+              "text": "Heroes blink, look around, stretch and shift their weight while they stand still. They lean into turns, bend their knees when they stop, and their hair and capes trail behind them."
+            }
+          ]
+        },
+        {
+          "heading": "Improved",
+          "items": [
+            {
+              "lead": "New Basic Attacks and Skills",
+              "text": "Basic attacks were redrawn for every weapon with wider, more open swings that use the whole body. Bow shots, bow skills and big spells have new, more distinct moves."
+            },
+            {
+              "lead": "New Ready Stances",
+              "text": "Each weapon has its own fighting stance, and the lumen rod is held properly. Runs flow more smoothly."
+            },
+            {
+              "lead": "Clearer Hits",
+              "text": "Swings leave a light, see-through ribbon, and each hit bursts where it lands. Damage numbers spring out to the left and right instead of stacking on top of each other."
+            },
+            {
+              "lead": "Livelier Monsters",
+              "text": "Monsters bounce, wind up and strike in their own way. Critical hits knock normal monsters back, while bosses and giants only flinch. This changes how they look, not how hard they hit."
+            },
+            {
+              "lead": "Reduce Motion",
+              "text": "Turning this on also switches off the new body movement, hit bursts and spread-out numbers."
+            }
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "items": [
+            {
+              "text": "One of the Arcanist's frost spells was missing its ice lances, and one of the Acolyte's gauntlet slams was missing its falling fists."
+            },
+            {
+              "text": "Some combat messages and effects in delves were skipped when a spell was cast without a target."
+            }
+          ]
+        }
+      ],
+      "type": "minor",
+      "id": "v0.106.0",
+      "itemCount": 9,
+      "headline": "Emotes and Sitting in Town"
+    },
     {
       "version": "0.105.1",
       "build": null,
