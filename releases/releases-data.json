@@ -1,14 +1,51 @@
 {
-  "generatedAt": "2026-12-26T18:25:18.637Z",
-  "latestVersion": "0.107.2",
-  "latestDate": "2026-12-26",
-  "totalReleases": 208,
+  "generatedAt": "2026-12-28T04:41:38.866Z",
+  "latestVersion": "0.110.0",
+  "latestDate": "2026-12-27",
+  "totalReleases": 209,
   "counts": {
     "major": 0,
-    "minor": 107,
+    "minor": 108,
     "patch": 101
   },
   "releases": [
+    {
+      "version": "0.110.0",
+      "build": 195,
+      "date": "2026-12-27",
+      "sections": [
+        {
+          "heading": "Added",
+          "items": [
+            {
+              "lead": "Modular 3D Character Creator & Stylist",
+              "text": "Choose from 5 sculpted 3D faces and 8 dyeable hairstyles per gender, live skin-tone tinting, and eye color customization in both Character Creation and the town Stylist."
+            }
+          ]
+        },
+        {
+          "heading": "Improved",
+          "items": [
+            {
+              "lead": "Complete Hero Model Overhaul",
+              "text": "Rebuilt male and female hero bodies and proportions across all four classes while keeping every combat stance, skill animation, weapon mount, and back cosmetic intact."
+            },
+            {
+              "lead": "56 Hand-Painted Armor Sets",
+              "text": "Shipped all 40 class progression sets (Lv 15–100 across Squire, Scout, Arcanist, and Acolyte) and all 16 common and uncommon starter-to-veteran sets with full mix-and-match compatibility, smart hooded-helmet hair tucking, and mobile-optimized geometry and textures."
+            },
+            {
+              "lead": "Streamlined Appearance & Wardrobe",
+              "text": "Replaced legacy 5-channel armor tinting with crafted painterly armor finishes while keeping Hair, Face, Skin, and Eye customization, Wardrobe look overrides and slot hiding, cloak and back-piece dyeing, and Weapon & Armor Aura Glow Dyes."
+            }
+          ]
+        }
+      ],
+      "type": "minor",
+      "id": "v0.110.0",
+      "itemCount": 4,
+      "headline": "Modular 3D Character Creator & Stylist"
+    },
     {
       "version": "0.107.2",
       "build": null,
