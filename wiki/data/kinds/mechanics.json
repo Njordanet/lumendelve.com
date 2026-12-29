@@ -2362,5 +2362,55 @@
       },
       "role": "scout Specialization"
     }
+  },
+  {
+    "kind": "mechanics",
+    "id": "wardrobe_transmute",
+    "name": "Account-Wide Wardrobe & Transmute",
+    "wiki": {
+      "wikiDescription": "Account-wide cosmetic look unlocks via Forge Transmute and Quick-Transmute, wearable per class, body type, level, and weapon subtype.",
+      "lore": "Every pattern offered to the Forge is bound to your entire roster across all eight character slots.",
+      "acquisitionSource": "The Forge (Transmute tab), Item Inspect Quick-Transmute, and Hero > Wardrobe.",
+      "tags": [
+        "wardrobe",
+        "transmute",
+        "cosmetic",
+        "account"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "pillars": [
+        "Account-wide unlocks: Every look unlocked by any character is shared across all 8 hero slots on your account.",
+        "Class, body type, level, and weapon rules: Characters can only equip looks matching their own class, body type, level requirement, and equipped weapon subtype.",
+        "Forge Transmute & Quick-Transmute: Sacrifice eligible gear from your Bag or Shared Bank (Lv 20+) for a rarity-tiered Gold fee to unlock its look.",
+        "Current-class Wardrobe & new-unlock indicators: Hero > Wardrobe shows looks wearable by your active class and body type, with glowing NEW indicators on slots unlocked by other heroes on your account.",
+        "Loot filter & Salvage protection: Enable Always take new looks in Settings to pick up uncollected looks and shield them from Salvage Junk."
+      ]
+    }
+  },
+  {
+    "kind": "mechanics",
+    "id": "wayshrine_fast_travel",
+    "name": "Wayshrines & Half-Dust Travel",
+    "wiki": {
+      "wikiDescription": "Walk-up interact attunement for open-field wayshrines and half Lumen Dust fast travel when departing from any unlocked wayshrine.",
+      "lore": "Dormant wayshrines along frontier roads awaken when touched by a Luminary vanguard, linking the realm with half-cost Lumen Dust corridors.",
+      "acquisitionSource": "Walk up and interact with any open-field Wayshrine or Zone Waypost.",
+      "tags": [
+        "wayshrine",
+        "fast_travel",
+        "lumen_dust",
+        "open_field"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "pillars": [
+        "Walk-up attunement: Secondary field wayshrines start dormant; walk within 4.5m and interact (Attune Wayshrine) to awaken the crystal and unlock fast travel and nearest-shrine revival.",
+        "Entry wayposts: Each field zone entry waypost unlocks automatically when you discover the zone and can be used immediately as an unlocked wayshrine.",
+        "Half Lumen Dust travel: Walk up and interact with any unlocked wayshrine (Travel (½ Dust)) to open the World Atlas at half the normal teleport cost (floored: 1 -> Free on the same map, 3 -> 1 to a connected neighbour, 5 -> 2 anywhere else)."
+      ]
+    }
   }
 ]

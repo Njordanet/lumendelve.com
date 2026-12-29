@@ -1,7 +1,7 @@
 {
   "version": "0.112.1",
-  "generatedAt": "2026-12-29T04:17:18.235Z",
-  "totalEntries": 6151,
+  "generatedAt": "2026-12-29T15:13:34.640Z",
+  "totalEntries": 6153,
   "kinds": [
     {
       "kind": "achievement",
@@ -78,7 +78,7 @@
     {
       "kind": "mechanics",
       "title": "Mechanics",
-      "count": 46,
+      "count": 48,
       "description": "Core game systems, loot tables, and combat rules."
     },
     {
