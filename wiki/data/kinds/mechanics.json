@@ -583,6 +583,31 @@
   },
   {
     "kind": "mechanics",
+    "id": "combat_controls_casting",
+    "name": "Combat Casting, Range Queue & Desktop Controls",
+    "wiki": {
+      "wikiDescription": "Skill range-gating with automatic walk-in queuing, a predicted cast bar docked above the action bar, refined desktop keybinds, and overhauled combat and loot audio cues.",
+      "lore": "Vanguard combat training aligns footwork, spell cadence, and clear battlefield audio cues so every strike, parry, and drop reads cleanly in the heat of battle.",
+      "acquisitionSource": "Available across all open-field zones and delves on mobile and desktop.",
+      "tags": [
+        "combat",
+        "casting",
+        "controls",
+        "audio"
+      ]
+    },
+    "resolvedLinks": [],
+    "data": {
+      "pillars": [
+        "Skill range-gating & queuing: Activating an out-of-range skill automatically queues it and moves your hero into range before firing cleanly on arrival.",
+        "Docked predicted cast bar: Cast wind-ups render immediately on a predicted cast bar docked directly above the action bar across portrait and landscape layouts.",
+        "Desktop controls: Press E to block or parry, use Arrow keys to orbit the camera, and press Space to lock onto and auto-attack nearby targets.",
+        "Combat & loot audio cues: Distinct weapon cleave, arrow volley, shield brace, elemental burst, and perfect parry cues pair with rarity-escalating drop and pickup sounds from Common through Mythic."
+      ]
+    }
+  },
+  {
+    "kind": "mechanics",
     "id": "gather_milestone_1_tier_1_unlock",
     "name": "Gathering Lv 1: Gather Anything",
     "wiki": {

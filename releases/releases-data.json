@@ -1,14 +1,59 @@
 {
-  "generatedAt": "2026-12-29T04:17:18.486Z",
-  "latestVersion": "0.112.1",
-  "latestDate": "2026-12-28",
-  "totalReleases": 212,
+  "generatedAt": "2026-12-29T22:12:27.649Z",
+  "latestVersion": "0.113.0",
+  "latestDate": "2026-12-29",
+  "totalReleases": 213,
   "counts": {
     "major": 0,
-    "minor": 110,
+    "minor": 111,
     "patch": 102
   },
   "releases": [
+    {
+      "version": "0.113.0",
+      "build": 197,
+      "date": "2026-12-29",
+      "sections": [
+        {
+          "heading": "Added",
+          "items": [
+            {
+              "lead": "Zero-Restart Mobile Updater & Loading Screen",
+              "text": "Added a native pre-launch updater and branded loading screen on iOS and Android so future live patches download and apply seamlessly without restarting the app."
+            },
+            {
+              "lead": "Account-Wide Wardrobe & Quick-Transmute",
+              "text": "Shared cosmetic look unlocks across all eight character slots on your account, added Forge Transmute and Quick-Transmute from Item Inspect, added glowing new-unlock badges, and added an \"Always take new looks\" loot filter and salvage guard."
+            },
+            {
+              "lead": "Walk-Up Wayshrine Attunement & Half-Dust Travel",
+              "text": "Dormant open-field wayshrines now attune when you walk up and interact, unlocking fast travel and nearest-shrine revival, and departing from any unlocked wayshrine cuts World Atlas Lumen Dust costs in half."
+            },
+            {
+              "lead": "Skill Range-Gating, Queuing & Docked Cast Bar",
+              "text": "Triggering an out-of-range skill now walks you into range and fires automatically on arrival, paired with a responsive predicted cast bar docked cleanly above the action bar."
+            }
+          ]
+        },
+        {
+          "heading": "Improved",
+          "items": [
+            {
+              "lead": "Combat, Skill, Loot Drop & Pickup SFX Overhaul",
+              "text": "Rebuilt all 43 skill, weapon, elemental, parry, loot drop, and item pickup sound effects with crisp, compressed, noise-free audio design, added five dedicated cues for blade cleaves, arrow volleys, shield braces, and rare/mythic pickups, and eliminated cast-audio double triggers."
+            },
+            {
+              "lead": "Desktop Controls & World Atlas Polish",
+              "text": "Bound `E` to block/parry, bound Arrow keys to camera orbit, fixed `Space` auto-attack lock-on, stabilized World Atlas panning, decluttered the map inspector, and refined desktop Wardrobe and Gear popups."
+            }
+          ]
+        }
+      ],
+      "type": "minor",
+      "id": "v0.113.0",
+      "itemCount": 6,
+      "headline": "Zero-Restart Mobile Updater & Loading Screen"
+    },
     {
       "version": "0.112.1",
       "build": null,
