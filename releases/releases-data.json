@@ -1,14 +1,51 @@
 {
-  "generatedAt": "2026-12-28T04:41:38.866Z",
-  "latestVersion": "0.110.0",
-  "latestDate": "2026-12-27",
-  "totalReleases": 209,
+  "generatedAt": "2026-12-29T01:07:47.082Z",
+  "latestVersion": "0.111.0",
+  "latestDate": "2026-12-28",
+  "totalReleases": 210,
   "counts": {
     "major": 0,
-    "minor": 108,
+    "minor": 109,
     "patch": 101
   },
   "releases": [
+    {
+      "version": "0.111.0",
+      "build": 196,
+      "date": "2026-12-28",
+      "sections": [
+        {
+          "heading": "Added",
+          "items": [
+            {
+              "lead": "Gathering Overhaul",
+              "text": "Rebuilt mining, woodcutting, and foraging with contact animations, two-handed harvesting tools, upgraded resource nodes, distinct per-skill visual and audio effects, and painted gathering action icons."
+            }
+          ]
+        },
+        {
+          "heading": "Improved",
+          "items": [
+            {
+              "lead": "Revamped Back Armor & Icons",
+              "text": "Rebuilt all 54 gender-fitted capes, mantles, and gathering packs across every tier with crisp motifs and 27 matching studio icons."
+            },
+            {
+              "lead": "672 Updated Armor Icons",
+              "text": "Regenerated every set and progression armor icon across all four classes so bag, paper doll, marketplace, and Wardrobe icons match the in-game armor 1:1."
+            },
+            {
+              "lead": "Armor, Hair & Character Polish",
+              "text": "Smoothed female hip and leg armor silhouettes, refined armor and hair clearance, upgraded skin shading, and deduplicated shared armor textures losslessly to shrink app download size without any compression loss."
+            }
+          ]
+        }
+      ],
+      "type": "minor",
+      "id": "v0.111.0",
+      "itemCount": 4,
+      "headline": "Gathering Overhaul"
+    },
     {
       "version": "0.110.0",
       "build": 195,
