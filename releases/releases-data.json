@@ -1,14 +1,34 @@
 {
-  "generatedAt": "2026-12-29T03:59:01.389Z",
-  "latestVersion": "0.112.0",
+  "generatedAt": "2026-12-29T04:17:18.486Z",
+  "latestVersion": "0.112.1",
   "latestDate": "2026-12-28",
-  "totalReleases": 211,
+  "totalReleases": 212,
   "counts": {
     "major": 0,
     "minor": 110,
-    "patch": 101
+    "patch": 102
   },
   "releases": [
+    {
+      "version": "0.112.1",
+      "build": null,
+      "date": "2026-12-28",
+      "sections": [
+        {
+          "heading": "Fixed",
+          "items": [
+            {
+              "lead": "Bow Idle Stance",
+              "text": "Adjusted the Wayfinder bow idle pose so the bow rests naturally and upright at the side with a relaxed arm posture, clearing flared skirts and capes without crossing in front of the character."
+            }
+          ]
+        }
+      ],
+      "type": "patch",
+      "id": "v0.112.1",
+      "itemCount": 1,
+      "headline": "Bow Idle Stance"
+    },
     {
       "version": "0.112.0",
       "build": null,
