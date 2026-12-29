@@ -1,14 +1,34 @@
 {
-  "generatedAt": "2026-12-29T22:12:27.649Z",
-  "latestVersion": "0.113.0",
+  "generatedAt": "2026-12-29T22:16:56.219Z",
+  "latestVersion": "0.113.1",
   "latestDate": "2026-12-29",
-  "totalReleases": 213,
+  "totalReleases": 214,
   "counts": {
     "major": 0,
     "minor": 111,
-    "patch": 102
+    "patch": 103
   },
   "releases": [
+    {
+      "version": "0.113.1",
+      "build": null,
+      "date": "2026-12-29",
+      "sections": [
+        {
+          "heading": "Fixed",
+          "items": [
+            {
+              "lead": "Smoother Monsters on Phones & Tablets",
+              "text": "Distant monsters no longer look choppy when the game lowers its graphics to keep up. Their idle, walk and run animations now play at the full frame rate at every distance."
+            }
+          ]
+        }
+      ],
+      "type": "patch",
+      "id": "v0.113.1",
+      "itemCount": 1,
+      "headline": "Smoother Monsters on Phones & Tablets"
+    },
     {
       "version": "0.113.0",
       "build": 197,
