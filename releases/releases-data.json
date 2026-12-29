@@ -1,14 +1,47 @@
 {
-  "generatedAt": "2026-12-29T01:07:47.082Z",
-  "latestVersion": "0.111.0",
+  "generatedAt": "2026-12-29T03:59:01.389Z",
+  "latestVersion": "0.112.0",
   "latestDate": "2026-12-28",
-  "totalReleases": 210,
+  "totalReleases": 211,
   "counts": {
     "major": 0,
-    "minor": 109,
+    "minor": 110,
     "patch": 101
   },
   "releases": [
+    {
+      "version": "0.112.0",
+      "build": null,
+      "date": "2026-12-28",
+      "sections": [
+        {
+          "heading": "Improved",
+          "items": [
+            {
+              "lead": "Anatomical Hand Clasping & Weapon Grips",
+              "text": "Upgraded all four hero rigs and all 93 full-fingered glove models with articulated finger bones and natural hand-clasping poses across swords, greatswords, axes, bows, razor fans, staves, wands, lumen rods, gauntlets, shields, gathering tools, fishing rods, and city props; standardized weapon and tool handle proportions and calibrated two-handed off-hand contact."
+            },
+            {
+              "lead": "Wardrobe Deduplication & HiDPI Preview",
+              "text": "Deduplicated shared armor skins across the Wardrobe, upgraded the character preview to crisp HiDPI MSAA rendering, and streamlined appearance controls."
+            }
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "items": [
+            {
+              "lead": "Bow Draw Form, Hold & Aiming",
+              "text": "Fixed archer bowstring and arrow tracking so the drawn string and nocked arrow stay cleanly on the inner side of the bow arm with a 3-finger cheek-anchor draw, cleared the Wayfinder idle pose, smoothed bow auto-attack holds, and fixed Starfall Piercer aim."
+            }
+          ]
+        }
+      ],
+      "type": "minor",
+      "id": "v0.112.0",
+      "itemCount": 3,
+      "headline": "Anatomical Hand Clasping & Weapon Grips"
+    },
     {
       "version": "0.111.0",
       "build": 196,
